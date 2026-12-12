@@ -467,7 +467,7 @@
       "code": "M84VTN-YDKP",
       "url": "https://meli.la/11RKAxH",
       "imgs": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_892928-MLA119927917158_112026-R.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_892928-MLA119927917158_112026-F.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_937424-MLA119928124322_112026-F.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_954480-MLA119928975508_112026-F.webp"
       ],
@@ -511,9 +511,9 @@
       "code": "M84VTN-6Z16",
       "url": "https://meli.la/249tMM6",
       "imgs": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_605303-MLA116320601976_092026-R.webp",
-        "https://http2.mlstatic.com/D_Q_NP_2X_878061-MLA116320601982_092026-R.webp",
-        "https://http2.mlstatic.com/D_Q_NP_2X_733675-MLA116321154066_092026-R.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_605303-MLA116320601976_092026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_878061-MLA116320601982_092026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_733675-MLA116321154066_092026-F.webp"
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
@@ -530,5 +530,5 @@
     }
   ],
   "whatsapp": "",
-  "updated": 1797115490403
+  "updated": 1797115759409
 }
