@@ -443,7 +443,7 @@
       "ts": 1797112313938
     },
     {
-      "title": "Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose - R$ 78,99",
+      "title": "Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose",
       "code": "M84VTN-TTXY",
       "url": "https://meli.la/2VZC26j",
       "imgs": [
@@ -463,7 +463,7 @@
       "ts": 1797112597306
     },
     {
-      "title": "Copo Térmico Stanley Quencher 887ml com Alça em Aço Inox Rose Quartz 08149-01 - R$ 177",
+      "title": "Copo Térmico Stanley Quencher 887ml com Alça em Aço Inox Rose Quartz",
       "code": "M84VTN-YDKP",
       "url": "https://meli.la/11RKAxH",
       "imgs": [
@@ -483,8 +483,30 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493
+    },
+    {
+      "title": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
+      "code": "M84VTN-X7B8",
+      "url": "https://meli.la/2oeLSZr",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_2X_808519-MLA99627343204_122025-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_862913-MLA92826380635_092025-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_733400-MLA92826370655_092025-F.webp"
+      ],
+      "cat": "Bolsas e Mochilas",
+      "brand": "Genérica",
+      "price": "R$ 37,49",
+      "oldPrice": "",
+      "until": "",
+      "coupon": "",
+      "promo": false,
+      "freeShip": false,
+      "featured": false,
+      "note": "",
+      "id": "mxkzko94",
+      "ts": 1797114501832
     }
   ],
   "whatsapp": "",
-  "updated": 1797113926409
+  "updated": 1797114586076
 }
