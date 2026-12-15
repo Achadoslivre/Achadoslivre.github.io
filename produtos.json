@@ -145,12 +145,12 @@
       ],
       "cat": "Cozinha e Utilidades",
       "brand": "Mimorada",
-      "price": "R$ 398,90",
-      "oldPrice": "R$ 687,90",
+      "price": "R$ 439,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
-      "freeShip": false,
+      "promo": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx1ulxh9",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354995452
+  "updated": 1797355073290
 }
