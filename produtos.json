@@ -101,12 +101,12 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "OBoticário",
-      "price": "R$ 99,90",
-      "oldPrice": "R$ 199,90",
+      "price": "R$ 199,90",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
-      "freeShip": false,
+      "promo": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx1u5p19",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797355121058
+  "updated": 1797355502643
 }
