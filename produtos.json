@@ -299,12 +299,12 @@
       ],
       "cat": "Ferramentas e Construção",
       "brand": "Kärcher",
-      "price": "R$ 324,51",
+      "price": "R$ 309,00",
       "oldPrice": "R$ 442,60",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6uydqh",
@@ -451,11 +451,11 @@
       ],
       "cat": "Cama, Mesa e Banho",
       "brand": "Casa Laura Enxovais",
-      "price": "R$ 78,99",
-      "oldPrice": "",
+      "price": "R$ 45,90",
+      "oldPrice": "R$ 78,90",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354406375
+  "updated": 1797354555101
 }
