@@ -123,12 +123,12 @@
       ],
       "cat": "Ferramentas e Construção",
       "brand": "The Black Tools",
-      "price": "R$ 99,90",
-      "oldPrice": "R$ 209,24",
+      "price": "R$ 145,49",
+      "oldPrice": "R$ 229,90",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx1ufy7e",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797355073290
+  "updated": 1797355121058
 }
