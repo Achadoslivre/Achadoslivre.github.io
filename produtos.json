@@ -189,11 +189,11 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "Wella",
-      "price": "R$ 159,90",
-      "oldPrice": "R$ 240,90",
+      "price": "R$ 149,98",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": false,
       "featured": false,
       "note": "",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354850880
+  "updated": 1797354932925
 }
