@@ -495,12 +495,12 @@
       ],
       "cat": "Bolsas e Mochilas",
       "brand": "Genérica",
-      "price": "R$ 37,49",
-      "oldPrice": "",
+      "price": "R$ 37,99",
+      "oldPrice": "R$ 59,90",
       "until": "",
       "coupon": "",
-      "promo": false,
-      "freeShip": false,
+      "promo": true,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkzko94",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354340920
+  "updated": 1797354406375
 }
