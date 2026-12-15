@@ -78,12 +78,12 @@
       ],
       "cat": "Moda e Acessórios",
       "brand": "Puma",
-      "price": "R$ 46,54",
-      "oldPrice": "R$ 119,99",
+      "price": "R$ 45,99",
+      "oldPrice": "R$ 149,00",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx0ypd6c",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797355502643
+  "updated": 1797355562736
 }
