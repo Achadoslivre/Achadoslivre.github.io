@@ -387,12 +387,12 @@
       ],
       "cat": "Moda e Acessórios",
       "brand": "Genérica",
-      "price": "R$ 89,90",
+      "price": "R$ 84,99",
       "oldPrice": "R$ 142,00",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkxxi0t",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354285376
+  "updated": 1797354340920
 }
