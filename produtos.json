@@ -52,12 +52,12 @@
       "url": "https://meli.la/2Ppytzu",
       "cat": "Games",
       "brand": "",
-      "price": "R$ 6.800,00",
-      "oldPrice": "R$ 7.199,00",
+      "price": "R$ 7.055,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
-      "freeShip": false,
+      "promo": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx0xoqen",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797340536626
+  "updated": 1797340944214
 }
