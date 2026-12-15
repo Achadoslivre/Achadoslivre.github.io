@@ -517,12 +517,12 @@
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
-      "price": "R$ 798,00",
+      "price": "R$ 699,00",
       "oldPrice": "R$ 1.599,00",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxl04rmc",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797350319846
+  "updated": 1797350364386
 }
