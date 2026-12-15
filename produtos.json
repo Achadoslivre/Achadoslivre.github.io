@@ -431,12 +431,12 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Relaxmedic",
-      "price": "R$ 75,99",
+      "price": "R$ 78,34",
       "oldPrice": "R$ 139,00",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxky9s2a",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354201073
+  "updated": 1797354285376
 }
