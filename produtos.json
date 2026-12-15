@@ -255,12 +255,12 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 184,20",
-      "oldPrice": "R$ 222,90",
+      "price": "R$ 235,00",
+      "oldPrice": "R$ 336,70",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6ujn71",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354555101
+  "updated": 1797354646733
 }
