@@ -211,12 +211,12 @@
       ],
       "cat": "Moda e Acessórios",
       "brand": "Swiss Boutique",
-      "price": "R$ 75,90",
+      "price": "R$ 73,62",
       "oldPrice": "R$ 189,90",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6u92y4",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797354646733
+  "updated": 1797354850880
 }
