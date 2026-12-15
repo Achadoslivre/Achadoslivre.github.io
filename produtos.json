@@ -7,7 +7,7 @@
       "id": "mx0vpu3b",
       "title": "Espelho Grande 60x40 Jateado Com Touch Bivolt E Led 3 Cores",
       "url": "https://meli.la/22fsdcS",
-      "price": "R$ 135,00",
+      "price": "R$ 140,00",
       "note": "",
       "cat": "Casa e Móveis",
       "promo": true,
@@ -16,7 +16,7 @@
       "brand": "Espelhos Royalle",
       "until": "",
       "coupon": "",
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_607314-MLA112117816448_062026-F.webp",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797340105725
+  "updated": 1797340536626
 }
