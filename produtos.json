@@ -29,7 +29,7 @@
       "title": "Grand Theft Auto VI PS5",
       "url": "https://meli.la/2wKgJGb",
       "cat": "Games",
-      "price": "R$ 450,00",
+      "price": "R$ 418,41",
       "oldPrice": "R$ 511,70",
       "promo": true,
       "note": "",
@@ -38,7 +38,7 @@
       "brand": "playstation 5",
       "until": "",
       "coupon": "",
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_784667-MLA122383536461_112026-F.webp",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797355562736
+  "updated": 1797355627053
 }
