@@ -539,12 +539,12 @@
       ],
       "cat": "Jardim e Ar Livre",
       "brand": "Mor",
-      "price": "R$ 155,00",
+      "price": "R$ 132,00",
       "oldPrice": "R$ 279,00",
       "until": "",
       "coupon": "",
       "promo": true,
-      "freeShip": false,
+      "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxlv2890",
@@ -552,5 +552,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797340944214
+  "updated": 1797350319846
 }
