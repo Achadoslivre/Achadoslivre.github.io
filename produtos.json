@@ -53,10 +53,10 @@
       "cat": "Games",
       "brand": "",
       "price": "R$ 7.055,00",
-      "oldPrice": "",
+      "oldPrice": "R$ 8.000,00",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
@@ -66,7 +66,8 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_798423-MLA91203958362_092025-F.webp",
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
-      "code": "M84VTN-80WQ"
+      "code": "M84VTN-80WQ",
+      "checked": 1797383491618
     },
     {
       "title": "Top Puma Original Feminino Alta Sustentação Academia Fitness",
@@ -552,5 +553,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797355627053
+  "updated": 1797383493353
 }
