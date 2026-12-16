@@ -53,7 +53,7 @@
       "cat": "Games",
       "brand": "",
       "price": "R$ 7.055,00",
-      "oldPrice": "R$ 8.000,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -553,5 +553,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797383493353
+  "updated": 1797383527584
 }
