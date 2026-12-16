@@ -29,9 +29,9 @@
       "title": "Grand Theft Auto VI PS5",
       "url": "https://meli.la/2wKgJGb",
       "cat": "Games",
-      "price": "R$ 418,41",
-      "oldPrice": "R$ 511,70",
-      "promo": true,
+      "price": "R$ 698,00",
+      "oldPrice": "",
+      "promo": false,
       "note": "",
       "id": "mx0w71t9",
       "ts": 1795899503853,
@@ -45,7 +45,8 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_904776-MLA122384160127_112026-F.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
-      "code": "M84VTN-LWUU"
+      "code": "M84VTN-LWUU",
+      "checked": 1797432266526
     },
     {
       "title": "Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7",
@@ -553,5 +554,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797383527584
+  "updated": 1797433705409
 }
