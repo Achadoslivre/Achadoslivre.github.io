@@ -6,15 +6,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛒%3C/text%3E%3C/svg%3E">
 <title>Achados Livre — Ofertas e Achadinhos Todo Dia</title>
 <meta name="description" content="Ofertas, promoções e achadinhos selecionados todos os dias. Veja o preço e vá direto ao produto.">
-<link rel="canonical" href="https://achadoslivre.github.io/Mercado-livre-ofertas/">
+<link rel="canonical" href="https://achadoslivre.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Achados Livre — Ofertas e Achadinhos Todo Dia">
 <meta property="og:description" content="Ofertas, promoções e achadinhos selecionados todos os dias. Veja o preço e vá direto ao produto.">
-<meta property="og:url" content="https://achadoslivre.github.io/Mercado-livre-ofertas/">
+<meta property="og:url" content="https://achadoslivre.github.io/">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#ffe600">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Achados Livre","url":"https://achadoslivre.github.io/Mercado-livre-ofertas/","inLanguage":"pt-BR"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Achados Livre","url":"https://achadoslivre.github.io/","inLanguage":"pt-BR"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
@@ -133,7 +133,7 @@ footer{color:var(--muted);font-size:.75rem;margin-top:28px;padding-top:16px;bord
 <script>
 (function(){
 var data={title:'Achadinhos e Ofertas',bio:'',telegram:'',whatsapp:'',links:[]};var KEY='ofertas_rascunho_v2',TOKEN_KEY='ofertas_gh_token',note='',pmsg='';
-var REPO=location.hostname.replace(/\.github\.io$/,'')+'/'+location.pathname.split('/')[1];
+var REPO=(function(){var u=location.hostname.replace(/\.github\.io$/,''),p=location.pathname.split('/')[1];return p?u+'/'+p:location.hostname})();
 function getTok(){try{return localStorage.getItem(TOKEN_KEY)||''}catch(e){return ''}}
 var app=document.getElementById('app');
 var dens=2;try{var sd=parseInt(localStorage.getItem('ofertas_dens'),10);if(sd>=1&&sd<=3)dens=sd}catch(e){}document.body.className='d'+dens;
