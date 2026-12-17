@@ -37,8 +37,14 @@ if (tok.refresh_token && tok.refresh_token !== ML_REFRESH_TOKEN) {
 const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
 const porId = new Map();
 for (const l of data.links || []) {
-  const m = /^MLB-?(\d+)$/i.exec(String(l.code || '').trim());
-  if (m) porId.set('MLB' + m[1], l);
+  let m = /^MLB-?(\d+)$/i.exec(String(l.code || '').trim());
+  if (!m && l.url) {
+    try {
+      const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
+      m = /(MLB-?\d+)/i.exec(r.url) || /(MLB-?\d+)/i.exec(await r.text());
+    } catch {}
+  }
+  if (m) porId.set('MLB' + m[1].replace(/\D/g, ''), l);
 }
 console.log(`${porId.size} produto(s) com ID MLB de ${(data.links || []).length}.`);
 const ids = [...porId.keys()];
