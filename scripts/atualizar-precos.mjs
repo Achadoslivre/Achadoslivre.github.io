@@ -1,4 +1,8 @@
-// Atualiza os preços do produtos.json usando a API oficial do Mercado Livre.
+// Atualiza os preços do produtos.json.
+// O preço vem da página do próprio link de afiliado (meli.la): a descrição
+// dela traz título e preço atuais do anúncio, então não precisa adivinhar
+// o ID do anúncio. A autorização do Mercado Livre continua sendo renovada
+// todo dia para o token não vencer.
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 
@@ -7,10 +11,10 @@ const FILE = process.env.PRODUTOS || 'produtos.json';
 const { ML_CLIENT_ID, ML_CLIENT_SECRET, ML_REFRESH_TOKEN, GH_PAT, GITHUB_REPOSITORY } = process.env;
 
 function falha(msg) { console.error('ERRO: ' + msg); process.exit(1); }
-if (!ML_CLIENT_ID || !ML_CLIENT_SECRET) falha('Faltam os segredos ML_CLIENT_ID ou ML_CLIENT_SECRET.');
+if (!process.env.ML_SKIP_AUTH && (!ML_CLIENT_ID || !ML_CLIENT_SECRET)) falha('Faltam os segredos ML_CLIENT_ID ou ML_CLIENT_SECRET.');
 
 const brl = (n) => 'R$ ' + n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const num = (s) => { s = String(s || '').replace(/[^\d,.]/g, ''); if (!s) return NaN; if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); return parseFloat(s); };
+const num = (s) => { s = String(s || '').replace(/[^\d,.]/g, ''); if (!s) return NaN; if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, ''); return parseFloat(s); };
 
 function guardarSegredo(valor) {
   const r = spawnSync('gh', ['secret', 'set', 'ML_REFRESH_TOKEN', '--repo', GITHUB_REPOSITORY], {
@@ -20,63 +24,60 @@ function guardarSegredo(valor) {
 }
 
 // 1) renovar o token (e guardar o novo refresh token ANTES de qualquer outra coisa)
-const resp = await fetch(API + '/oauth/token', {
-  method: 'POST',
-  headers: { accept: 'application/json', 'content-type': 'application/x-www-form-urlencoded' },
-  body: new URLSearchParams(ML_REFRESH_TOKEN ? { grant_type: 'refresh_token', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET, refresh_token: ML_REFRESH_TOKEN } : { grant_type: 'client_credentials', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET }),
-});
-const tok = await resp.json().catch(() => ({}));
-if (!resp.ok || !tok.access_token) falha('O Mercado Livre recusou a renovação do token (' + resp.status + '). Refaça a autorização (workflow "Autorizar Mercado Livre").');
-if (tok.refresh_token && tok.refresh_token !== ML_REFRESH_TOKEN) {
-  if (!GH_PAT || !GITHUB_REPOSITORY) falha('O Mercado Livre trocou o refresh token, mas faltam GH_PAT/GITHUB_REPOSITORY para guardar o novo.');
-  guardarSegredo(tok.refresh_token);
-  console.log('Refresh token novo guardado.');
+if (!process.env.ML_SKIP_AUTH) {
+  const resp = await fetch(API + '/oauth/token', {
+    method: 'POST',
+    headers: { accept: 'application/json', 'content-type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams(ML_REFRESH_TOKEN ? { grant_type: 'refresh_token', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET, refresh_token: ML_REFRESH_TOKEN } : { grant_type: 'client_credentials', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET }),
+  });
+  const tok = await resp.json().catch(() => ({}));
+  if (!resp.ok || !tok.access_token) falha('O Mercado Livre recusou a renovação do token (' + resp.status + '). Refaça a autorização (workflow "Autorizar Mercado Livre").');
+  if (tok.refresh_token && tok.refresh_token !== ML_REFRESH_TOKEN) {
+    if (!GH_PAT || !GITHUB_REPOSITORY) falha('O Mercado Livre trocou o refresh token, mas faltam GH_PAT/GITHUB_REPOSITORY para guardar o novo.');
+    guardarSegredo(tok.refresh_token);
+    console.log('Refresh token novo guardado.');
+  }
 }
 
-// 2) ler produtos
+// 2) ler produtos e consultar o preço de cada link
 const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-const porId = new Map();
-for (const l of data.links || []) {
-  let m = /^MLB-?(\d+)$/i.exec(String(l.code || '').trim());
-  if (!m && l.url) {
-    try {
-      const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
-      m = /(MLB-?\d+)/i.exec(r.url) || /(MLB-?\d+)/i.exec(await r.text());
-    } catch {}
-  }
-  if (m) porId.set('MLB' + m[1].replace(/\D/g, ''), l);
-}
-console.log(`${porId.size} produto(s) com ID MLB de ${(data.links || []).length}.`);
-const ids = [...porId.keys()];
+const links = data.links || [];
+let atualizados = 0, mudaram = 0;
+const ignorados = [];
 
-// 3) consultar de 20 em 20
-let atualizados = 0, mudaram = 0, ignorados = [];
-for (let i = 0; i < ids.length; i += 20) {
-  const lote = ids.slice(i, i + 20);
-  const r = await fetch(API + '/items?ids=' + lote.join(','), { headers: { Authorization: 'Bearer ' + tok.access_token } });
-  if (!r.ok) falha('Consulta de itens falhou (' + r.status + ').');
-  const itens = await r.json();
-  for (const it of itens) {
-    const body = it.body || {};
-    const id = body.id || '';
-    const l = porId.get(id) || porId.get(lote[itens.indexOf(it)]);
-    if (!l) continue;
-    if (it.code !== 200 || typeof body.price !== 'number') { ignorados.push(l.code); continue; }
-    const antes = l.price;
-    l.price = brl(body.price);
-    const velho = typeof body.original_price === 'number' && body.original_price > body.price ? body.original_price : null;
-    if (velho) { l.oldPrice = brl(velho); l.promo = true; l.autoPromo = true; }
-    else {
-      if (l.autoPromo) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
-      else if (l.oldPrice && !(num(l.oldPrice) > body.price)) { l.oldPrice = ''; l.promo = false; }
-    }
-    if (body.status !== 'active' || (typeof body.available_quantity === 'number' && body.available_quantity < 1)) l.unavailable = true; else delete l.unavailable;
-    l.checked = Date.now();
-    atualizados++;
-    if (antes !== l.price) { mudaram++; console.log(`- ${l.title.slice(0, 50)}: ${antes || '(sem preço)'} -> ${l.price}`); }
+const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const palavras = (s) => new Set(semAcento(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4));
+
+for (const l of links) {
+  if (!l.url) { ignorados.push(l.title); continue; }
+  let preco = NaN, tituloPagina = '';
+  try {
+    const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
+    const html = await r.text();
+    const desc = (html.match(/property="og:description" content="([^"]+)"/) || [])[1] || '';
+    tituloPagina = (html.match(/property="og:title" content="([^"]+)"/) || [])[1] || '';
+    const m = desc.match(/R\$\s*([\d.]+(?:,\d{2})?)\s+no Mercado Livre/) || tituloPagina.match(/R\$\s*([\d.]+(?:,\d{2})?)\s*$/);
+    if (m) preco = num(m[1]);
+  } catch {}
+  // segurança: a página tem que ser do mesmo produto (alguma palavra do título em comum)
+  const doSite = palavras(l.title), daPagina = palavras(tituloPagina);
+  const mesmoProduto = [...doSite].some((w) => daPagina.has(w));
+  const antesNum = num(l.price);
+  if (!isFinite(preco) || preco <= 0 || !mesmoProduto || (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4))) {
+    ignorados.push(l.title);
+    continue;
   }
+  const antes = l.price;
+  l.price = brl(preco);
+  if (l.oldPrice && !(num(l.oldPrice) > preco)) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
+  delete l.unavailable;
+  l.checked = Date.now();
+  atualizados++;
+  if (antes !== l.price) { mudaram++; console.log(`- ${l.title.slice(0, 50)}: ${antes || '(sem preço)'} -> ${l.price}`); }
 }
+
+console.log(`${atualizados} produto(s) conferido(s) de ${links.length}.`);
 data.updated = Date.now();
 fs.writeFileSync(FILE, JSON.stringify(data, null, 2));
 console.log(`Conferidos: ${atualizados}. Preço mudou em: ${mudaram}.`);
-if (ignorados.length) console.log('Não consegui consultar (ID de catálogo ou anúncio removido?): ' + ignorados.join(', '));
+if (ignorados.length) console.log('Não consegui conferir: ' + ignorados.join(' | '));
