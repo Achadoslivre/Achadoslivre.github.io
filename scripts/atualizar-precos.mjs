@@ -7,7 +7,7 @@ const FILE = process.env.PRODUTOS || 'produtos.json';
 const { ML_CLIENT_ID, ML_CLIENT_SECRET, ML_REFRESH_TOKEN, GH_PAT, GITHUB_REPOSITORY } = process.env;
 
 function falha(msg) { console.error('ERRO: ' + msg); process.exit(1); }
-if (!ML_CLIENT_ID || !ML_CLIENT_SECRET || !ML_REFRESH_TOKEN) falha('Faltam os segredos ML_CLIENT_ID, ML_CLIENT_SECRET ou ML_REFRESH_TOKEN.');
+if (!ML_CLIENT_ID || !ML_CLIENT_SECRET) falha('Faltam os segredos ML_CLIENT_ID ou ML_CLIENT_SECRET.');
 
 const brl = (n) => 'R$ ' + n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const num = (s) => { s = String(s || '').replace(/[^\d,.]/g, ''); if (!s) return NaN; if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); return parseFloat(s); };
@@ -23,7 +23,7 @@ function guardarSegredo(valor) {
 const resp = await fetch(API + '/oauth/token', {
   method: 'POST',
   headers: { accept: 'application/json', 'content-type': 'application/x-www-form-urlencoded' },
-  body: new URLSearchParams({ grant_type: 'refresh_token', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET, refresh_token: ML_REFRESH_TOKEN }),
+  body: new URLSearchParams(ML_REFRESH_TOKEN ? { grant_type: 'refresh_token', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET, refresh_token: ML_REFRESH_TOKEN } : { grant_type: 'client_credentials', client_id: ML_CLIENT_ID, client_secret: ML_CLIENT_SECRET }),
 });
 const tok = await resp.json().catch(() => ({}));
 if (!resp.ok || !tok.access_token) falha('O Mercado Livre recusou a renovação do token (' + resp.status + '). Refaça a autorização (workflow "Autorizar Mercado Livre").');
