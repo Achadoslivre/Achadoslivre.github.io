@@ -50,7 +50,7 @@ const palavras = (s) => new Set(semAcento(s).split(/[^a-z0-9]+/).filter((w) => w
 
 for (const l of links) {
   if (!l.url) { ignorados.push(l.title); continue; }
-  let preco = NaN, tituloPagina = '';
+  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null;
   try {
     const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
     const html = await r.text();
@@ -58,6 +58,14 @@ for (const l of links) {
     tituloPagina = (html.match(/property="og:title" content="([^"]+)"/) || [])[1] || '';
     const m = desc.match(/R\$\s*([\d.]+(?:,\d{2})?)\s+no Mercado Livre/) || tituloPagina.match(/R\$\s*([\d.]+(?:,\d{2})?)\s*$/);
     if (m) preco = num(m[1]);
+    const texto = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    const corte = texto.indexOf('Ir para produto');
+    const cartao = corte > 0 ? texto.slice(Math.max(0, corte - 1200), corte) : '';
+    const precos = [...cartao.matchAll(/R\$\s*([\d.]+(?:\s*,\s*\d{2})?)/g)].map((x) => num(x[1].replace(/\s/g, '')));
+    if (precos.length >= 2 && precos[0] > precos[1]) antigo = precos[0];
+    const inst = cartao.match(/(\d+)x\s*R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*sem juros/);
+    if (inst) parcelas = inst[1] + 'x de ' + brl(num(inst[2].replace(/\s/g, ''))) + ' sem juros';
+    if (cartao) frete = /Frete grátis/.test(cartao);
   } catch {}
   // segurança: a página tem que ser do mesmo produto (alguma palavra do título em comum)
   const doSite = palavras(l.title), daPagina = palavras(tituloPagina);
@@ -69,7 +77,10 @@ for (const l of links) {
   }
   const antes = l.price;
   l.price = brl(preco);
-  if (l.oldPrice && !(num(l.oldPrice) > preco)) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
+  if (isFinite(antigo) && antigo > preco) { l.oldPrice = brl(antigo); l.promo = true; }
+  else if (l.oldPrice && !(num(l.oldPrice) > preco)) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
+  if (parcelas) l.installments = parcelas; else delete l.installments;
+  if (frete !== null) l.freeShip = frete;
   delete l.unavailable;
   l.checked = Date.now();
   atualizados++;
