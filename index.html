@@ -189,6 +189,7 @@ var ctl=el('div','ctl');ctl.appendChild(dots);ph.appendChild(ctl);ph.appendChild
 if(window.matchMedia&&matchMedia('(hover:hover)').matches){var tm=null;
 ph.onmouseenter=function(){if(tm)return;tm=setInterval(function(){var i=Math.round(car.scrollLeft/car.clientWidth);car.scrollTo({left:((i+1)%ids.length)*car.clientWidth,behavior:'smooth'})},1200)};
 ph.onmouseleave=function(){clearInterval(tm);tm=null;car.scrollTo({left:0,behavior:'smooth'})}}}}
+var d=pct(l);if(active(l)&&d)ph.appendChild(el('span','off','-'+d+'%'));
 if(l.featured)ph.appendChild(el('span','star','⭐'));
 return ph}
 
@@ -197,7 +198,7 @@ var c=el('div','pc');c.appendChild(gallery(l));
 var b=el('div','body');
 b.appendChild(el('div','meta',(l.brand?l.brand+' · ':'')+(l.cat||'Outros')+(l.code?' · ID '+l.code:'')));
 var h2=el('h2');var ta=el('a','',l.title);ta.href=l.url;ta.target='_blank';ta.rel='noopener noreferrer sponsored';h2.appendChild(ta);b.appendChild(h2);
-if(l.price||l.oldPrice){var pc=pct(l);if(pc>0&&active(l)){var d=el('div');d.appendChild(el('span','desconto',pc+'% OFF'));d.appendChild(el('span','old',money(l.oldPrice)));b.appendChild(d)}
+if(l.price||l.oldPrice){var pc=pct(l);if(pc>0&&active(l)){var d=el('div');d.appendChild(el('span','old',money(l.oldPrice)));b.appendChild(d)}
 b.appendChild(el('div','price',money(l.price)));
 if(l.installments)b.appendChild(el('div','save',l.installments));
 if(l.freeShip)b.appendChild(el('div','frete','Frete grátis'))}
