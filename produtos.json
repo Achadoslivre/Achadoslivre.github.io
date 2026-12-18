@@ -756,8 +756,30 @@
       "id": "mxqphy96",
       "ts": 1797460375722,
       "checked": 1797608214607
+    },
+    {
+      "title": "Liz Flora Desodorante Colônia 100Ml",
+      "code": "M84VTN-9BEV",
+      "url": "https://meli.la/29APRg1",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_2X_837324-MLU75963465495_042024-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_828798-MLU75963244429_042024-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_844119-MLU76856578471_062024-P.webp"
+      ],
+      "cat": "Beleza e Perfumaria",
+      "brand": "OBoticário",
+      "price": "R$ 105,90",
+      "oldPrice": "R$ 179,00",
+      "until": "",
+      "coupon": "",
+      "promo": true,
+      "freeShip": true,
+      "featured": false,
+      "note": "",
+      "id": "mxtm0vp4",
+      "ts": 1797635938936
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797635662107
+  "updated": 1797635940473
 }
