@@ -629,7 +629,7 @@ fetch('produtos.json?'+Date.now()).then(function(r){return r.json()}).then(funct
 if(isOwner&&draft&&draft.d){
 if(draft.pub&&(d.updated||0)>=(draft.d.updated||0)){try{localStorage.removeItem(KEY)}catch(e){}}
 else{data=draft.d;dirty=!draft.pub}}}).catch(function(){if(draft&&draft.d){data=draft.d;dirty=!draft.pub}}).then(function(){var c0=new URLSearchParams(location.search).get('c');if(c0&&(data.links||[]).some(function(l){return (l.cat||'Outros')===c0}))cat=c0;render()})}
-var topBtn=el('button','totop','↑');topBtn.setAttribute('aria-label','Voltar ao topo');if(isOwner)topBtn.style.bottom='84px';topBtn.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(topBtn);var botBtn=el('button','totop','↓');botBtn.style.bottom='70px';botBtn.classList.add('show');botBtn.onclick=function(){window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})};document.body.appendChild(botBtn);
+var topBtn=el('button','totop','↑');topBtn.setAttribute('aria-label','Voltar ao topo');topBtn.style.bottom='70px';topBtn.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(topBtn);var botBtn=el('button','totop','↓');botBtn.style.bottom='18px';botBtn.classList.add('show');botBtn.onclick=function(){window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})};document.body.appendChild(botBtn);
 window.addEventListener('scroll',function(){topBtn.classList.toggle('show',window.scrollY>700)},{passive:true});
 load();
 })();
