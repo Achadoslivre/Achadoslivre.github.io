@@ -287,7 +287,7 @@ var nx=el('button','','Próxima ›');nx.disabled=curPage>=n;nx.onclick=function
 function render(){
 app.innerHTML='';
 var top=el('div','top'),in_=el('div','in');
-var lg=el('button','logo');lg.appendChild(el('span','','🛒'));lg.appendChild(el('div','',data.title));lg.onclick=function(){cat=null;q='';render();window.scrollTo(0,0)};
+var lg=el('button','logo');lg.appendChild(el('span','','🛒'));lg.appendChild(el('div','',data.title));lg.onclick=function(){cat=null;q='';panel=null;editId=null;render();window.scrollTo(0,0)};
 in_.appendChild(lg);
 var sw=el('div','srch');var si=document.createElement('input');si.type='search';si.placeholder='Buscar produtos…';si.value=q;
 si.oninput=function(){q=si.value;fillMain()};sw.appendChild(si);in_.appendChild(sw);
