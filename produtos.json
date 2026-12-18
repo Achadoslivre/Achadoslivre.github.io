@@ -8,7 +8,9 @@
       "price": "R$ 105,50",
       "oldPrice": "R$ 148,90",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_760708-MLA84832202697_052025-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_760708-MLA84832202697_052025-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_652004-MLA98263455813_112025-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_909936-MLA97796463294_112025-F.webp"
       ],
       "code": "",
       "cat": "Cozinha e Utilidades",
@@ -18,7 +20,10 @@
       "freeShip": false,
       "installments": "4x de R$ 26,38 sem juros",
       "id": "mw9z41jf",
-      "brand": "Britânia"
+      "brand": "Britânia",
+      "until": "",
+      "coupon": "",
+      "note": ""
     },
     {
       "title": "Liquidificador Turbo Mondial 1100W L-1100 RI",
@@ -691,5 +696,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797634642649
+  "updated": 1797634683966
 }
