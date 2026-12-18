@@ -17,7 +17,8 @@
    "url": "https://meli.la/2CwXems",
    "promo": true,
    "featured": false,
-   "freeShip": true
+   "freeShip": true,
+   "installments": "3x de R$ 20,00 sem juros"
   },
   {
    "id": "mh0kscuz",
@@ -798,5 +799,5 @@
   }
  ],
  "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
- "updated": 1797636159207
+ "updated": 1797636274450
 }
