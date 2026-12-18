@@ -4,6 +4,22 @@
  "telegram": "",
  "links": [
   {
+   "id": "m2pyxbuu",
+   "title": "Protetor Solar Facial Antioleosidade FPS 80 Anthelios La Roche-Posay 40g",
+   "price": "R$ 83,57",
+   "oldPrice": "R$ 120,90",
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-P.webp"
+   ],
+   "code": "",
+   "cat": "Beleza e Perfumaria",
+   "brand": "La Roche-Posay",
+   "url": "https://meli.la/2k5Z2cs",
+   "promo": true,
+   "featured": false,
+   "freeShip": true
+  },
+  {
    "id": "mg6h32k8",
    "title": "Protetor Solar Antimanchas Com Cor 2 Em Bastão 90fps Sallve",
    "price": "R$ 51,70",
@@ -712,5 +728,5 @@
   }
  ],
  "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
- "updated": 1797635065965
+ "updated": 1797635251205
 }
