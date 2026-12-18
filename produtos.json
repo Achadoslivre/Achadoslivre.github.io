@@ -6,30 +6,31 @@
   {
    "title": "Liquidificador Britânia Turbo 900W 2,6L 4 Velocidades Preto BLQ970P",
    "price": "R$ 105,50",
-   "oldPrice": "",
+   "oldPrice": "R$ 148,90",
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_760708-MLA84832202697_052025-P.webp"
    ],
    "code": "",
    "cat": "Cozinha",
    "url": "https://meli.la/1J3gjDV",
-   "promo": false,
+   "promo": true,
    "featured": false,
-   "freeShip": false
+   "freeShip": false,
+   "installments": "4x de R$ 26,38 sem juros"
   },
   {
    "title": "Liquidificador Turbo Mondial 1100W L-1100 RI",
    "price": "R$ 134,00",
-   "oldPrice": "",
+   "oldPrice": "R$ 266,90",
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_643579-MLA99970697855_112025-P.webp"
    ],
    "code": "",
    "cat": "Cozinha",
    "url": "https://meli.la/1a9UwEQ",
-   "promo": false,
+   "promo": true,
    "featured": false,
-   "freeShip": false
+   "freeShip": true
   },
   {
    "title": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
