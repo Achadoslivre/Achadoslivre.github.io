@@ -25,7 +25,9 @@
       "price": "R$ 134,00",
       "oldPrice": "R$ 266,90",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_643579-MLA99970697855_112025-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_643579-MLA99970697855_112025-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_702599-MLA85554442669_062025-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_713988-MLA85554442705_062025-F.webp"
       ],
       "code": "",
       "cat": "Cozinha e Utilidades",
@@ -689,5 +691,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797634605643
+  "updated": 1797634642649
 }
