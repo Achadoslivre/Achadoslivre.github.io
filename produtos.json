@@ -16,7 +16,8 @@
    "promo": true,
    "featured": false,
    "freeShip": false,
-   "installments": "4x de R$ 26,38 sem juros"
+   "installments": "4x de R$ 26,38 sem juros",
+   "id": "mw9z41jf"
   },
   {
    "title": "Liquidificador Turbo Mondial 1100W L-1100 RI",
@@ -30,7 +31,8 @@
    "url": "https://meli.la/1a9UwEQ",
    "promo": true,
    "featured": false,
-   "freeShip": true
+   "freeShip": true,
+   "id": "m6mj6d9w"
   },
   {
    "title": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
@@ -46,7 +48,8 @@
    "featured": false,
    "freeShip": true,
    "checked": 1797608201290,
-   "installments": "3x de R$ 33,55 sem juros"
+   "installments": "3x de R$ 33,55 sem juros",
+   "id": "m3np0fxj"
   },
   {
    "id": "mx0vpu3b",
