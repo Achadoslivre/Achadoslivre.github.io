@@ -9,7 +9,9 @@
       "price": "R$ 83,57",
       "oldPrice": "R$ 120,90",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_752201-MLA113617929791_062026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_752201-MLA113617929791_062026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_712130-MLA113617697143_062026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_976885-MLA112453205368_062026-F.webp"
       ],
       "code": "",
       "cat": "Beleza e Perfumaria",
@@ -17,7 +19,10 @@
       "url": "https://meli.la/2k5Z2cs",
       "promo": true,
       "featured": false,
-      "freeShip": true
+      "freeShip": true,
+      "until": "",
+      "coupon": "",
+      "note": ""
     },
     {
       "id": "mg6h32k8",
@@ -733,5 +738,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797635383569
+  "updated": 1797635417407
 }
