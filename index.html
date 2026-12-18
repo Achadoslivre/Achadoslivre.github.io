@@ -124,8 +124,8 @@ footer{color:var(--muted);font-size:.75rem;margin-top:28px;padding-top:16px;bord
 .sklwrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding-top:24px}
 .sk{height:340px;border-radius:16px;background:linear-gradient(90deg,var(--card),var(--line),var(--card));background-size:200% 100%;animation:sk 1.2s infinite}@keyframes sk{to{background-position:-200% 0}}
 @media (max-width:640px){.hero p{display:none}.fchips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.fc{white-space:nowrap;flex:none}.layout{grid-template-columns:1fr;gap:8px}.side{display:none}.catsel{display:block;width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:600}.grid{grid-template-columns:repeat(2,1fr);gap:8px}body.d1 .grid{grid-template-columns:1fr}body.d3 .grid{grid-template-columns:repeat(3,1fr);gap:6px}body.d3 .pc h2{font-size:.72rem}body.d3 .price{font-size:.9rem}body.d3 .meta,body.d3 .note{display:none}body.d3 .buy{font-size:.72rem;padding:7px 4px}body.d3 .acts button{font-size:.65rem;padding:4px 6px}.dens span{display:none}.buy{padding:8px;font-size:.8125rem}.wrap{padding:0 10px 96px}.top{margin:0 -10px 12px}.pc h2{font-size:.85rem}.price{font-size:1.05rem}.old{display:block;margin:0}}
-</style>
-<style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style></head>
+.srch{flex:1;max-width:560px;margin:0 auto}.wa-top{background:#25d366;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}.carrossel{position:relative;overflow:hidden;border-radius:16px;margin:14px auto;max-width:1100px;background:linear-gradient(90deg,#0b2a5b,#123f7d);color:#fff}.carrossel a{display:flex;align-items:center;gap:18px;color:#fff;text-decoration:none;padding:14px}.carrossel img{width:150px;height:110px;object-fit:cover;border-radius:12px}.carrossel .cp{font-size:1.6rem;font-weight:800;color:#ffd400}</style>
+<style>artifact-sync,artifact-local{display:contents}.srch{flex:1;max-width:560px;margin:0 auto}.wa-top{background:#25d366;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}.carrossel{position:relative;overflow:hidden;border-radius:16px;margin:14px auto;max-width:1100px;background:linear-gradient(90deg,#0b2a5b,#123f7d);color:#fff}.carrossel a{display:flex;align-items:center;gap:18px;color:#fff;text-decoration:none;padding:14px}.carrossel img{width:150px;height:110px;object-fit:cover;border-radius:12px}.carrossel .cp{font-size:1.6rem;font-weight:800;color:#ffd400}</style><style>artifact-sync,artifact-local{display:contents}.srch{flex:1;max-width:560px;margin:0 auto}.wa-top{background:#25d366;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}.carrossel{position:relative;overflow:hidden;border-radius:16px;margin:14px auto;max-width:1100px;background:linear-gradient(90deg,#0b2a5b,#123f7d);color:#fff}.carrossel a{display:flex;align-items:center;gap:18px;color:#fff;text-decoration:none;padding:14px}.carrossel img{width:150px;height:110px;object-fit:cover;border-radius:12px}.carrossel .cp{font-size:1.6rem;font-weight:800;color:#ffd400}</style><style>artifact-sync,artifact-local{display:contents}.srch{flex:1;max-width:560px;margin:0 auto}.wa-top{background:#25d366;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}.carrossel{position:relative;overflow:hidden;border-radius:16px;margin:14px auto;max-width:1100px;background:linear-gradient(90deg,#0b2a5b,#123f7d);color:#fff}.carrossel a{display:flex;align-items:center;gap:18px;color:#fff;text-decoration:none;padding:14px}.carrossel img{width:150px;height:110px;object-fit:cover;border-radius:12px}.carrossel .cp{font-size:1.6rem;font-weight:800;color:#ffd400}</style></head>
 <body>
 <div class="wrap" id="app"></div>
 <noscript><p style="padding:24px;text-align:center">Ative o JavaScript para ver as ofertas.</p></noscript>
@@ -230,13 +230,13 @@ var g=el('div','grid');items.forEach(function(l){g.appendChild(card(l))});box.ap
 function setDens(n){dens=n;try{localStorage.setItem('ofertas_dens',String(n))}catch(e){}document.body.className='d'+n;render()}
 var VIRT={'__promo':1,'__coupon':1};
 var PAGE=30,curPage=1,lastKey='';
-var sortKey='recent',onlyPromo=false,onlyShip=false,maxPrice=0;
+var sortKey='recent',onlyPromo=false,onlyShip=false,maxPrice=0,onlyOut=false;
 function priceNum(l){var n=num(l.price);return isNaN(n)?null:n}
 function cmp(k){
 if(k==='low'||k==='high')return function(a,b){var x=priceNum(a),y=priceNum(b);if(x===null&&y===null)return byRecent(a,b);if(x===null)return 1;if(y===null)return -1;return k==='low'?x-y:y-x};
 if(k==='disc')return function(a,b){return (active(b)?pct(b):0)-(active(a)?pct(a):0)||byRecent(a,b)};
 return byRecent}
-function passes(l){if(onlyPromo&&!active(l))return false;if(onlyShip&&!l.freeShip)return false;if(maxPrice){var n=priceNum(l);if(n===null||n>maxPrice)return false}return true}
+function passes(l){if(onlyOut)return !!l.unavailable;if(l.unavailable)return false;if(onlyPromo&&!active(l))return false;if(onlyShip&&!l.freeShip)return false;if(maxPrice){var n=priceNum(l);if(n===null||n>maxPrice)return false}return true}
 function filtersOn(){return sortKey!=='recent'||onlyPromo||onlyShip||maxPrice>0}
 function clearFilters(){sortKey='recent';onlyPromo=false;onlyShip=false;maxPrice=0;fillMain()}
 function toolBar(count,extra){
@@ -253,6 +253,7 @@ var f=el('div','fchips');
 function chip(t,on,fn){var b=el('button','fc'+(on?' on':''),t);b.onclick=fn;f.appendChild(b)}
 chip('🔥 Só ofertas',onlyPromo,function(){onlyPromo=!onlyPromo;fillMain()});
 chip('🚚 Frete grátis',onlyShip,function(){onlyShip=!onlyShip;fillMain()});
+chip('📦 Indisponíveis ('+data.links.filter(function(l){return l.unavailable}).length+')',onlyOut,function(){onlyOut=!onlyOut;fillMain()});
 [50,100,200].forEach(function(v){chip('Até R$ '+v,maxPrice===v,function(){maxPrice=maxPrice===v?0:v;fillMain()})});
 if(filtersOn()){var c=el('button','fc clr','Limpar');c.onclick=clearFilters;f.appendChild(c)}
 w.appendChild(f);return w}
@@ -293,7 +294,7 @@ si.oninput=function(){q=si.value;fillMain()};sw.appendChild(si);in_.appendChild(
 var tb=el('button','themebtn');function isDark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 tb.textContent=isDark()?'☀️':'🌙';tb.setAttribute('aria-label','Alternar tema claro ou escuro');
 tb.onclick=function(){var n=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('ofertas_tema',n)}catch(e){}tb.textContent=n==='dark'?'☀️':'🌙'};
-in_.appendChild(tb);
+var wa0=data.whatsapp&&okUrl(data.whatsapp,WA);if(wa0){var wb=el('a','wa-top','WhatsApp');wb.href=wa0;wb.target='_blank';in_.appendChild(wb)}in_.appendChild(tb);
 top.appendChild(in_);app.appendChild(top);
 
 if(isOwner){
@@ -308,12 +309,7 @@ if(panel==='cfg')app.appendChild(cfgForm());
 if(panel==='precos')app.appendChild(precosForm())}
 
 var tg=data.telegram&&okUrl(data.telegram,TG),wa=data.whatsapp&&okUrl(data.whatsapp,WA);
-if(cat===null&&!q&&(tg||wa)){
-var hr=el('div','hero');var tx=el('div');tx.appendChild(el('h2','','Receba as ofertas primeiro'));tx.appendChild(el('p','',data.bio));hr.appendChild(tx);
-var ct=el('div','cta');
-if(tg){var a=el('a','cb tg','Telegram');a.href=tg;a.target='_blank';a.rel='noopener noreferrer';ct.appendChild(a)}
-if(wa){var w=el('a','cb wa',/\/channel\//i.test(wa)?'Canal do WhatsApp':'Grupo do WhatsApp');w.href=wa;w.target='_blank';w.rel='noopener noreferrer';ct.appendChild(w)}
-hr.appendChild(ct);app.appendChild(hr)}
+if(cat===null&&!q){var promo=data.links.filter(function(l){return active(l)&&!l.unavailable&&(l.imgs||[]).length}).slice(0,6);if(promo.length){var car=el('div','carrossel');app.appendChild(car);var ci=0;function showCar(){var l=promo[ci%promo.length];car.innerHTML='';var a=el('a');a.href=l.url;a.target='_blank';var im=document.createElement('img');im.src=l.imgs[0];a.appendChild(im);var tx=el('div');tx.appendChild(el('div','',l.title));tx.appendChild(el('div','cp',l.price));tx.appendChild(el('div','','Ver oferta ›'));a.appendChild(tx);car.appendChild(a);ci++}showCar();setInterval(showCar,4000)}}
 var tr=el('div','trust');['✔ Links oficiais do Mercado Livre','✔ Ofertas selecionadas','✔ Atualizado com frequência'].forEach(function(t){tr.appendChild(el('span','',t))});app.appendChild(tr);
 
 var lay=el('div','layout');
