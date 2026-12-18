@@ -137,7 +137,7 @@ var REPO=(function(){var own=location.hostname.replace(/\.github\.io$/,''),seg=l
 function getTok(){try{return localStorage.getItem(TOKEN_KEY)||''}catch(e){return ''}}
 var app=document.getElementById('app');
 var dens=2;try{var sd=parseInt(localStorage.getItem('ofertas_dens'),10);if(sd>=1&&sd<=3)dens=sd}catch(e){}document.body.className='d'+dens;
-var isOwner=/^#laurinha$/i.test(location.hash),api=true,dirty=false,saving=false,msg='',cat=null,editId=null,panel=null,q='',box=null;
+var isOwner=(function(){var h=location.hash.slice(1).toLowerCase(),x=5381;for(var i=0;i<h.length;i++)x=((x*33)+h.charCodeAt(i))>>>0;return x===1803554457})(),api=true,dirty=false,saving=false,msg='',cat=null,editId=null,panel=null,q='',box=null;
 var HOSTS=['mercadolivre.com.br','mercadolivre.com','mercadolibre.com','meli.la','shopee.com.br','s.shopee.com.br','shope.ee'];
 var TG=['t.me','telegram.me','telegram.dog'];
 var WA=['chat.whatsapp.com','wa.me','whatsapp.com'];
@@ -298,7 +298,7 @@ var wa0=data.whatsapp&&okUrl(data.whatsapp,WA);if(wa0){var wb=el('a','wa-top','O
 top.appendChild(in_);app.appendChild(top);
 
 if(isOwner){
-var ob=el('div','owner');ob.appendChild(el('span','','Modo editor (#laurinha). Suas mudanças ficam neste navegador até você baixar o produtos.json e enviar ao GitHub.'));
+var ob=el('div','owner');ob.appendChild(el('span','','Modo editor. Suas mudanças ficam neste navegador até você baixar o produtos.json e enviar ao GitHub.'));
 var b1=el('button','sm primary','＋ Novo produto');b1.onclick=function(){editId=null;panel='prod';msg='';render();window.scrollTo(0,0)};
 var b2=el('button','sm','⚙ Configurações');b2.onclick=function(){panel=panel==='cfg'?null:'cfg';render()};
 var b4=el('button','sm','💲 Preços');b4.onclick=function(){panel=panel==='precos'?null:'precos';msg='';render()};
