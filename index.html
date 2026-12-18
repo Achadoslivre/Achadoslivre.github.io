@@ -292,7 +292,7 @@ in_.appendChild(lg);
 var sw=el('div','srch');var si=document.createElement('input');si.type='search';si.placeholder='Buscar produtos…';si.value=q;
 si.oninput=function(){q=si.value;fillMain()};sw.appendChild(si);in_.appendChild(sw);
 var tb=el('button','themebtn');function isDark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
-function paintTb(){var d=isDark();tb.textContent=d?'☀️':'🌙';tb.style.cssText='width:72px;height:36px;border-radius:999px;border:0;color:#fff;font-size:18px;text-align:'+(d?'left':'right')+';padding:0 10px;background:'+(d?'#e33':'#111')}paintTb();tb.setAttribute('aria-label','Alternar tema claro ou escuro');
+function paintTb(){var d=isDark();tb.textContent=d?'☀️':'🌙';tb.style.cssText='width:72px;height:36px;border-radius:999px;border:0;color:#fff;font-size:18px;text-align:'+(d?'left':'right')+';padding:0 10px;background:'+(d?'linear-gradient(90deg,#ff7a00,#ff2e63)':'linear-gradient(90deg,#0057ff,#00d4c5)')}paintTb();tb.setAttribute('aria-label','Alternar tema claro ou escuro');
 tb.onclick=function(){var n=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('ofertas_tema',n)}catch(e){}paintTb()};
 var wa0=data.whatsapp&&okUrl(data.whatsapp,WA);if(wa0){var wb=el('a','wa-top','Ofertas no WhatsApp');wb.href=wa0;wb.target='_blank';in_.appendChild(wb)}in_.appendChild(tb);
 top.appendChild(in_);app.appendChild(top);
