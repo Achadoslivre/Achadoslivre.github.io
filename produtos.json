@@ -44,7 +44,9 @@
       "price": "R$ 100,64",
       "oldPrice": "R$ 172,90",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_670795-MLA118280603132_102026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_670795-MLA118280603132_102026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_761733-MLA122191144903_112026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_996075-MLA120420593140_112026-F.webp"
       ],
       "code": "",
       "cat": "Cozinha e Utilidades",
@@ -55,7 +57,10 @@
       "checked": 1797608201290,
       "installments": "3x de R$ 33,55 sem juros",
       "id": "m3np0fxj",
-      "brand": "Mondial"
+      "brand": "Mondial",
+      "until": "",
+      "coupon": "",
+      "note": ""
     },
     {
       "id": "mx0vpu3b",
@@ -684,5 +689,5 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797634421757
+  "updated": 1797634605643
 }
