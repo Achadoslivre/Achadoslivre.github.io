@@ -50,7 +50,7 @@ const palavras = (s) => new Set(semAcento(s).split(/[^a-z0-9]+/).filter((w) => w
 
 for (const l of links) {
   if (!l.url) { ignorados.push(l.title); continue; }
-  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null;
+  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false;
   try {
     const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
     const html = await r.text();
@@ -66,15 +66,20 @@ for (const l of links) {
     const inst = cartao.match(/(\d+)x\s*R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*sem juros/);
     if (inst) parcelas = inst[1] + 'x de ' + brl(num(inst[2].replace(/\s/g, ''))) + ' sem juros';
     if (cartao) frete = /Frete grátis/.test(cartao);
+    semEstoque = /produto indisponível|anúncio pausado|sem estoque/i.test(texto.slice(0, corte > 0 ? corte : 3000));
   } catch {}
   // segurança: a página tem que ser do mesmo produto (alguma palavra do título em comum)
   const doSite = palavras(l.title), daPagina = palavras(tituloPagina);
   const mesmoProduto = [...doSite].some((w) => daPagina.has(w));
   const antesNum = num(l.price);
-  if (!isFinite(preco) || preco <= 0 || !mesmoProduto || (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4))) {
-    ignorados.push(l.title);
+  if (semEstoque && mesmoProduto) {
+    if (!l.unavailable) console.log(`- INDISPONÍVEL: ${l.title.slice(0, 50)}`);
+    l.unavailable = true; l.checked = Date.now(); atualizados++;
     continue;
   }
+  // falha de leitura não é falta de estoque: mantém como estava e avisa
+  if (!isFinite(preco) || preco <= 0 || !mesmoProduto) { ignorados.push(l.title); continue; }
+  if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { ignorados.push(l.title); continue; }
   const antes = l.price;
   l.price = brl(preco);
   if (isFinite(antigo) && antigo > preco) { l.oldPrice = brl(antigo); l.promo = true; }
