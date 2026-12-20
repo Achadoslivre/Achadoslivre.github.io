@@ -877,12 +877,14 @@
       "title": "Tênis Flyer Runner Mesh Bdp Puma",
       "price": "R$ 199,99",
       "oldPrice": "R$ 349,99",
-      "code": "MLB65661155",
+      "code": "M84VTN-8KF9",
       "cat": "Calçados",
-      "brand": "",
+      "brand": "Puma",
       "url": "https://meli.la/22RWUYb",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_952078-MLA106636612396_022026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_952078-MLA106636612396_022026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_707936-MLA107288213159_022026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_703227-MLA106636641724_022026-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -920,7 +922,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772584288,
+  "updated": 1797772655766,
   "fila": [],
   "filaErros": []
 }
