@@ -967,15 +967,98 @@
       "note": "",
       "ts": 1797772924966,
       "checked": 1797772924966
+    },
+    {
+      "id": "xc5y4sgh",
+      "title": "Sandália Feminina Rasteira Confortável Com Pingente Vizzano",
+      "price": "R$ 99,90",
+      "oldPrice": "R$ 119,90",
+      "code": "MLB4339278985",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/2v7rxAq",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_923195-MLB120592335486_112026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797773588352,
+      "checked": 1797773588352
+    },
+    {
+      "id": "r2ydqyi7",
+      "title": "Sandália Feminina Salto Bloco Quadrado Novidade Fashion Moda",
+      "price": "R$ 65,95",
+      "oldPrice": "R$ 78,90",
+      "code": "MLB4218786400",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/2y15R4G",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_925365-MLB115859559499_082026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797773590372,
+      "checked": 1797773590372
+    },
+    {
+      "id": "rrxht32e",
+      "title": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
+      "price": "R$ 99,54",
+      "oldPrice": "R$ 119,93",
+      "code": "MLB3605168503",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/2Bh71tk",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_634270-MLB117045651250_102026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797773592389,
+      "checked": 1797773592389
+    },
+    {
+      "id": "t6hvp60c",
+      "title": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
+      "price": "R$ 92,00",
+      "oldPrice": "R$ 115,95",
+      "code": "MLB2968947860",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/2sbXL1o",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_815817-MLB104123956083_012026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797773594493,
+      "checked": 1797773594493
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797773574607,
-  "fila": [
-    "https://meli.la/2v7rxAq",
-    "https://meli.la/2y15R4G",
-    "https://meli.la/2Bh71tk",
-    "https://meli.la/2sbXL1o"
-  ],
+  "updated": 1797773595995,
+  "fila": [],
   "filaErros": []
 }
