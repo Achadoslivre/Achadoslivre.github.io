@@ -831,12 +831,14 @@
       "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
       "price": "R$ 109,90",
       "oldPrice": "R$ 229,99",
-      "code": "MLB5408593708",
+      "code": "M84VTN-1ZME",
       "cat": "Calçados",
       "brand": "",
       "url": "https://meli.la/25Y2y5G",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_974922-MLB118087970434_102026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_974922-MLB118087970434_102026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_727838-MLA106862284149_022026-F-tnis-casual-kappa-zenit-masculino-unissex-conforto-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_823146-MLB116464816367_082026-F-tnis-casual-kappa-zenit-masculino-unissex-conforto-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -847,32 +849,12 @@
       "note": "",
       "ts": 1797771847823,
       "checked": 1797771847823
-    },
-    {
-      "id": "aooov7uu",
-      "title": "Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med",
-      "price": "R$ 16,90",
-      "oldPrice": "R$ 39,98",
-      "code": "MLB4046344649",
-      "cat": "Ciclismo",
-      "brand": "",
-      "url": "https://meli.la/2q7UMUX",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_819231-MLB123628409623_122026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": false,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797772213192,
-      "checked": 1797772213192
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772214982,
-  "fila": [],
+  "updated": 1797772257363,
+  "fila": [
+    "https://meli.la/2q7UMUX"
+  ],
   "filaErros": []
 }
