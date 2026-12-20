@@ -963,32 +963,13 @@
       "note": "",
       "ts": 1797772924966,
       "checked": 1797772924966
-    },
-    {
-      "id": "efiyv1aq",
-      "title": "Sandália Feminina Rasteira Confortável Com Pingente Vizzano",
-      "price": "R$ 99,90",
-      "oldPrice": "R$ 119,90",
-      "code": "MLB4339278985",
-      "cat": "Calçados",
-      "brand": "",
-      "url": "https://meli.la/2v7rxAq",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_923195-MLB120592335486_112026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797773356243,
-      "checked": 1797773356243
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797773357772,
-  "fila": [],
+  "updated": 1797773373337,
+  "fila": [
+    "https://meli.la/2v7rxAq",
+    "https://meli.la/2y15R4G"
+  ],
   "filaErros": []
 }
