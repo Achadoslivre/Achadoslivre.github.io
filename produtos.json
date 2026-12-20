@@ -849,54 +849,14 @@
       "note": "",
       "ts": 1797771847823,
       "checked": 1797771847823
-    },
-    {
-      "id": "0eah2wtv",
-      "title": "Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med",
-      "price": "R$ 16,90",
-      "oldPrice": "R$ 39,98",
-      "code": "MLB4046344649",
-      "cat": "Ciclismo",
-      "brand": "",
-      "url": "https://meli.la/2q7UMUX",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_819231-MLB123628409623_122026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": false,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797772325468,
-      "checked": 1797772325468
-    },
-    {
-      "id": "ojk6u998",
-      "title": "Tênis Flyer Runner Mesh Bdp Puma",
-      "price": "R$ 199,99",
-      "oldPrice": "R$ 349,99",
-      "code": "MLB65661155",
-      "cat": "Calçados",
-      "brand": "",
-      "url": "https://meli.la/22RWUYb",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_952078-MLA106636612396_022026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "6x de R$ 33,33 sem juros",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797772328075,
-      "checked": 1797772328075
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772329576,
-  "fila": [],
+  "updated": 1797772351329,
+  "fila": [
+    "https://meli.la/2q7UMUX",
+    "https://meli.la/22RWUYb",
+    "https://meli.la/1w68q1v"
+  ],
   "filaErros": []
 }
