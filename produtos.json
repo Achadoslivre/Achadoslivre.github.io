@@ -919,12 +919,32 @@
       "note": "",
       "ts": 1797772374259,
       "checked": 1797772374259
+    },
+    {
+      "id": "r6yce5bj",
+      "title": "Sandália Babuche Antiderrapante Leve Macia Confortável",
+      "price": "R$ 38,94",
+      "oldPrice": "R$ 74,90",
+      "code": "MLB5314583074",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/2urj7uY",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_830677-MLB107505825713_022026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797772860070,
+      "checked": 1797772860070
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772846445,
-  "fila": [
-    "https://meli.la/2urj7uY"
-  ],
+  "updated": 1797772861598,
+  "fila": [],
   "filaErros": []
 }
