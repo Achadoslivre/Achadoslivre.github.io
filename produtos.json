@@ -975,12 +975,14 @@
       "title": "Sandália Feminina Rasteira Confortável Com Pingente Vizzano",
       "price": "R$ 99,90",
       "oldPrice": "R$ 119,90",
-      "code": "MLB4339278985",
+      "code": "M84VTN-Y2WM",
       "cat": "Calçados",
-      "brand": "",
+      "brand": "Vizzano",
       "url": "https://meli.la/2v7rxAq",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_923195-MLB120592335486_112026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_923195-MLB120592335486_112026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_892776-MLB120591357872_112026-F-sandalia-feminina-rasteira-confortavel-com-pingente-vizzano-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_650846-MLB122370252921_112026-F-sandalia-feminina-rasteira-confortavel-com-pingente-vizzano-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -1065,7 +1067,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797774034282,
+  "updated": 1797774086197,
   "fila": [],
   "filaErros": []
 }
