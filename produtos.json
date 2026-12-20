@@ -849,12 +849,32 @@
       "note": "",
       "ts": 1797771847823,
       "checked": 1797771847823
+    },
+    {
+      "id": "f1ygm0cr",
+      "title": "Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med",
+      "price": "R$ 16,90",
+      "oldPrice": "R$ 39,98",
+      "code": "MLB4046344649",
+      "cat": "Ciclismo",
+      "brand": "",
+      "url": "https://meli.la/2q7UMUX",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_819231-MLB123628409623_122026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": false,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797772289423,
+      "checked": 1797772289423
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772257363,
-  "fila": [
-    "https://meli.la/2q7UMUX"
-  ],
+  "updated": 1797772291329,
+  "fila": [],
   "filaErros": []
 }
