@@ -919,13 +919,54 @@
       "note": "",
       "ts": 1797772374259,
       "checked": 1797772374259
+    },
+    {
+      "id": "9mq1rlfs",
+      "title": "Sandália Babuche Antiderrapante Leve Macia Confortável",
+      "price": "R$ 38,94",
+      "oldPrice": "R$ 74,90",
+      "code": "MLB5314583074",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/2urj7uY",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_830677-MLB107505825713_022026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797772922571,
+      "checked": 1797772922571
+    },
+    {
+      "id": "mo3enqfp",
+      "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+      "price": "R$ 119,99",
+      "oldPrice": "R$ 289,99",
+      "code": "MLB5532075156",
+      "cat": "Calçados",
+      "brand": "",
+      "url": "https://meli.la/292qzxB",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_698189-MLB117166353073_092026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1797772924966,
+      "checked": 1797772924966
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772907161,
-  "fila": [
-    "https://meli.la/2urj7uY",
-    "https://meli.la/292qzxB"
-  ],
+  "updated": 1797772926468,
+  "fila": [],
   "filaErros": []
 }
