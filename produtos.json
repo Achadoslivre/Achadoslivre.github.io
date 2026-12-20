@@ -899,12 +899,14 @@
       "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
       "price": "R$ 109,90",
       "oldPrice": "R$ 169,99",
-      "code": "MLB4049279695",
+      "code": "M84VTN-81CB",
       "cat": "Calçados",
-      "brand": "",
+      "brand": "Kappa",
       "url": "https://meli.la/1w68q1v",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_957035-MLB116464211603_082026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_957035-MLB116464211603_082026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_943672-MLB105808702058_022026-F-tnis-kappa-park-20-original-unissex-caminhada-academia-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_722568-MLB108868218728_032026-F-tnis-kappa-park-20-original-unissex-caminhada-academia-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -918,7 +920,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797772375760,
+  "updated": 1797772584288,
   "fila": [],
   "filaErros": []
 }
