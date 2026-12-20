@@ -997,12 +997,14 @@
       "title": "Sandália Feminina Salto Bloco Quadrado Novidade Fashion Moda",
       "price": "R$ 65,95",
       "oldPrice": "R$ 78,90",
-      "code": "MLB4218786400",
+      "code": "M84VTN-DUDB",
       "cat": "Calçados",
-      "brand": "",
+      "brand": "Shekinah",
       "url": "https://meli.la/2y15R4G",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_925365-MLB115859559499_082026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_925365-MLB115859559499_082026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_909534-MLB72980402531_112023-F-sandalia-feminina-salto-bloco-quadrado-novidade-fashion-moda-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_764033-MLB72902536524_112023-F-sandalia-feminina-salto-bloco-quadrado-novidade-fashion-moda-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -1060,7 +1062,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797773720624,
+  "updated": 1797773901219,
   "fila": [],
   "filaErros": []
 }
