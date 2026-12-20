@@ -949,12 +949,14 @@
       "title": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
       "price": "R$ 119,99",
       "oldPrice": "R$ 289,99",
-      "code": "MLB5532075156",
+      "code": "M84VTN-4AY5",
       "cat": "Calçados",
-      "brand": "",
+      "brand": "Kappa",
       "url": "https://meli.la/292qzxB",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_698189-MLB117166353073_092026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_698189-MLB117166353073_092026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_965573-MLB114858062684_082026-F-tnis-kappa-pulse-rx-unissex-corrida-conforto-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_654960-MLB113423115635_062026-F-tnis-kappa-pulse-rx-unissex-corrida-conforto-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -965,98 +967,15 @@
       "note": "",
       "ts": 1797772924966,
       "checked": 1797772924966
-    },
-    {
-      "id": "qxshb9fe",
-      "title": "Sandália Feminina Rasteira Confortável Com Pingente Vizzano",
-      "price": "R$ 99,90",
-      "oldPrice": "R$ 119,90",
-      "code": "MLB4339278985",
-      "cat": "Calçados",
-      "brand": "",
-      "url": "https://meli.la/2v7rxAq",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_923195-MLB120592335486_112026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797773520919,
-      "checked": 1797773520919
-    },
-    {
-      "id": "ovcf1xup",
-      "title": "Sandália Feminina Salto Bloco Quadrado Novidade Fashion Moda",
-      "price": "R$ 65,95",
-      "oldPrice": "R$ 78,90",
-      "code": "MLB4218786400",
-      "cat": "Calçados",
-      "brand": "",
-      "url": "https://meli.la/2y15R4G",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_925365-MLB115859559499_082026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797773523118,
-      "checked": 1797773523118
-    },
-    {
-      "id": "xxpqm3q9",
-      "title": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
-      "price": "R$ 99,54",
-      "oldPrice": "R$ 119,93",
-      "code": "MLB3605168503",
-      "cat": "Calçados",
-      "brand": "",
-      "url": "https://meli.la/2Bh71tk",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_634270-MLB117045651250_102026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797773525270,
-      "checked": 1797773525270
-    },
-    {
-      "id": "95emwiso",
-      "title": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
-      "price": "R$ 92,00",
-      "oldPrice": "R$ 115,95",
-      "code": "MLB2968947860",
-      "cat": "Calçados",
-      "brand": "",
-      "url": "https://meli.la/2sbXL1o",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_815817-MLB104123956083_012026-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1797773527420,
-      "checked": 1797773527420
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797773528920,
-  "fila": [],
+  "updated": 1797773574607,
+  "fila": [
+    "https://meli.la/2v7rxAq",
+    "https://meli.la/2y15R4G",
+    "https://meli.la/2Bh71tk",
+    "https://meli.la/2sbXL1o"
+  ],
   "filaErros": []
 }
