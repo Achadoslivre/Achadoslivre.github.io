@@ -84,7 +84,7 @@ for (const l of links) {
   l.price = brl(preco);
   if (isFinite(antigo) && antigo > preco) { l.oldPrice = brl(antigo); l.promo = true; }
   else if (l.oldPrice && !(num(l.oldPrice) > preco)) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
-  if (parcelas) l.installments = parcelas; else delete l.installments;
+  if (!l.installmentsManual) { if (parcelas) l.installments = parcelas; else delete l.installments; }
   if (frete !== null) l.freeShip = frete;
   delete l.unavailable;
   l.checked = Date.now();
