@@ -492,6 +492,16 @@ c.appendChild(sel);c.appendChild(cn);
 var brand=field(c,'Marca (opcional)','Ex.: Samsung',cur&&cur.brand);
 var pp=pair(c,function(w){var i=field(w,'Preço original (opcional)','R$ 0,00',cur&&cur.oldPrice?money(cur.oldPrice):'');maskMoney(i);return i},function(w){var i=field(w,'Preço com desconto','R$ 0,00',cur&&cur.price?money(cur.price):'');maskMoney(i);return i});
 var old=pp[0],price=pp[1];
+c.appendChild(el('label','','Parcelas sem juros (opcional)'));
+var instSel=document.createElement('select');
+var m0=/^(\d+)x/.exec((cur&&cur.installments)||''),inst0=m0?m0[1]:'';
+var nlist=[2,3,4,5,6,7,8,9,10,12,15,18,20,24];if(inst0&&nlist.indexOf(+inst0)<0)nlist.push(+inst0);nlist.sort(function(a,b){return a-b});
+var o0=document.createElement('option');o0.value='';o0.textContent='Sem parcelamento';instSel.appendChild(o0);
+nlist.forEach(function(n){var o=document.createElement('option');o.value=String(n);o.textContent=n+'x sem juros';instSel.appendChild(o)});
+instSel.value=inst0;c.appendChild(instSel);
+var instPrev=el('div','meta');instPrev.style.marginTop='4px';c.appendChild(instPrev);
+function updInst(){var n=parseInt(instSel.value,10)||0,p=num(price.value);instPrev.textContent=n?(p>0?'Vai aparecer: '+n+'x de '+brl(Math.round(p/n*100)/100)+' sem juros (preço com desconto ÷ parcelas)':'Informe o preço com desconto para calcular a parcela.'):''}
+instSel.onchange=updInst;price.addEventListener('input',updInst);updInst();
 var pm=pair(c,function(w){return field(w,'Oferta válida até (opcional)','',cur&&cur.until,{type:'date'})},function(w){return field(w,'Cupom (opcional)','CODIGO10',cur&&cur.coupon)});
 var until=pm[0],coupon=pm[1];
 function ck(label,val){var l=el('label','ck');var i=document.createElement('input');i.type='checkbox';i.checked=!!val;l.appendChild(i);l.appendChild(document.createTextNode(label));c.appendChild(l);return i}
@@ -516,6 +526,10 @@ if(old.value.trim()&&!(o>p)){err.textContent='O preço original precisa ser maio
 var bad=pin.some(function(x){var v=x.value.trim();return v&&!HEX.test(v)});if(bad){err.textContent='Foto inválida: use https://… ou fotos/nome.jpg';return}
 var cname=sel.value==='__new'?cn.value.trim().slice(0,40):sel.value;
 var o2={title:title.value.trim().slice(0,120),code:cv,url:u,imgs:pin.map(function(x){return x.value.trim()}).filter(Boolean).slice(0,3),cat:cname||'Outros',brand:brand.value.trim().slice(0,40),price:price.value.trim(),oldPrice:old.value.trim(),until:until.value,coupon:coupon.value.trim().slice(0,30),promo:promo.checked||!!until.value||!!old.value.trim(),freeShip:ship.checked,featured:feat.checked,note:note.value.trim().slice(0,200)};
+var nInst=parseInt(instSel.value,10)||0,pInst=num(price.value);
+var instStr=nInst&&pInst>0?nInst+'x de '+brl(Math.round(pInst/nInst*100)/100)+' sem juros':'';
+if(nInst&&!(pInst>0)){err.textContent='Para usar parcelas, informe o preço com desconto.';return}
+if(instSel.value!==inst0){o2.installments=instStr;o2.installmentsManual=!!nInst}else if(nInst){o2.installments=instStr}
 if(cur){Object.keys(o2).forEach(function(k){cur[k]=o2[k]});delete cur.img}
 else{o2.id=Date.now().toString(36);o2.ts=Date.now();data.links.push(o2)}
 editId=null;panel=null;msg='';touch()};
@@ -588,6 +602,7 @@ todo.push([l,np,no,s.out])}
 if(!todo.length){err.textContent='Nada mudou.';return}
 todo.forEach(function(t){var l=t[0],hadOld=!!l.oldPrice,priceChanged=t[1]!==(l.price?money(l.price):'')||t[2]!==(l.oldPrice?money(l.oldPrice):'');
 l.price=t[1];l.oldPrice=t[2];
+var mI=/^(\d+)x de .*sem juros$/i.exec(l.installments||'');if(mI&&priceChanged){var pn2=num(t[1]);if(pn2>0)l.installments=mI[1]+'x de '+brl(Math.round(pn2/mI[1]*100)/100)+' sem juros'}
 if(t[2])l.promo=true;else if(hadOld)l.promo=false;
 if(t[3])l.unavailable=true;else delete l.unavailable;
 if(priceChanged)l.checked=Date.now()});
