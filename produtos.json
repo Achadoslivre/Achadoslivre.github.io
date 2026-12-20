@@ -1045,12 +1045,13 @@
       "title": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
       "price": "R$ 92,00",
       "oldPrice": "R$ 115,95",
-      "code": "MLB2968947860",
+      "code": "M84VTN-9R1R",
       "cat": "Calçados",
-      "brand": "",
+      "brand": "Vizzano",
       "url": "https://meli.la/2sbXL1o",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_815817-MLB104123956083_012026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_815817-MLB104123956083_012026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_828789-MLA75379063267_032024-F-sandalia-feminina-classica-salto-alto-fino-vizzano-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -1064,7 +1065,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1797773972909,
+  "updated": 1797774034282,
   "fila": [],
   "filaErros": []
 }
