@@ -82,9 +82,24 @@ for (const l of links) {
   if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { ignorados.push(l.title); continue; }
   const antes = l.price;
   l.price = brl(preco);
+  // Promoção só existe se a loja mostra valor antigo maior que o preço agora.
+  // Se a loja não mostra valor antigo, a promoção acabou (ou não deu pra ler):
+  // apaga o valor antigo do site em vez de deixar desconto falso no ar.
+  // Pode esconder uma promoção real numa leitura falha, mas nunca inventa desconto.
   if (isFinite(antigo) && antigo > preco) { l.oldPrice = brl(antigo); l.promo = true; }
-  else if (l.oldPrice && !(num(l.oldPrice) > preco)) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
-  if (!l.installmentsManual) { if (parcelas) l.installments = parcelas; else delete l.installments; }
+  else { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
+  if (parcelas) {
+    // A loja mostrou parcela sem juros agora: vale a da loja, mais atual que a manual.
+    l.installments = parcelas; delete l.installmentsManual;
+  } else if (l.installmentsManual && l.installments) {
+    // Parcela escolhida à mão no editor: mantém a quantidade, recalcula o valor
+    // pelo preço novo, pra não ficar parcela velha quando o preço muda.
+    const qtd = parseInt((String(l.installments).match(/^(\d+)x/) || [])[1], 10);
+    if (qtd >= 2) l.installments = qtd + 'x de ' + brl(preco / qtd) + ' sem juros';
+    else { delete l.installments; delete l.installmentsManual; }
+  } else {
+    delete l.installments;
+  }
   if (frete !== null) l.freeShip = frete;
   if (!l.unavailableManual) delete l.unavailable;
   l.checked = Date.now();
