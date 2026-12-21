@@ -145,6 +145,11 @@ var WA=['chat.whatsapp.com','wa.me','whatsapp.com'];
 var HEX=/^(https:\/\/|fotos\/|\.\/fotos\/)/;
 var PRESET=['Celulares e Smartphones','Informática','Eletrônicos e Áudio','TV e Vídeo','Games','Câmeras e Acessórios','Instrumentos Musicais','Eletrodomésticos','Casa e Móveis','Jardim e Ar Livre','Piscinas e Acessórios','Cozinha e Utilidades','Garrafas e Copos Térmicos','Cama, Mesa e Banho','Limpeza e Lavanderia','Moda e Acessórios','Bolsas e Mochilas','Calçados','Joias e Relógios','Beleza e Perfumaria','Saúde e Suplementos','Esporte e Fitness','Camping, Caça e Pesca','Ciclismo','Bebês e Crianças','Brinquedos e Hobbies','Festas e Descartáveis','Ferramentas e Construção','Automotivo','Pet Shop','Papelaria e Escritório','Livros','Supermercado','Alimentos e Bebidas'];
 
+var LANG='pt';try{LANG=localStorage.getItem('ofertas_lang')==='en'?'en':'pt'}catch(e){}
+function T(a,b){return LANG==='en'?b:a}
+var CATEN={'Celulares e Smartphones':'Phones & Smartphones','Informática':'Computers','Eletrônicos e Áudio':'Electronics & Audio','TV e Vídeo':'TV & Video','Games':'Games','Câmeras e Acessórios':'Cameras & Accessories','Instrumentos Musicais':'Musical Instruments','Eletrodomésticos':'Home Appliances','Casa e Móveis':'Home & Furniture','Jardim e Ar Livre':'Garden & Outdoors','Piscinas e Acessórios':'Pools & Accessories','Cozinha e Utilidades':'Kitchen & Utilities','Garrafas e Copos Térmicos':'Thermal Bottles & Cups','Cama, Mesa e Banho':'Bed, Table & Bath','Limpeza e Lavanderia':'Cleaning & Laundry','Moda e Acessórios':'Fashion & Accessories','Bolsas e Mochilas':'Bags & Backpacks','Calçados':'Shoes','Joias e Relógios':'Jewelry & Watches','Beleza e Perfumaria':'Beauty & Perfume','Saúde e Suplementos':'Health & Supplements','Esporte e Fitness':'Sports & Fitness','Camping, Caça e Pesca':'Camping, Hunting & Fishing','Ciclismo':'Cycling','Bebês e Crianças':'Babies & Kids','Brinquedos e Hobbies':'Toys & Hobbies','Festas e Descartáveis':'Parties & Disposables','Ferramentas e Construção':'Tools & Construction','Automotivo':'Automotive','Pet Shop':'Pet Shop','Papelaria e Escritório':'Stationery & Office','Livros':'Books','Supermercado':'Supermarket','Alimentos e Bebidas':'Food & Drinks','Outros':'Others'};
+function catLabel(c){return LANG==='en'?(CATEN[c]||c):c}
+function instLabel(x){return LANG==='en'?String(x).replace(' de ',' of ').replace('sem juros','interest-free'):x}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function okUrl(v,list){try{var u=new URL(String(v).trim());if(u.protocol!=='https:')return null;
 var h=u.hostname.toLowerCase();
@@ -167,9 +172,9 @@ function maskMoney(i){i.oninput=function(){var d=i.value.replace(/\D/g,'').repla
 
 function U(l){return /^https?:\/\//i.test(String(l.url||''))?l.url:''}
 function storeLabel(u){var h='';try{h=new URL(u).hostname.toLowerCase()}catch(e){}
-if(/meli\.la|mercadoli(vre|bre)/.test(h))return 'Ver no Mercado Livre';
-if(/shopee|shope\.ee/.test(h))return 'Ver na Shopee';
-return 'Ver oferta'}
+if(/meli\.la|mercadoli(vre|bre)/.test(h))return T('Ver no Mercado Livre','View on Mercado Livre');
+if(/shopee|shope\.ee/.test(h))return T('Ver na Shopee','View on Shopee');
+return T('Ver oferta','View deal')}
 function hq(u){return /mlstatic\.com/.test(u)?String(u).replace(/(\/D_[A-Z_]*?NP_)(?!2X_)(?=\d)/,function(a,b){return b+'2X_'}):u}
 function fb(i,u){i.onerror=function(){i.onerror=null;i.src=u}}
 function gallery(l){
@@ -198,26 +203,26 @@ return ph}
 function card(l){
 var c=el('div','pc');c.appendChild(gallery(l));
 var b=el('div','body');
-b.appendChild(el('div','meta',(l.brand?l.brand+' · ':'')+(l.cat||'Outros')+(l.code?' · ID '+l.code:'')));
+b.appendChild(el('div','meta',(l.brand?l.brand+' · ':'')+catLabel(l.cat||'Outros')+(l.code?' · ID '+l.code:'')));
 var h2=el('h2');var ta=el('a','',l.title);ta.href=U(l)||'#';ta.target='_blank';ta.rel='noopener noreferrer sponsored';h2.appendChild(ta);b.appendChild(h2);
 if(l.price||l.oldPrice){var pc=pct(l);if(pc>0&&active(l)){var d=el('div');d.appendChild(el('span','old',money(l.oldPrice)));b.appendChild(d)}
 b.appendChild(el('div','price',money(l.price)));
-if(l.installments)b.appendChild(el('div','save',l.installments));
-if(l.freeShip)b.appendChild(el('div','frete','Frete grátis'))}
-if(l.checked){var cd=new Date(l.checked);b.appendChild(el('div','meta','Preço conferido em '+cd.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})))}
+if(l.installments)b.appendChild(el('div','save',instLabel(l.installments)));
+if(l.freeShip)b.appendChild(el('div','frete',T('Frete grátis','Free shipping')))}
+if(l.checked){var cd=new Date(l.checked);b.appendChild(el('div','meta',T('Preço conferido em ','Price checked on ')+cd.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})))}
 var tg=el('div','tags');
-if(active(l)){tg.appendChild(el('span','tag g','OFERTA'));if(l.until)tg.appendChild(el('span','tag','até '+brDate(l.until)))}
+if(active(l)){tg.appendChild(el('span','tag g',T('OFERTA','DEAL')));if(l.until)tg.appendChild(el('span','tag',T('até ','until ')+brDate(l.until)))}
 if(isOwner&&l.promo&&expired(l))tg.appendChild(el('span','tag','promoção vencida'));
 
-if(l.unavailable)tg.appendChild(el('span','tag','INDISPONÍVEL'));
-if(l.ts&&Date.now()-l.ts<3*864e5)tg.appendChild(el('span','tag','NOVO'));
+if(l.unavailable)tg.appendChild(el('span','tag',T('INDISPONÍVEL','UNAVAILABLE')));
+if(l.ts&&Date.now()-l.ts<3*864e5)tg.appendChild(el('span','tag',T('NOVO','NEW')));
 if(tg.childNodes.length)b.appendChild(tg);
 if(l.note)b.appendChild(el('p','note',l.note));
-if(l.coupon){var cb=el('button','sm','Cupom: '+l.coupon+' (copiar)');cb.onclick=function(){copy(l.coupon,cb)};b.appendChild(cb)}
-var buy=el('a','buy',storeLabel(l.url));buy.href=U(l)||'#';buy.target='_blank';buy.rel='noopener noreferrer sponsored';if(!U(l)){buy.removeAttribute('href');buy.style.opacity='.5';buy.textContent='Link indisponível'}b.appendChild(buy);
+if(l.coupon){var cb=el('button','sm',T('Cupom: ','Coupon: ')+l.coupon+T(' (copiar)',' (copy)'));cb.onclick=function(){copy(l.coupon,cb)};b.appendChild(cb)}
+var buy=el('a','buy',storeLabel(l.url));buy.href=U(l)||'#';buy.target='_blank';buy.rel='noopener noreferrer sponsored';if(!U(l)){buy.removeAttribute('href');buy.style.opacity='.5';buy.textContent=T('Link indisponível','Link unavailable')}b.appendChild(buy);
 var ac=el('div','acts');
-var cp=el('button','sm','Copiar link');cp.onclick=function(){copy(U(l),cp)};ac.appendChild(cp);
-var wsh=el('a','sm','Enviar no WhatsApp');wsh.href='https://wa.me/?text='+encodeURIComponent('🔥 '+l.title+(l.price?' por '+money(l.price):'')+'\n'+U(l));wsh.target='_blank';wsh.rel='noopener noreferrer';ac.appendChild(wsh);
+var cp=el('button','sm',T('Copiar link','Copy link'));cp.onclick=function(){copy(U(l),cp)};ac.appendChild(cp);
+var wsh=el('a','sm',T('Enviar no WhatsApp','Send on WhatsApp'));wsh.href='https://wa.me/?text='+encodeURIComponent('🔥 '+l.title+(l.price?' por '+money(l.price):'')+'\n'+U(l));wsh.target='_blank';wsh.rel='noopener noreferrer';ac.appendChild(wsh);
 if(isOwner){
 var ed=el('button','sm','Editar');ed.onclick=function(){editId=l.id;panel='prod';msg='';render();window.scrollTo(0,0)};
 var dl=el('button','sm del','Excluir');dl.onclick=function(){if(!confirm('Excluir este produto?'))return;data.links=data.links.filter(function(x){return x.id!==l.id});if(editId===l.id)editId=null;touch()};
@@ -244,38 +249,38 @@ function filtersOn(){return sortKey!=='recent'||onlyPromo||onlyShip||maxPrice>0}
 function clearFilters(){sortKey='recent';onlyPromo=false;onlyShip=false;maxPrice=0;fillMain()}
 function toolBar(count,extra){
 var w=el('div','tools'),top=el('div','trow');
-top.appendChild(el('div','count',count+(count===1?' produto':' produtos')+(extra||'')));
+top.appendChild(el('div','count',count+(count===1?T(' produto',' product'):T(' produtos',' products'))+(extra||'')));
 var right=el('div','tright');
 if(cat&&!VIRT[cat]){var sb=el('button','sm','🔗 Copiar link da categoria');sb.onclick=function(){copy(location.href,sb)};right.appendChild(sb)}
 var sel=document.createElement('select');sel.className='sortsel';sel.setAttribute('aria-label','Ordenar');
-[['recent','Mais recentes'],['low','Menor preço'],['high','Maior preço'],['disc','Maior desconto']].forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=o[1];if(sortKey===o[0])op.selected=true;sel.appendChild(op)});
+[['recent',T('Mais recentes','Newest')],['low',T('Menor preço','Lowest price')],['high',T('Maior preço','Highest price')],['disc',T('Maior desconto','Biggest discount')]].forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=o[1];if(sortKey===o[0])op.selected=true;sel.appendChild(op)});
 sel.onchange=function(){sortKey=sel.value;fillMain()};right.appendChild(sel);
-var dd=el('div','dens');[[1,'Grande'],[2,'Médio'],[3,'Pequeno']].forEach(function(o){var b=el('button',o[0]===dens?'on':'',o[1]);b.onclick=function(){setDens(o[0])};dd.appendChild(b)});
+var dd=el('div','dens');[[1,T('Grande','Large')],[2,T('Médio','Medium')],[3,T('Pequeno','Small')]].forEach(function(o){var b=el('button',o[0]===dens?'on':'',o[1]);b.onclick=function(){setDens(o[0])};dd.appendChild(b)});
 right.appendChild(dd);top.appendChild(right);w.appendChild(top);
 var f=el('div','fchips');
 function chip(t,on,fn){var b=el('button','fc'+(on?' on':''),t);b.onclick=fn;f.appendChild(b)}
-chip('🔥 Só ofertas',onlyPromo,function(){onlyPromo=!onlyPromo;fillMain()});
-chip('🚚 Frete grátis',onlyShip,function(){onlyShip=!onlyShip;fillMain()});
-chip('📦 Indisponíveis ('+data.links.filter(function(l){return l.unavailable}).length+')',onlyOut,function(){onlyOut=!onlyOut;fillMain()});
-[50,100,200].forEach(function(v){chip('Até R$ '+v,maxPrice===v,function(){maxPrice=maxPrice===v?0:v;fillMain()})});
-if(filtersOn()){var c=el('button','fc clr','Limpar');c.onclick=clearFilters;f.appendChild(c)}
+chip(T('🔥 Só ofertas','🔥 Deals only'),onlyPromo,function(){onlyPromo=!onlyPromo;fillMain()});
+chip(T('🚚 Frete grátis','🚚 Free shipping'),onlyShip,function(){onlyShip=!onlyShip;fillMain()});
+chip(T('📦 Indisponíveis (','📦 Unavailable (')+data.links.filter(function(l){return l.unavailable}).length+')',onlyOut,function(){onlyOut=!onlyOut;fillMain()});
+[50,100,200].forEach(function(v){chip(T('Até R$ ','Up to R$ ')+v,maxPrice===v,function(){maxPrice=maxPrice===v?0:v;fillMain()})});
+if(filtersOn()){var c=el('button','fc clr',T('Limpar','Clear'));c.onclick=clearFilters;f.appendChild(c)}
 w.appendChild(f);return w}
 function fillMain(){
 box.innerHTML='';
 var term=q.trim().toLowerCase();
 if(!data.links.length){box.appendChild(el('div','empty',isOwner?'Nenhum produto ainda. Toque em “Novo produto” para começar.':(loadFailed?'Não foi possível carregar as ofertas agora. Atualize a página em alguns instantes.':'Novas ofertas em breve. Volte logo!')));return}
 var base,title;
-if(term){base=data.links.filter(function(l){return [l.title,l.brand,l.cat,l.note,l.code].join(' ').toLowerCase().indexOf(term)>-1});title='Resultados para “'+q.trim()+'”'}
-else if(cat==='__promo'){base=data.links.filter(active);title='🔥 Todas as ofertas'}
-else if(cat==='__coupon'){base=data.links.filter(function(l){return l.coupon});title='🏷️ Produtos com cupom'}
-else if(cat!==null){base=data.links.filter(function(l){return (l.cat||'Outros')===cat});title=cat}
-else{base=data.links;title='Todos os produtos'}
+if(term){base=data.links.filter(function(l){return [l.title,l.brand,l.cat,l.note,l.code].join(' ').toLowerCase().indexOf(term)>-1});title=T('Resultados para “','Results for “')+q.trim()+'”'}
+else if(cat==='__promo'){base=data.links.filter(active);title=T('🔥 Todas as ofertas','🔥 All deals')}
+else if(cat==='__coupon'){base=data.links.filter(function(l){return l.coupon});title=T('🏷️ Produtos com cupom','🏷️ Products with coupon')}
+else if(cat!==null){base=data.links.filter(function(l){return (l.cat||'Outros')===cat});title=catLabel(cat)}
+else{base=data.links;title=T('Todos os produtos','All products')}
 var list=base.filter(passes);
 var featFirst=sortKey==='recent'&&!term;
 list.sort(featFirst?function(a,b){return (b.featured?1:0)-(a.featured?1:0)||byRecent(a,b)}:cmp(sortKey));
 var key=[cat,q,sortKey,onlyPromo,onlyShip,maxPrice].join('|');if(key!==lastKey){curPage=1;lastKey=key}
 var pages=Math.max(1,Math.ceil(list.length/PAGE));if(curPage>pages)curPage=pages;
-box.appendChild(toolBar(list.length,pages>1?' · página '+curPage+' de '+pages:''));
+box.appendChild(toolBar(list.length,pages>1?T(' · página ',' · page ')+curPage+T(' de ',' of ')+pages:''));
 if(!list.length){var e=el('div','empty',term&&!filtersOn()?'Nada encontrado para “'+q.trim()+'”.':'Nenhum produto com esses filtros.');
 if(filtersOn()){e.appendChild(document.createElement('br'));var cb=el('button','sm','Limpar filtros');cb.style.marginTop='10px';cb.onclick=clearFilters;e.appendChild(cb)}
 box.appendChild(e);return}
@@ -283,21 +288,21 @@ section(title,list.slice((curPage-1)*PAGE,curPage*PAGE));
 if(pages>1)box.appendChild(pager(pages))}
 function pager(n){var w=el('div','pager');
 function go(p){curPage=p;fillMain();window.scrollTo({top:Math.max(0,box.getBoundingClientRect().top+window.scrollY-70),behavior:'smooth'})}
-var pv=el('button','','‹ Anterior');pv.disabled=curPage<=1;pv.onclick=function(){go(curPage-1)};w.appendChild(pv);
+var pv=el('button','',T('‹ Anterior','‹ Previous'));pv.disabled=curPage<=1;pv.onclick=function(){go(curPage-1)};w.appendChild(pv);
 var last=0;for(var i=1;i<=n;i++){if(i===1||i===n||Math.abs(i-curPage)<=1){if(i-last>1)w.appendChild(el('span','','…'));(function(i){var b=el('button',i===curPage?'on':'',String(i));b.onclick=function(){go(i)};w.appendChild(b)})(i);last=i}}
-var nx=el('button','','Próxima ›');nx.disabled=curPage>=n;nx.onclick=function(){go(curPage+1)};w.appendChild(nx);return w}
+var nx=el('button','',T('Próxima ›','Next ›'));nx.disabled=curPage>=n;nx.onclick=function(){go(curPage+1)};w.appendChild(nx);return w}
 
 function render(){
 app.innerHTML='';
 var top=el('div','top'),in_=el('div','in');
 var lg=el('button','logo');lg.appendChild(el('span','','🛒'));lg.appendChild(el('div','',data.title));lg.onclick=function(){cat=null;q='';panel=null;editId=null;render();window.scrollTo(0,0)};
 in_.appendChild(lg);
-var sw=el('div','srch');var si=document.createElement('input');si.type='search';si.placeholder='Buscar produtos…';si.value=q;
+var sw=el('div','srch');var si=document.createElement('input');si.type='search';si.placeholder=T('Buscar produtos…','Search products…');si.value=q;
 si.oninput=function(){q=si.value;fillMain()};sw.appendChild(si);in_.appendChild(sw);
 var tb=el('button','themebtn');function isDark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
 function paintTb(){var d=isDark();tb.textContent=d?'☀️':'🌙';tb.style.cssText='width:72px;height:36px;border-radius:999px;border:0;color:#fff;font-size:18px;text-align:'+(d?'left':'right')+';padding:0 10px;background:'+(d?'linear-gradient(90deg,#ff7a00,#ff2e63)':'linear-gradient(90deg,#0057ff,#00d4c5)')}paintTb();tb.setAttribute('aria-label','Alternar tema claro ou escuro');
 tb.onclick=function(){var n=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('ofertas_tema',n)}catch(e){}paintTb()};
-var wa0=data.whatsapp&&okUrl(data.whatsapp,WA);if(wa0){var wb=el('a','wa-top','Ofertas no WhatsApp');wb.href=wa0;wb.target='_blank';in_.appendChild(wb)}in_.appendChild(tb);
+var wa0=data.whatsapp&&okUrl(data.whatsapp,WA);if(wa0){var wb=el('a','wa-top',T('Ofertas no WhatsApp','Deals on WhatsApp'));wb.href=wa0;wb.target='_blank';in_.appendChild(wb)}var lb=el('button','themebtn',LANG==='en'?'EN':'PT');lb.style.cssText='width:56px;height:36px;border-radius:999px;border:0;color:#fff;font-weight:800;font-size:15px;background:linear-gradient(90deg,#0a8a4a,#0057ff)';lb.setAttribute('aria-label',T('Mudar idioma para inglês','Switch language to Portuguese'));lb.onclick=function(){LANG=LANG==='en'?'pt':'en';try{localStorage.setItem('ofertas_lang',LANG)}catch(e){}document.documentElement.lang=LANG==='en'?'en':'pt-BR';render()};in_.appendChild(lb);in_.appendChild(tb);
 top.appendChild(in_);app.appendChild(top);
 
 if(isOwner){
@@ -314,20 +319,20 @@ if(panel==='precos')app.appendChild(precosForm());
 if(panel==='fila')app.appendChild(filaForm())}
 
 var tg=data.telegram&&okUrl(data.telegram,TG),wa=data.whatsapp&&okUrl(data.whatsapp,WA);
-if(cat===null&&!q){var promo=data.links.filter(function(l){return active(l)&&!l.unavailable&&(l.imgs||[]).length}).slice(0,6);if(promo.length){var car=el('div','carrossel');app.appendChild(car);var ci=0;function showCar(){var l=promo[ci%promo.length];car.innerHTML='';var a=el('a');a.href=U(l)||'#';a.target='_blank';var im=document.createElement('img');im.src=l.imgs[0];a.appendChild(im);var tx=el('div');tx.appendChild(el('div','',l.title));tx.appendChild(el('div','cp',l.price));tx.style.paddingRight='56px';var lg2=document.createElement('img');lg2.src='logo.png';lg2.style.cssText='position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%';car.appendChild(lg2);tx.appendChild(el('div','','Ver oferta ›'));a.appendChild(tx);car.appendChild(a);ci++}showCar();setInterval(showCar,4000)}}
-var tr=el('div','trust');['✔ Links oficiais do Mercado Livre','✔ Ofertas selecionadas','✔ Atualizado com frequência'].forEach(function(t){tr.appendChild(el('span','',t))});app.appendChild(tr);
+if(cat===null&&!q){var promo=data.links.filter(function(l){return active(l)&&!l.unavailable&&(l.imgs||[]).length}).slice(0,6);if(promo.length){var car=el('div','carrossel');app.appendChild(car);var ci=0;function showCar(){var l=promo[ci%promo.length];car.innerHTML='';var a=el('a');a.href=U(l)||'#';a.target='_blank';var im=document.createElement('img');im.src=l.imgs[0];a.appendChild(im);var tx=el('div');tx.appendChild(el('div','',l.title));tx.appendChild(el('div','cp',l.price));tx.style.paddingRight='56px';var lg2=document.createElement('img');lg2.src='logo.png';lg2.style.cssText='position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%';car.appendChild(lg2);tx.appendChild(el('div','',T('Ver oferta ›','View deal ›')));a.appendChild(tx);car.appendChild(a);ci++}showCar();setInterval(showCar,4000)}}
+var tr=el('div','trust');[T('✔ Links oficiais do Mercado Livre','✔ Official Mercado Livre links'),T('✔ Ofertas selecionadas','✔ Selected deals'),T('✔ Atualizado com frequência','✔ Updated often')].forEach(function(t){tr.appendChild(el('span','',t))});app.appendChild(tr);
 
 var lay=el('div','layout');
-var side=el('nav','side');side.appendChild(el('h4','','Categorias'));
+var side=el('nav','side');side.appendChild(el('h4','',T('Categorias','Categories')));
 function nb(label,key,count){var b=el('button','cbtn'+(cat===key?' on':''));b.appendChild(el('span','',label));if(count!=null)b.appendChild(el('small','',String(count)));b.onclick=function(){cat=key;q='';render()};side.appendChild(b)}
-nb('🏠 Início',null);
-var np=data.links.filter(active).length;if(np)nb('🔥 Ofertas','__promo',np);
-var nc=data.links.filter(function(l){return l.coupon}).length;if(nc)nb('🏷️ Cupons','__coupon',nc);
-cats().forEach(function(x){nb(x[0],x[0],x[1])});
+nb(T('🏠 Início','🏠 Home'),null);
+var np=data.links.filter(active).length;if(np)nb(T('🔥 Ofertas','🔥 Deals'),'__promo',np);
+var nc=data.links.filter(function(l){return l.coupon}).length;if(nc)nb(T('🏷️ Cupons','🏷️ Coupons'),'__coupon',nc);
+cats().forEach(function(x){nb(catLabel(x[0]),x[0],x[1])});
 var ms=document.createElement('select');ms.className='catsel';ms.setAttribute('aria-label','Categorias');
 function mopt(v,t,s){var o=document.createElement('option');o.value=v;o.textContent=t;o.selected=s;ms.appendChild(o)}
-mopt('__home','🏠 Início',cat===null);if(np)mopt('__promo','🔥 Ofertas ('+np+')',cat==='__promo');if(nc)mopt('__coupon','🏷️ Cupons ('+nc+')',cat==='__coupon');
-cats().forEach(function(x){mopt(x[0],x[0]+' ('+x[1]+')',cat===x[0])});
+mopt('__home',T('🏠 Início','🏠 Home'),cat===null);if(np)mopt('__promo',T('🔥 Ofertas (','🔥 Deals (')+np+')',cat==='__promo');if(nc)mopt('__coupon',T('🏷️ Cupons (','🏷️ Coupons (')+nc+')',cat==='__coupon');
+cats().forEach(function(x){mopt(x[0],catLabel(x[0])+' ('+x[1]+')',cat===x[0])});
 ms.onchange=function(){cat=ms.value==='__home'?null:ms.value;q='';render()};
 lay.appendChild(ms);lay.appendChild(side);
 box=el('main');box.style.minWidth='0';lay.appendChild(box);app.appendChild(lay);
@@ -335,9 +340,9 @@ fillMain();
 try{var uu=new URL(location.href);if(cat&&!VIRT[cat])uu.searchParams.set('c',cat);else uu.searchParams.delete('c');history.replaceState(null,'',uu.pathname+uu.search+uu.hash)}catch(e){}
 
 var f=el('footer');
-if(tg||wa){var fl=el('div','foot-links');fl.appendChild(document.createTextNode('Siga as ofertas:'));if(tg){var fa=el('a','','Telegram');fa.href=tg;fa.target='_blank';fa.rel='noopener noreferrer';fl.appendChild(fa)}if(wa){var fb2=el('a','',/\/channel\//i.test(wa)?'Canal do WhatsApp':'Grupo do WhatsApp');fb2.href=wa;fb2.target='_blank';fb2.rel='noopener noreferrer';fl.appendChild(fb2)}f.appendChild(fl)}
-f.appendChild(el('div','','Este site é independente e usa links de afiliado: podemos receber uma comissão pelas compras feitas por eles, sem custo extra para você.'));
-f.appendChild(el('div','','Preços, estoque e condições podem mudar a qualquer momento. Confira sempre os valores na loja antes de comprar. As marcas citadas pertencem aos seus respectivos proprietários.'));
+if(tg||wa){var fl=el('div','foot-links');fl.appendChild(document.createTextNode(T('Siga as ofertas:','Follow the deals:')));if(tg){var fa=el('a','','Telegram');fa.href=tg;fa.target='_blank';fa.rel='noopener noreferrer';fl.appendChild(fa)}if(wa){var fb2=el('a','',/\/channel\//i.test(wa)?T('Canal do WhatsApp','WhatsApp Channel'):T('Grupo do WhatsApp','WhatsApp Group'));fb2.href=wa;fb2.target='_blank';fb2.rel='noopener noreferrer';fl.appendChild(fb2)}f.appendChild(fl)}
+f.appendChild(el('div','',T('Este site é independente e usa links de afiliado: podemos receber uma comissão pelas compras feitas por eles, sem custo extra para você.','This site is independent and uses affiliate links: we may earn a commission on purchases made through them, at no extra cost to you.')));
+f.appendChild(el('div','',T('Preços, estoque e condições podem mudar a qualquer momento. Confira sempre os valores na loja antes de comprar. As marcas citadas pertencem aos seus respectivos proprietários.','Prices, stock and conditions may change at any time. Always check the store before buying. All brands belong to their respective owners.')));
 if(data.updated){var d=new Date(data.updated);f.appendChild(el('div','','Atualizado em '+d.toLocaleDateString('pt-BR')))}
 app.appendChild(f);
 
