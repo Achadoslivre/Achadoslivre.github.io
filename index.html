@@ -508,6 +508,7 @@ function ck(label,val){var l=el('label','ck');var i=document.createElement('inpu
 var promo=ck('Está em oferta/promoção',cur&&cur.promo);
 var ship=ck('Frete grátis',cur&&cur.freeShip);
 var feat=ck('Destaque (fixa no topo da página inicial)',cur&&cur.featured);
+var out=ck('Indisponível (sai da vitrine, fica em 📦 Indisponíveis)',cur&&cur.unavailable);
 var note=field(c,'Observação (opcional)','Por que você recomenda?',cur&&cur.note,{multi:true});
 var err=el('div','err',msg);c.appendChild(err);
 var row=el('div','row');
@@ -525,7 +526,7 @@ if(old.value.trim()&&isNaN(p)){err.textContent='Informe o preço com desconto pa
 if(old.value.trim()&&!(o>p)){err.textContent='O preço original precisa ser maior que o preço com desconto.';return}
 var bad=pin.some(function(x){var v=x.value.trim();return v&&!HEX.test(v)});if(bad){err.textContent='Foto inválida: use https://… ou fotos/nome.jpg';return}
 var cname=sel.value==='__new'?cn.value.trim().slice(0,40):sel.value;
-var o2={title:title.value.trim().slice(0,120),code:cv,url:u,imgs:pin.map(function(x){return x.value.trim()}).filter(Boolean).slice(0,3),cat:cname||'Outros',brand:brand.value.trim().slice(0,40),price:price.value.trim(),oldPrice:old.value.trim(),until:until.value,coupon:coupon.value.trim().slice(0,30),promo:promo.checked||!!until.value||!!old.value.trim(),freeShip:ship.checked,featured:feat.checked,note:note.value.trim().slice(0,200)};
+var o2={title:title.value.trim().slice(0,120),code:cv,url:u,imgs:pin.map(function(x){return x.value.trim()}).filter(Boolean).slice(0,3),cat:cname||'Outros',brand:brand.value.trim().slice(0,40),price:price.value.trim(),oldPrice:old.value.trim(),until:until.value,coupon:coupon.value.trim().slice(0,30),promo:promo.checked||!!until.value||!!old.value.trim(),freeShip:ship.checked,featured:feat.checked,unavailable:out.checked,unavailableManual:out.checked,note:note.value.trim().slice(0,200)};
 var nInst=parseInt(instSel.value,10)||0,pInst=num(price.value);
 var instStr=nInst&&pInst>0?nInst+'x de '+brl(Math.round(pInst/nInst*100)/100)+' sem juros':'';
 if(nInst&&!(pInst>0)){err.textContent='Para usar parcelas, informe o preço com desconto.';return}
