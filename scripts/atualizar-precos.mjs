@@ -86,7 +86,7 @@ for (const l of links) {
   else if (l.oldPrice && !(num(l.oldPrice) > preco)) { l.oldPrice = ''; l.promo = false; delete l.autoPromo; }
   if (!l.installmentsManual) { if (parcelas) l.installments = parcelas; else delete l.installments; }
   if (frete !== null) l.freeShip = frete;
-  delete l.unavailable;
+  if (!l.unavailableManual) delete l.unavailable;
   l.checked = Date.now();
   atualizados++;
   if (antes !== l.price) { mudaram++; console.log(`- ${l.title.slice(0, 50)}: ${antes || '(sem preço)'} -> ${l.price}`); }
