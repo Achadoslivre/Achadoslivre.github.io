@@ -147,6 +147,7 @@ var PRESET=['Celulares e Smartphones','Informática','Eletrônicos e Áudio','TV
 
 var LANG='pt';try{LANG=localStorage.getItem('ofertas_lang')==='en'?'en':'pt'}catch(e){}
 function T(a,b){return LANG==='en'?b:a}
+document.documentElement.lang=LANG==='en'?'en':'pt-BR';document.title=T('Achados Livre — Ofertas e Achadinhos Todo Dia','Achados Livre — Deals and Finds Every Day');
 var CATEN={'Celulares e Smartphones':'Phones & Smartphones','Informática':'Computers','Eletrônicos e Áudio':'Electronics & Audio','TV e Vídeo':'TV & Video','Games':'Games','Câmeras e Acessórios':'Cameras & Accessories','Instrumentos Musicais':'Musical Instruments','Eletrodomésticos':'Home Appliances','Casa e Móveis':'Home & Furniture','Jardim e Ar Livre':'Garden & Outdoors','Piscinas e Acessórios':'Pools & Accessories','Cozinha e Utilidades':'Kitchen & Utilities','Garrafas e Copos Térmicos':'Thermal Bottles & Cups','Cama, Mesa e Banho':'Bed, Table & Bath','Limpeza e Lavanderia':'Cleaning & Laundry','Moda e Acessórios':'Fashion & Accessories','Bolsas e Mochilas':'Bags & Backpacks','Calçados':'Shoes','Joias e Relógios':'Jewelry & Watches','Beleza e Perfumaria':'Beauty & Perfume','Saúde e Suplementos':'Health & Supplements','Esporte e Fitness':'Sports & Fitness','Camping, Caça e Pesca':'Camping, Hunting & Fishing','Ciclismo':'Cycling','Bebês e Crianças':'Babies & Kids','Brinquedos e Hobbies':'Toys & Hobbies','Festas e Descartáveis':'Parties & Disposables','Ferramentas e Construção':'Tools & Construction','Automotivo':'Automotive','Pet Shop':'Pet Shop','Papelaria e Escritório':'Stationery & Office','Livros':'Books','Supermercado':'Supermarket','Alimentos e Bebidas':'Food & Drinks','Outros':'Others'};
 function catLabel(c){return LANG==='en'?(CATEN[c]||c):c}
 function instLabel(x){return LANG==='en'?String(x).replace(' de ',' of ').replace('sem juros','interest-free'):x}
@@ -163,7 +164,7 @@ function expired(l){return !!(l.until&&l.until<today())}
 function active(l){return !!l.promo&&!expired(l)}
 function pct(l){var p=num(l.price),o=num(l.oldPrice);return (p>0&&o>p)?Math.round((1-p/o)*100):0}
 function imgsOf(l){var a=(l.imgs&&l.imgs.length)?l.imgs:(l.img?[l.img]:[]);return a.filter(function(i){return HEX.test(i)}).slice(0,3)}
-function copy(t,b){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='Copiado ✓';setTimeout(function(){b.textContent=o},1500)},function(){})}}
+function copy(t,b){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent=T('Copiado ✓','Copied ✓');setTimeout(function(){b.textContent=o},1500)},function(){})}}
 function cats(){var m={};data.links.forEach(function(l){var c=l.cat||'Outros';m[c]=(m[c]||0)+1});
 return Object.keys(m).sort(function(a,b){return a.localeCompare(b,'pt-BR')}).map(function(k){return[k,m[k]]})}
 function byRecent(a,b){return (b.ts||0)-(a.ts||0)}
@@ -209,7 +210,7 @@ if(l.price||l.oldPrice){var pc=pct(l);if(pc>0&&active(l)){var d=el('div');d.appe
 b.appendChild(el('div','price',money(l.price)));
 if(l.installments)b.appendChild(el('div','save',instLabel(l.installments)));
 if(l.freeShip)b.appendChild(el('div','frete',T('Frete grátis','Free shipping')))}
-if(l.checked){var cd=new Date(l.checked);b.appendChild(el('div','meta',T('Preço conferido em ','Price checked on ')+cd.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})))}
+if(l.checked){var cd=new Date(l.checked);b.appendChild(el('div','meta',T('Preço conferido em ','Price checked on ')+cd.toLocaleDateString(LANG==='en'?'en-US':'pt-BR',{day:'2-digit',month:'2-digit'})))}
 var tg=el('div','tags');
 if(active(l)){tg.appendChild(el('span','tag g',T('OFERTA','DEAL')));if(l.until)tg.appendChild(el('span','tag',T('até ','until ')+brDate(l.until)))}
 if(isOwner&&l.promo&&expired(l))tg.appendChild(el('span','tag','promoção vencida'));
@@ -222,7 +223,7 @@ if(l.coupon){var cb=el('button','sm',T('Cupom: ','Coupon: ')+l.coupon+T(' (copia
 var buy=el('a','buy',storeLabel(l.url));buy.href=U(l)||'#';buy.target='_blank';buy.rel='noopener noreferrer sponsored';if(!U(l)){buy.removeAttribute('href');buy.style.opacity='.5';buy.textContent=T('Link indisponível','Link unavailable')}b.appendChild(buy);
 var ac=el('div','acts');
 var cp=el('button','sm',T('Copiar link','Copy link'));cp.onclick=function(){copy(U(l),cp)};ac.appendChild(cp);
-var wsh=el('a','sm',T('Enviar no WhatsApp','Send on WhatsApp'));wsh.href='https://wa.me/?text='+encodeURIComponent('🔥 '+l.title+(l.price?' por '+money(l.price):'')+'\n'+U(l));wsh.target='_blank';wsh.rel='noopener noreferrer';ac.appendChild(wsh);
+var wsh=el('a','sm',T('Enviar no WhatsApp','Send on WhatsApp'));wsh.href='https://wa.me/?text='+encodeURIComponent('🔥 '+l.title+(l.price?T(' por ',' for ')+money(l.price):'')+'\n'+U(l));wsh.target='_blank';wsh.rel='noopener noreferrer';ac.appendChild(wsh);
 if(isOwner){
 var ed=el('button','sm','Editar');ed.onclick=function(){editId=l.id;panel='prod';msg='';render();window.scrollTo(0,0)};
 var dl=el('button','sm del','Excluir');dl.onclick=function(){if(!confirm('Excluir este produto?'))return;data.links=data.links.filter(function(x){return x.id!==l.id});if(editId===l.id)editId=null;touch()};
@@ -251,8 +252,8 @@ function toolBar(count,extra){
 var w=el('div','tools'),top=el('div','trow');
 top.appendChild(el('div','count',count+(count===1?T(' produto',' product'):T(' produtos',' products'))+(extra||'')));
 var right=el('div','tright');
-if(cat&&!VIRT[cat]){var sb=el('button','sm','🔗 Copiar link da categoria');sb.onclick=function(){copy(location.href,sb)};right.appendChild(sb)}
-var sel=document.createElement('select');sel.className='sortsel';sel.setAttribute('aria-label','Ordenar');
+if(cat&&!VIRT[cat]){var sb=el('button','sm',T('🔗 Copiar link da categoria','🔗 Copy category link'));sb.onclick=function(){copy(location.href,sb)};right.appendChild(sb)}
+var sel=document.createElement('select');sel.className='sortsel';sel.setAttribute('aria-label',T('Ordenar','Sort'));
 [['recent',T('Mais recentes','Newest')],['low',T('Menor preço','Lowest price')],['high',T('Maior preço','Highest price')],['disc',T('Maior desconto','Biggest discount')]].forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=o[1];if(sortKey===o[0])op.selected=true;sel.appendChild(op)});
 sel.onchange=function(){sortKey=sel.value;fillMain()};right.appendChild(sel);
 var dd=el('div','dens');[[1,T('Grande','Large')],[2,T('Médio','Medium')],[3,T('Pequeno','Small')]].forEach(function(o){var b=el('button',o[0]===dens?'on':'',o[1]);b.onclick=function(){setDens(o[0])};dd.appendChild(b)});
@@ -268,7 +269,7 @@ w.appendChild(f);return w}
 function fillMain(){
 box.innerHTML='';
 var term=q.trim().toLowerCase();
-if(!data.links.length){box.appendChild(el('div','empty',isOwner?'Nenhum produto ainda. Toque em “Novo produto” para começar.':(loadFailed?'Não foi possível carregar as ofertas agora. Atualize a página em alguns instantes.':'Novas ofertas em breve. Volte logo!')));return}
+if(!data.links.length){box.appendChild(el('div','empty',isOwner?'Nenhum produto ainda. Toque em “Novo produto” para começar.':(loadFailed?T('Não foi possível carregar as ofertas agora. Atualize a página em alguns instantes.','Could not load the deals right now. Refresh the page in a moment.'):T('Novas ofertas em breve. Volte logo!','New deals soon. Come back shortly!'))));return}
 var base,title;
 if(term){base=data.links.filter(function(l){return [l.title,l.brand,l.cat,l.note,l.code].join(' ').toLowerCase().indexOf(term)>-1});title=T('Resultados para “','Results for “')+q.trim()+'”'}
 else if(cat==='__promo'){base=data.links.filter(active);title=T('🔥 Todas as ofertas','🔥 All deals')}
@@ -281,8 +282,8 @@ list.sort(featFirst?function(a,b){return (b.featured?1:0)-(a.featured?1:0)||byRe
 var key=[cat,q,sortKey,onlyPromo,onlyShip,maxPrice].join('|');if(key!==lastKey){curPage=1;lastKey=key}
 var pages=Math.max(1,Math.ceil(list.length/PAGE));if(curPage>pages)curPage=pages;
 box.appendChild(toolBar(list.length,pages>1?T(' · página ',' · page ')+curPage+T(' de ',' of ')+pages:''));
-if(!list.length){var e=el('div','empty',term&&!filtersOn()?'Nada encontrado para “'+q.trim()+'”.':'Nenhum produto com esses filtros.');
-if(filtersOn()){e.appendChild(document.createElement('br'));var cb=el('button','sm','Limpar filtros');cb.style.marginTop='10px';cb.onclick=clearFilters;e.appendChild(cb)}
+if(!list.length){var e=el('div','empty',term&&!filtersOn()?T('Nada encontrado para “','Nothing found for “')+q.trim()+'”.':T('Nenhum produto com esses filtros.','No products with these filters.'));
+if(filtersOn()){e.appendChild(document.createElement('br'));var cb=el('button','sm',T('Limpar filtros','Clear filters'));cb.style.marginTop='10px';cb.onclick=clearFilters;e.appendChild(cb)}
 box.appendChild(e);return}
 section(title,list.slice((curPage-1)*PAGE,curPage*PAGE));
 if(pages>1)box.appendChild(pager(pages))}
@@ -293,6 +294,7 @@ var last=0;for(var i=1;i<=n;i++){if(i===1||i===n||Math.abs(i-curPage)<=1){if(i-l
 var nx=el('button','',T('Próxima ›','Next ›'));nx.disabled=curPage>=n;nx.onclick=function(){go(curPage+1)};w.appendChild(nx);return w}
 
 function render(){
+document.title=T('Achados Livre — Ofertas e Achadinhos Todo Dia','Achados Livre — Deals and Finds Every Day');
 app.innerHTML='';
 var top=el('div','top'),in_=el('div','in');
 var lg=el('button','logo');lg.appendChild(el('span','','🛒'));lg.appendChild(el('div','',data.title));lg.onclick=function(){cat=null;q='';panel=null;editId=null;render();window.scrollTo(0,0)};
@@ -300,7 +302,7 @@ in_.appendChild(lg);
 var sw=el('div','srch');var si=document.createElement('input');si.type='search';si.placeholder=T('Buscar produtos…','Search products…');si.value=q;
 si.oninput=function(){q=si.value;fillMain()};sw.appendChild(si);in_.appendChild(sw);
 var tb=el('button','themebtn');function isDark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
-function paintTb(){var d=isDark();tb.textContent=d?'☀️':'🌙';tb.style.cssText='width:72px;height:36px;border-radius:999px;border:0;color:#fff;font-size:18px;text-align:'+(d?'left':'right')+';padding:0 10px;background:'+(d?'linear-gradient(90deg,#ff7a00,#ff2e63)':'linear-gradient(90deg,#0057ff,#00d4c5)')}paintTb();tb.setAttribute('aria-label','Alternar tema claro ou escuro');
+function paintTb(){var d=isDark();tb.textContent=d?'☀️':'🌙';tb.style.cssText='width:72px;height:36px;border-radius:999px;border:0;color:#fff;font-size:18px;text-align:'+(d?'left':'right')+';padding:0 10px;background:'+(d?'linear-gradient(90deg,#ff7a00,#ff2e63)':'linear-gradient(90deg,#0057ff,#00d4c5)')}paintTb();tb.setAttribute('aria-label',T('Alternar tema claro ou escuro','Switch light or dark theme'));
 tb.onclick=function(){var n=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('ofertas_tema',n)}catch(e){}paintTb()};
 var wa0=data.whatsapp&&okUrl(data.whatsapp,WA);if(wa0){var wb=el('a','wa-top',T('Ofertas no WhatsApp','Deals on WhatsApp'));wb.href=wa0;wb.target='_blank';in_.appendChild(wb)}var lb=el('button','themebtn',LANG==='en'?'EN':'PT');lb.style.cssText='width:56px;height:36px;border-radius:999px;border:0;color:#fff;font-weight:800;font-size:15px;background:linear-gradient(90deg,#0a8a4a,#0057ff)';lb.setAttribute('aria-label',T('Mudar idioma para inglês','Switch language to Portuguese'));lb.onclick=function(){LANG=LANG==='en'?'pt':'en';try{localStorage.setItem('ofertas_lang',LANG)}catch(e){}document.documentElement.lang=LANG==='en'?'en':'pt-BR';render()};in_.appendChild(lb);in_.appendChild(tb);
 top.appendChild(in_);app.appendChild(top);
@@ -329,7 +331,7 @@ nb(T('🏠 Início','🏠 Home'),null);
 var np=data.links.filter(active).length;if(np)nb(T('🔥 Ofertas','🔥 Deals'),'__promo',np);
 var nc=data.links.filter(function(l){return l.coupon}).length;if(nc)nb(T('🏷️ Cupons','🏷️ Coupons'),'__coupon',nc);
 cats().forEach(function(x){nb(catLabel(x[0]),x[0],x[1])});
-var ms=document.createElement('select');ms.className='catsel';ms.setAttribute('aria-label','Categorias');
+var ms=document.createElement('select');ms.className='catsel';ms.setAttribute('aria-label',T('Categorias','Categories'));
 function mopt(v,t,s){var o=document.createElement('option');o.value=v;o.textContent=t;o.selected=s;ms.appendChild(o)}
 mopt('__home',T('🏠 Início','🏠 Home'),cat===null);if(np)mopt('__promo',T('🔥 Ofertas (','🔥 Deals (')+np+')',cat==='__promo');if(nc)mopt('__coupon',T('🏷️ Cupons (','🏷️ Coupons (')+nc+')',cat==='__coupon');
 cats().forEach(function(x){mopt(x[0],catLabel(x[0])+' ('+x[1]+')',cat===x[0])});
@@ -343,7 +345,7 @@ var f=el('footer');
 if(tg||wa){var fl=el('div','foot-links');fl.appendChild(document.createTextNode(T('Siga as ofertas:','Follow the deals:')));if(tg){var fa=el('a','','Telegram');fa.href=tg;fa.target='_blank';fa.rel='noopener noreferrer';fl.appendChild(fa)}if(wa){var fb2=el('a','',/\/channel\//i.test(wa)?T('Canal do WhatsApp','WhatsApp Channel'):T('Grupo do WhatsApp','WhatsApp Group'));fb2.href=wa;fb2.target='_blank';fb2.rel='noopener noreferrer';fl.appendChild(fb2)}f.appendChild(fl)}
 f.appendChild(el('div','',T('Este site é independente e usa links de afiliado: podemos receber uma comissão pelas compras feitas por eles, sem custo extra para você.','This site is independent and uses affiliate links: we may earn a commission on purchases made through them, at no extra cost to you.')));
 f.appendChild(el('div','',T('Preços, estoque e condições podem mudar a qualquer momento. Confira sempre os valores na loja antes de comprar. As marcas citadas pertencem aos seus respectivos proprietários.','Prices, stock and conditions may change at any time. Always check the store before buying. All brands belong to their respective owners.')));
-if(data.updated){var d=new Date(data.updated);f.appendChild(el('div','','Atualizado em '+d.toLocaleDateString('pt-BR')))}
+if(data.updated){var d=new Date(data.updated);f.appendChild(el('div','',T('Atualizado em ','Updated on ')+d.toLocaleDateString(LANG==='en'?'en-US':'pt-BR')))}
 app.appendChild(f);
 
 if(isOwner&&dirty){
