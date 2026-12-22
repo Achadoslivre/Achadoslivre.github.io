@@ -667,7 +667,7 @@ if(run.conclusion==='success'){updState='ok';note='✅ Preços atualizados! Reca
 else{updState='err';note='❌ O robô terminou com erro. Tente de novo em alguns minutos.'}
 render();return}}
 updState='err';note='Demorou demais para confirmar. Confira os preços em alguns minutos.';render()}
-catch(e){updState='err';note='❌ Não consegui chamar o robô. A chave precisa também da permissão Actions: Read and write neste repositório.';render()}}
+catch(e){updState='err';note='❌ Não consegui chamar o robô (erro '+(e&&e.status||'?')+'). A chave guardada neste aparelho precisa da permissão Ações: Ler e escrever neste repositório.';render()}}
 function errText(e){var s=e&&e.status;if(s===401)return 'Chave inválida ou vencida. Crie outra e guarde em Configurações.';if(s===403||s===404)return 'Sem permissão. A chave precisa de acesso de escrita (Contents: Read and write) neste repositório.';if(s===409||s===422)return 'Conflito ao publicar. Tente de novo.';return 'Não foi possível publicar. Confira a internet e a chave.'}
 function b64txt(s){return btoa(unescape(encodeURIComponent(s)))}
 async function putFile(path,b64,message){
