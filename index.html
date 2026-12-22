@@ -663,7 +663,7 @@ var g=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/preco
 if(!g.ok)continue;
 var d=await g.json();var run=d.workflow_runs&&d.workflow_runs[0];
 if(run&&new Date(run.created_at).getTime()>t0-120000&&run.status==='completed'){
-if(run.conclusion==='success'){updState='ok';note='✅ Preços atualizados! Recarregue a página para ver os valores novos.'}
+if(run.conclusion==='success'){updState='ok';note='✅ Preços atualizados! Recarregando o editor com os valores novos…';render();try{localStorage.removeItem(KEY)}catch(e){}setTimeout(function(){location.reload()},2500);return}
 else{updState='err';note='❌ O robô terminou com erro. Tente de novo em alguns minutos.'}
 render();return}}
 updState='err';note='Demorou demais para confirmar. Confira os preços em alguns minutos.';render()}
