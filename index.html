@@ -313,7 +313,7 @@ var b1=el('button','sm primary','＋ Novo produto');b1.onclick=function(){editId
 var b2=el('button','sm','⚙ Configurações');b2.onclick=function(){panel=panel==='cfg'?null:'cfg';render()};
 var b5=el('button','sm','🔗 Importar'+((data.fila||[]).length?' ('+data.fila.length+')':''));b5.onclick=function(){panel=panel==='fila'?null:'fila';msg='';render()};
 var b4=el('button','sm','💲 Preços');b4.onclick=function(){panel=panel==='precos'?null:'precos';msg='';render()};
-var b3=el('button','sm','Descartar rascunho');b3.onclick=function(){if(confirm('Voltar ao que está publicado?')){try{localStorage.removeItem(KEY);localStorage.removeItem('ofertas_rascunho_v1')}catch(e){}location.reload()}};ob.appendChild(b1);ob.appendChild(b5);ob.appendChild(b4);ob.appendChild(b2);ob.appendChild(b3);app.appendChild(ob);
+var b3=el('button','sm','Descartar rascunho');b3.onclick=function(){if(confirm('Voltar ao que está publicado?')){try{localStorage.removeItem(KEY);localStorage.removeItem('ofertas_rascunho_v1')}catch(e){}location.reload()}};var b6=el('button','sm',updState==='run'?'⏳ Atualizando preços…':updState==='ok'?'✅ Atualizado':updState==='err'?'❌ Erro ao atualizar':'🔄 Atualizar preços');if(updState==='ok')b6.style.cssText='background:#0a8a4a;color:#fff;font-weight:800';if(updState==='err')b6.style.cssText='background:#c0392b;color:#fff;font-weight:800';b6.disabled=updState==='run';b6.onclick=updPrecos;ob.appendChild(b1);ob.appendChild(b5);ob.appendChild(b4);ob.appendChild(b6);ob.appendChild(b2);ob.appendChild(b3);app.appendChild(ob);
 if(note){var nb2=el('div','owner');nb2.appendChild(el('span','',note));app.appendChild(nb2)}
 if(panel==='prod')app.appendChild(prodForm());
 if(panel==='cfg')app.appendChild(cfgForm());
@@ -646,6 +646,28 @@ row.appendChild(s);var cc=el('button','','Cancelar');cc.onclick=function(){panel
 if(!api)c.appendChild(el('div','err','Não foi possível ativar a publicação nesta visualização.'));
 return c}
 
+
+var updState='';
+async function updPrecos(){
+if(updState==='run')return;
+if(!getTok()){note='Para atualizar os preços pelo botão, guarde a chave do GitHub em Configurações.';render();return}
+updState='run';note='Atualizando preços… o robô leva alguns minutos. Não feche esta página.';render();
+var h={'Authorization':'Bearer '+getTok(),'Accept':'application/vnd.github+json','Content-Type':'application/json'};
+try{
+var r=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/precos.yml/dispatches',{method:'POST',headers:h,body:JSON.stringify({ref:'main'})});
+if(!r.ok)throw {status:r.status};
+var t0=Date.now();
+while(Date.now()-t0<10*60*1000){
+await new Promise(function(res){setTimeout(res,15000)});
+var g=await fetch('https://api.github.com/repos/'+REPO+'/actions/workflows/precos.yml/runs?per_page=1',{headers:h});
+if(!g.ok)continue;
+var d=await g.json();var run=d.workflow_runs&&d.workflow_runs[0];
+if(run&&new Date(run.created_at).getTime()>t0-120000&&run.status==='completed'){
+if(run.conclusion==='success'){updState='ok';note='✅ Preços atualizados! Recarregue a página para ver os valores novos.'}
+else{updState='err';note='❌ O robô terminou com erro. Tente de novo em alguns minutos.'}
+render();return}}
+updState='err';note='Demorou demais para confirmar. Confira os preços em alguns minutos.';render()}
+catch(e){updState='err';note='❌ Não consegui chamar o robô. A chave precisa também da permissão Actions: Read and write neste repositório.';render()}}
 function errText(e){var s=e&&e.status;if(s===401)return 'Chave inválida ou vencida. Crie outra e guarde em Configurações.';if(s===403||s===404)return 'Sem permissão. A chave precisa de acesso de escrita (Contents: Read and write) neste repositório.';if(s===409||s===422)return 'Conflito ao publicar. Tente de novo.';return 'Não foi possível publicar. Confira a internet e a chave.'}
 function b64txt(s){return btoa(unescape(encodeURIComponent(s)))}
 async function putFile(path,b64,message){
