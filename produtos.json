@@ -674,8 +674,8 @@
       ],
       "cat": "Garrafas e Copos Térmicos",
       "brand": "Stanley",
-      "price": "R$ 169,90",
-      "oldPrice": "R$ 299,00",
+      "price": "R$ 300,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -684,7 +684,9 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798017995947
+      "checked": 1798017995947,
+      "unavailable": false,
+      "unavailableManual": false
     },
     {
       "title": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
@@ -1059,7 +1061,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798018005377,
+  "updated": 1798019206589,
   "fila": [],
   "filaErros": []
 }
