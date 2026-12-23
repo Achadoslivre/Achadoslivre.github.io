@@ -681,7 +681,10 @@ if(!r.ok)throw {status:r.status};
 return r.json()}
 async function publish(){
 if(saving)return;saving=true;pmsg='';render();
-try{data.updated=Date.now();
+try{
+try{var lv=await (await fetch('produtos.json?'+Date.now())).json();var byId={};(lv.links||[]).forEach(function(x){byId[x.id]=x});
+(data.links||[]).forEach(function(l){var o=byId[l.id];if(o&&(o.checked||0)>(l.checked||0)){['price','oldPrice','promo','installments','freeShip','checked','unavailable'].forEach(function(k){if(o[k]===undefined)delete l[k];else l[k]=o[k]})}})}catch(e){}
+data.updated=Date.now();
 await putFile('produtos.json',b64txt(JSON.stringify(data,null,2)),'Atualiza produtos');
 try{localStorage.setItem(KEY,JSON.stringify({d:data,pub:true}))}catch(e){}
 dirty=false;saving=false;note='Publicado! As mudanças aparecem no site em 1 a 2 minutos.';render()}
