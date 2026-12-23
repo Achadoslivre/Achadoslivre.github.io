@@ -29,18 +29,19 @@ for (const l of links) {
     if (!m) avisos.push(nome + ': parcela em formato estranho (' + l.installments + ')');
     else {
       const total = (+m[1]) * num(m[2]);
-      if (Math.abs(total - p) > 0.05) erros.push(nome + ': parcela ' + l.installments + ' soma ' + brl(total) + ', preço é ' + l.price);
+      if (Math.abs(total - p) > (+m[1]) * 0.01 + 0.001) erros.push(nome + ': parcela ' + l.installments + ' soma ' + brl(total) + ', preço é ' + l.price);
     }
   }
   if (l.url) { if (urls[l.url]) erros.push(nome + ': link repetido'); urls[l.url] = 1; }
   if (l.code) { if (codes[l.code]) erros.push(nome + ': código repetido ' + l.code); codes[l.code] = 1; }
 }
+for (const l of links) if (l.alerta) erros.push((l.title || '(sem título)') + ': ' + l.alerta);
 // site x loja
 for (const l of links) {
   if (l.unavailable || !l.url) continue;
   let preco = NaN, tituloPagina = '', antigo = NaN;
   try {
-    const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
+    const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) });
     const html = await r.text();
     const desc = (html.match(/property="og:description" content="([^"]+)"/) || [])[1] || '';
     tituloPagina = (html.match(/property="og:title" content="([^"]+)"/) || [])[1] || '';
