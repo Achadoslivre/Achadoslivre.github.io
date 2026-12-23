@@ -209,7 +209,7 @@
       "cat": "Games",
       "price": "R$ 698,00",
       "oldPrice": "",
-      "promo": false,
+      "promo": true,
       "note": "",
       "id": "mx0w71t9",
       "ts": 1795899503853,
@@ -225,7 +225,10 @@
       ],
       "code": "M84VTN-LWUU",
       "checked": 1798019999819,
-      "installments": "10x de R$ 69,80 sem juros"
+      "installments": "15x de R$ 46,53 sem juros",
+      "unavailable": false,
+      "unavailableManual": false,
+      "installmentsManual": true
     },
     {
       "title": "Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7",
@@ -1060,7 +1063,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798020016434,
+  "updated": 1798020324012,
   "fila": [],
   "filaErros": []
 }
