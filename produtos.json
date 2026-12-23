@@ -898,7 +898,9 @@
       "coupon": "",
       "note": "",
       "ts": 1797772371985,
-      "checked": 1797779015573
+      "checked": 1797779015573,
+      "unavailable": true,
+      "unavailableManual": true
     },
     {
       "id": "n25kemoj",
@@ -1063,7 +1065,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798020324012,
+  "updated": 1798020396327,
   "fila": [],
   "filaErros": []
 }
