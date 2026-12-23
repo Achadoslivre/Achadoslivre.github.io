@@ -6,8 +6,8 @@
     {
       "id": "mzydsf1f",
       "title": "Floratta Flores Secretas 75ml O Boticário Feminino",
-      "price": "R$ 117,00",
-      "oldPrice": "",
+      "price": "R$ 114,90",
+      "oldPrice": "R$ 179,99",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_889465-MLA99767551238_122025-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_800223-MLA122001741200_122026-F.webp",
@@ -17,13 +17,13 @@
       "cat": "Beleza e Perfumaria",
       "brand": "O Boticário",
       "url": "https://meli.la/1PbiQjZ",
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037639011
+      "checked": 1798058555872
     },
     {
       "id": "m5w9jk2d",
@@ -45,13 +45,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037639393
+      "checked": 1798058556261
     },
     {
       "id": "mh0kscuz",
       "title": "Máscara De Equilibrio Do Ph Amend Essencial Acidificante",
-      "price": "R$ 36,35",
-      "oldPrice": "",
+      "price": "R$ 35,89",
+      "oldPrice": "R$ 48,98",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_685944-MLA122193606052_122026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_891903-MLA124047655809_122026-F.webp",
@@ -61,18 +61,18 @@
       "cat": "Beleza e Perfumaria",
       "brand": "Amend",
       "url": "https://meli.la/1jGXPnz",
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037639778
+      "checked": 1798058556663
     },
     {
       "id": "m2pyxbuu",
       "title": "Protetor Solar Facial Antioleosidade FPS 80 Anthelios La Roche-Posay 40g",
-      "price": "R$ 83,57",
+      "price": "R$ 85,60",
       "oldPrice": "R$ 120,90",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_752201-MLA113617929791_062026-P.webp",
@@ -89,7 +89,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037640162
+      "checked": 1798058557061
     },
     {
       "id": "mg6h32k8",
@@ -111,7 +111,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037640503
+      "checked": 1798058557428
     },
     {
       "title": "Liquidificador Britânia Turbo 900W 2,6L 4 Velocidades Preto BLQ970P",
@@ -133,7 +133,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037640863
+      "checked": 1798058557799
     },
     {
       "title": "Liquidificador Turbo Mondial 1100W L-1100 RI",
@@ -155,7 +155,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798037641271
+      "checked": 1798058558149
     },
     {
       "title": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
@@ -172,7 +172,7 @@
       "promo": true,
       "featured": false,
       "freeShip": true,
-      "checked": 1798037641672,
+      "checked": 1798058558512,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -200,7 +200,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798037642072
+      "checked": 1798058558890
     },
     {
       "title": "Grand Theft Auto VI PS5",
@@ -223,7 +223,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798037642458,
+      "checked": 1798058559277,
       "installments": "15x de R$ 44,27 sem juros",
       "unavailableManual": false,
       "installmentsManual": true
@@ -248,7 +248,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798037642814
+      "checked": 1798058559617
     },
     {
       "title": "Top Puma Original Feminino Alta Sustentação Academia Fitness",
@@ -271,7 +271,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798037643174
+      "checked": 1798058559948
     },
     {
       "title": "O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml",
@@ -294,7 +294,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798037643540,
+      "checked": 1798058560329,
       "installments": "6x de R$ 34,98 sem juros"
     },
     {
@@ -318,7 +318,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798037643966,
+      "checked": 1798058560714,
       "installments": "4x de R$ 34,99 sem juros"
     },
     {
@@ -332,8 +332,8 @@
       ],
       "cat": "Cozinha e Utilidades",
       "brand": "Mimorada",
-      "price": "R$ 369,90",
-      "oldPrice": "R$ 687,09",
+      "price": "R$ 404,60",
+      "oldPrice": "R$ 869,99",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -342,7 +342,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798037644353
+      "checked": 1798058561073
     },
     {
       "title": "Cadeira Gamer Lancer Preta e Branca Healer",
@@ -355,7 +355,7 @@
       ],
       "cat": "Informática",
       "brand": "Healer",
-      "price": "R$ 459,90",
+      "price": "R$ 417,00",
       "oldPrice": "R$ 899,90",
       "until": "",
       "coupon": "",
@@ -365,8 +365,8 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798037644775,
-      "installments": "9x de R$ 51,10 sem juros"
+      "checked": 1798058561432,
+      "installments": "8x de R$ 52,12 sem juros"
     },
     {
       "title": "Máscara Invigo Nutri-enrich 500ml Wella Pro - Nutrição e Hidratação",
@@ -389,7 +389,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798037645281
+      "checked": 1798058561839
     },
     {
       "title": "Vestido Feminino Longo Alça Fina Estampado Detalhe Bolsos",
@@ -412,7 +412,8 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798037645628
+      "checked": 1798058562199,
+      "unavailable": true
     },
     {
       "title": "Protetor Solar Facial com Cor FPS 70 Alta Cobertura - L'Oréal Paris Solar Expertise Efeito Make Up - Cor 7.0 30g",
@@ -425,7 +426,7 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "LOreal Paris",
-      "price": "R$ 46,55",
+      "price": "R$ 47,78",
       "oldPrice": "R$ 70,76",
       "until": "",
       "coupon": "",
@@ -435,7 +436,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798037645991
+      "checked": 1798058562558
     },
     {
       "title": "Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto",
@@ -448,17 +449,17 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 242,00",
-      "oldPrice": "",
+      "price": "R$ 224,40",
+      "oldPrice": "R$ 269,00",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798037646370
+      "checked": 1798058562971
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -481,7 +482,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798037646753
+      "checked": 1798058563337
     },
     {
       "title": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
@@ -504,7 +505,7 @@
       "note": "",
       "id": "mx6uydqh",
       "ts": 1796260216841,
-      "checked": 1798037647133
+      "checked": 1798058563792
     },
     {
       "title": "Suplemento Em Pó Max Titanium Creatina 150g",
@@ -527,7 +528,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798037647539
+      "checked": 1798058564248
     },
     {
       "title": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco",
@@ -550,7 +551,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798037647977
+      "checked": 1798058564633
     },
     {
       "title": "Kit Jogo De Soquete Catraca 1/4 Com 46 Peças Aço Maleta Novo",
@@ -573,7 +574,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798037648309
+      "checked": 1798058564978
     },
     {
       "title": "Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino Compressão Térmic",
@@ -596,7 +597,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798037648642
+      "checked": 1798058565350
     },
     {
       "title": "Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox",
@@ -619,7 +620,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798037649041
+      "checked": 1798058565700
     },
     {
       "title": "Balança De Cozinha Digital X6 Até 5kg C/ Precisão Relaxmedic Cor Cinza",
@@ -632,7 +633,7 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Relaxmedic",
-      "price": "R$ 73,00",
+      "price": "R$ 75,99",
       "oldPrice": "R$ 139,90",
       "until": "",
       "coupon": "",
@@ -642,7 +643,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798037649458
+      "checked": 1798058566108
     },
     {
       "title": "Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose",
@@ -663,7 +664,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798037649856
+      "checked": 1798058566582
     },
     {
       "title": "Copo Térmico Stanley Quencher 887ml com Alça em Aço Inox Rose Quartz",
@@ -686,7 +687,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798037650223,
+      "checked": 1798058566977,
       "unavailableManual": false
     },
     {
@@ -710,7 +711,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798037650612
+      "checked": 1798058567355
     },
     {
       "title": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;",
@@ -723,18 +724,18 @@
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
-      "price": "R$ 776,67",
-      "oldPrice": "R$ 1.599,00",
+      "price": "R$ 776,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798037650990,
-      "installments": "12x de R$ 64,72 sem juros"
+      "checked": 1798058567745,
+      "installments": "10x de R$ 77,60 sem juros"
     },
     {
       "title": "Piscina Redonda Inflavel Mor 2400 Litros 2,40 M Diâmetro Cor Azul",
@@ -747,7 +748,7 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Mor",
-      "price": "R$ 349,90",
+      "price": "R$ 255,00",
       "oldPrice": "",
       "until": "",
       "coupon": "",
@@ -757,8 +758,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798037651415,
-      "installments": "6x de R$ 58,32 sem juros"
+      "checked": 1798058568112
     },
     {
       "title": "Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9",
@@ -771,7 +771,7 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Maxi Toys",
-      "price": "R$ 159,95",
+      "price": "R$ 139,99",
       "oldPrice": "R$ 199,90",
       "until": "",
       "coupon": "",
@@ -781,7 +781,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798037651827
+      "checked": 1798058568539
     },
     {
       "title": "Piscina Infantil Inflável Bebê 40 Litros Criança Verão Praia",
@@ -804,7 +804,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798037652173
+      "checked": 1798058568885
     },
     {
       "title": "Liz Flora Desodorante Colônia 100Ml",
@@ -817,17 +817,17 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "OBoticário",
-      "price": "R$ 105,90",
-      "oldPrice": "R$ 179,90",
+      "price": "R$ 104,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798037652621
+      "checked": 1798058569292
     },
     {
       "id": "e6v4r3g1",
@@ -850,12 +850,12 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798037652977
+      "checked": 1798058569659
     },
     {
       "id": "nojr7a6b",
       "title": "Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med",
-      "price": "R$ 16,90",
+      "price": "R$ 15,55",
       "oldPrice": "R$ 39,98",
       "code": "M84VTN-4AKW",
       "cat": "Ciclismo",
@@ -873,7 +873,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798037653411
+      "checked": 1798058570031
     },
     {
       "id": "ow7g97hz",
@@ -900,12 +900,13 @@
       "checked": 1797779015573,
       "unavailable": true,
       "unavailableManual": true,
-      "falhas": 1
+      "falhas": 2,
+      "alerta": "link não mostra o produto há 2 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
       "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-      "price": "R$ 109,90",
+      "price": "R$ 99,90",
       "oldPrice": "R$ 169,99",
       "code": "M84VTN-81CB",
       "cat": "Calçados",
@@ -923,7 +924,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798037654398
+      "checked": 1798058571074,
+      "installments": "3x de R$ 33,30 sem juros"
     },
     {
       "id": "9mq1rlfs",
@@ -946,7 +948,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798037654746
+      "checked": 1798058571406
     },
     {
       "id": "mo3enqfp",
@@ -969,7 +971,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798037655085,
+      "checked": 1798058571749,
       "installments": "4x de R$ 30,00 sem juros"
     },
     {
@@ -993,7 +995,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798037655459
+      "checked": 1798058572117
     },
     {
       "id": "u4ciqpf2",
@@ -1016,7 +1018,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798037655787
+      "checked": 1798058572462
     },
     {
       "id": "0glxsfr1",
@@ -1039,7 +1041,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798037656174
+      "checked": 1798058572817
     },
     {
       "id": "5ufsegik",
@@ -1061,11 +1063,11 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798037656561
+      "checked": 1798058573214
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798037656561,
+  "updated": 1798058573214,
   "fila": [],
   "filaErros": []
 }
