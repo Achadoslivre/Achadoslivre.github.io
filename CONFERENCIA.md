@@ -1,10 +1,14 @@
 # Conferência do site — 23/12/2026
 
-46 produtos. Erros: 2. Avisos: 11. Não conferidos na loja: 1.
+46 produtos. Erros: 6. Avisos: 11. Não conferidos na loja: 1.
 
 ## Erros (arrumar)
-1. Cadeira Gamer Lancer Preta e Branca Healer: parcela 9x de R$ 51,10 sem juros soma R$ 459,90, preço é R$ 436,90
-2. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: parcela 10x de R$ 74,36 sem juros soma R$ 743,60, preço é R$ 669,27
+1. Máscara De Equilibrio Do Ph Amend Essencial Acidificante: site R$ 36,35 → loja R$ 33,10
+2. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 459,90 → loja R$ 436,90
+3. Balança De Cozinha Digital X6 Até 5kg C/ Precisão Relaxmedic Cor Cinza: site R$ 73,00 → loja R$ 75,99
+4. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,67 → loja R$ 699,00
+5. Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9: site R$ 159,95 → loja R$ 139,99
+6. Tênis Kappa Park 2.0 Original Unissex Caminhada Academia: site R$ 109,90 → loja R$ 99,90
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
@@ -20,4 +24,4 @@
 11. Sandalia Feminina Classica Salto Alto Fino Vizzano: só 2 foto(s)
 
 ## Não consegui conferir na loja
-1. Tênis Flyer Runner Mesh Bdp Puma
+1. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha
