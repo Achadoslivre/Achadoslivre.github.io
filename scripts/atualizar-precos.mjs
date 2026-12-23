@@ -50,9 +50,9 @@ const palavras = (s) => new Set(semAcento(s).split(/[^a-z0-9]+/).filter((w) => w
 
 for (const l of links) {
   if (!l.url) { ignorados.push(l.title); continue; }
-  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false;
+  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false, suspeito = '';
   try {
-    const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' } });
+    const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) });
     const html = await r.text();
     const desc = (html.match(/property="og:description" content="([^"]+)"/) || [])[1] || '';
     tituloPagina = (html.match(/property="og:title" content="([^"]+)"/) || [])[1] || '';
@@ -65,6 +65,16 @@ for (const l of links) {
     if (precos.length >= 2 && precos[0] > precos[1]) antigo = precos[0];
     const inst = cartao.match(/(\d+)x\s*R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*sem juros/);
     if (inst) parcelas = inst[1] + 'x de ' + brl(num(inst[2].replace(/\s/g, ''))) + ' sem juros';
+    // Parcela sem juros somando mais que o preço lido = preço de cupom/Pix.
+    // Só troca por um preço que a própria loja mostra no cartão; nunca calcula.
+    if (inst) {
+      const qtd = +inst[1], total = qtd * num(inst[2].replace(/\s/g, ''));
+      if (total - preco > qtd * 0.01 + 0.001) {
+        const normal = precos.find((v) => Math.abs(v - total) <= qtd * 0.01 + 0.001);
+        if (normal) preco = normal;
+        else suspeito = 'parcelas somam ' + brl(total) + ', preço lido ' + brl(preco) + ' (cupom/Pix?)';
+      }
+    }
     if (cartao) frete = /Frete grátis/.test(cartao);
     semEstoque = /produto indisponível|anúncio pausado|sem estoque/i.test(texto.slice(0, corte > 0 ? corte : 3000));
   } catch {}
@@ -74,12 +84,21 @@ for (const l of links) {
   const antesNum = num(l.price);
   if (semEstoque && mesmoProduto) {
     if (!l.unavailable) console.log(`- INDISPONÍVEL: ${l.title.slice(0, 50)}`);
+    delete l.falhas; delete l.alerta;
     l.unavailable = true; l.checked = Date.now(); atualizados++;
     continue;
   }
   // falha de leitura não é falta de estoque: mantém como estava e avisa
-  if (!isFinite(preco) || preco <= 0 || !mesmoProduto) { ignorados.push(l.title); continue; }
-  if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { ignorados.push(l.title); continue; }
+  if (!isFinite(preco) || preco <= 0 || !mesmoProduto) {
+    // Duas falhas seguidas: sinaliza (ex.: link caindo em perfil vazio).
+    l.falhas = (l.falhas || 0) + 1;
+    if (l.falhas >= 2) l.alerta = 'link não mostra o produto há ' + l.falhas + ' leituras, abrir e conferir';
+    ignorados.push(l.title); continue;
+  }
+  delete l.falhas;
+  if (suspeito) { l.alerta = suspeito; ignorados.push(l.title); continue; }
+  if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { l.alerta = 'preço lido muito diferente: ' + brl(preco); ignorados.push(l.title); continue; }
+  delete l.alerta;
   const antes = l.price;
   l.price = brl(preco);
   // Promoção só existe se a loja mostra valor antigo maior que o preço agora.
