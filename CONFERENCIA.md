@@ -3,11 +3,11 @@
 46 produtos. Erros: 5. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 3 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 4 leituras, abrir e conferir
 2. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 417,00 → loja R$ 396,15
-3. Máscara Invigo Nutri-enrich 500ml Wella Pro - Nutrição e Hidratação: site R$ 144,32 → loja R$ 140,32
+3. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: site R$ 245,00 → loja R$ 229,99
 4. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,67 → loja R$ 699,00
-5. Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9: site R$ 159,90 → loja R$ 159,95
+5. Liz Flora Desodorante Colônia 100Ml: site R$ 90,99 → loja R$ 95,68
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
