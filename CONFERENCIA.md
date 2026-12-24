@@ -1,13 +1,12 @@
 # Conferência do site — 24/12/2026
 
-46 produtos. Erros: 5. Avisos: 11. Não conferidos na loja: 0.
+46 produtos. Erros: 4. Avisos: 12. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 4 leituras, abrir e conferir
+1. Floratta Flores Secretas 75ml O Boticário Feminino: site R$ 114,90 → loja R$ 85,00
 2. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 417,00 → loja R$ 396,15
-3. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: site R$ 245,00 → loja R$ 229,99
-4. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,67 → loja R$ 699,00
-5. Liz Flora Desodorante Colônia 100Ml: site R$ 90,99 → loja R$ 95,68
+3. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,67 → loja R$ 699,00
+4. Tênis Casual Kappa Zenit Masculino Unissex Conforto: site R$ 109,90 → loja R$ 99,99
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
@@ -21,6 +20,7 @@
 9. Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7: só 2 foto(s)
 10. Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose: só 1 foto(s)
 11. Sandalia Feminina Classica Salto Alto Fino Vizzano: só 2 foto(s)
+12. Floratta Flores Secretas 75ml O Boticário Feminino: site mostra de R$ 179,99, loja não mostra valor antigo nesta leitura
 
 ## Não consegui conferir na loja
 Nenhum.
