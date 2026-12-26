@@ -1,12 +1,13 @@
 # Conferência do site — 26/12/2026
 
-46 produtos. Erros: 4. Avisos: 11. Não conferidos na loja: 0.
+46 produtos. Erros: 5. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
 1. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 417,00 → loja R$ 396,15
 2. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,67 → loja R$ 699,00
-3. Liz Flora Desodorante Colônia 100Ml: site R$ 90,99 → loja R$ 102,00
-4. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: site R$ 15,55 → loja R$ 16,90
+3. Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9: site R$ 159,90 → loja R$ 139,99
+4. Liz Flora Desodorante Colônia 100Ml: site R$ 90,99 → loja R$ 102,00
+5. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: site R$ 16,90 → loja R$ 15,55
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
