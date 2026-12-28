@@ -1,12 +1,18 @@
-# Conferência do site — 27/12/2026
+# Conferência do site — 28/12/2026
 
-46 produtos. Erros: 4. Avisos: 11. Não conferidos na loja: 1.
+46 produtos. Erros: 10. Avisos: 11. Não conferidos na loja: 1.
 
 ## Erros (arrumar)
-1. Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9: link não mostra o produto há 4 leituras, abrir e conferir
-2. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 4 leituras, abrir e conferir
-3. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 417,00 → loja R$ 396,15
-4. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,67 → loja R$ 699,00
+1. Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9: link não mostra o produto há 5 leituras, abrir e conferir
+2. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 5 leituras, abrir e conferir
+3. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: site R$ 59,99 → loja R$ 68,50
+4. Protetor Solar Antimanchas Com Cor 2 Em Bastão 90fps Sallve: site R$ 74,00 → loja R$ 60,97
+5. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 417,00 → loja R$ 396,15
+6. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: site R$ 318,50 → loja R$ 345,22
+7. Copo Térmico Stanley Quencher 887ml com Alça em Aço Inox Rose Quartz: site R$ 199,90 → loja R$ 189,90
+8. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 776,00 → loja R$ 713,92
+9. Liz Flora Desodorante Colônia 100Ml: site R$ 102,00 → loja R$ 107,00
+10. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: site R$ 18,39 → loja R$ 19,99
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
