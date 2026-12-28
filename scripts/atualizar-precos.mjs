@@ -109,6 +109,17 @@ for (const l of links) {
   }
   if (suspeito) { l.alerta = suspeito; ignorados.push(l.title); continue; }
   if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { l.alerta = 'preço lido muito diferente: ' + brl(preco); ignorados.push(l.title); continue; }
+  // Só baixa o preço se as parcelas sem juros somam o mesmo valor (Pix e cupom
+  // fazem o preço parecer menor). Sem isso, mantém o do site e avisa.
+  if (isFinite(antesNum) && preco < antesNum - 0.001) {
+    const p = parcelas.match(/^(\d+)x de (.+) sem juros$/);
+    if (!p || Math.abs(+p[1] * num(p[2]) - preco) > +p[1] * 0.01 + 0.001) {
+      l.precoRobo = l.precoRobo ?? l.price;
+      if (!l.unavailableManual) delete l.unavailable;
+      l.alerta = 'preço menor sem confirmação: site ' + l.price + ', robô leu ' + brl(preco) + ' (abrir a loja e conferir)';
+      ignorados.push(l.title); continue;
+    }
+  }
   delete l.alerta;
   const antes = l.price;
   l.price = brl(preco);
