@@ -48,6 +48,9 @@ const ignorados = [];
 const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const palavras = (s) => new Set(semAcento(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4));
 
+// Preços corrigidos à mão em 28/12, antes da trava: id -> o que o robô tinha gravado.
+const ANTES_DA_TRAVA = {"m5w9jk2d": "R$ 59,99", "mx1ulxh9": "R$ 441,78", "mx6uydqh": "R$ 318,50", "mxky1wsu": "R$ 166,53", "mxkz6yxp": "R$ 199,90"};
+
 for (const l of links) {
   if (!l.url) { ignorados.push(l.title); continue; }
   let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false, suspeito = '';
@@ -96,11 +99,20 @@ for (const l of links) {
     ignorados.push(l.title); continue;
   }
   delete l.falhas;
+  // Trava do preço manual: se o preço do site não é o que o robô gravou por último,
+  // alguém mudou à mão. Não mexe até a loja mostrar o mesmo valor.
+  const doRobo = l.precoRobo ?? ANTES_DA_TRAVA[l.id];
+  if (doRobo !== undefined && l.price !== doRobo && brl(preco) !== l.price) {
+    l.precoRobo = doRobo;
+    l.alerta = 'preço manual mantido (' + l.price + '), robô leu ' + brl(preco);
+    ignorados.push(l.title); continue;
+  }
   if (suspeito) { l.alerta = suspeito; ignorados.push(l.title); continue; }
   if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { l.alerta = 'preço lido muito diferente: ' + brl(preco); ignorados.push(l.title); continue; }
   delete l.alerta;
   const antes = l.price;
   l.price = brl(preco);
+  l.precoRobo = l.price;
   // Promoção só existe se a loja mostra valor antigo maior que o preço agora.
   // Se a loja não mostra valor antigo, a promoção acabou (ou não deu pra ler):
   // apaga o valor antigo do site em vez de deixar desconto falso no ar.
