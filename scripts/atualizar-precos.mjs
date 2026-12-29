@@ -53,7 +53,7 @@ const ANTES_DA_TRAVA = {"m5w9jk2d": "R$ 59,99", "mx1ulxh9": "R$ 441,78", "mx6uyd
 
 for (const l of links) {
   if (!l.url) { ignorados.push(l.title); continue; }
-  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false, suspeito = '', trecho = '';
+  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false, suspeito = '', trecho = '', noCartao = NaN;
   try {
     const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) });
     const html = await r.text();
@@ -65,6 +65,14 @@ for (const l of links) {
     const corte = texto.indexOf('Ir para produto');
     const cartao = corte > 0 ? texto.slice(Math.max(0, corte - 1200), corte) : '';
     trecho = cartao.slice(-500);
+    // Preço principal do cartão: ignora parcelas e "R$ X OFF". Com Pix escrito, não confia.
+    const principais = [...cartao.matchAll(/R\$\s*([\d.]+(?:\s*,\s*\d{2})?)(\s*OFF)?/g)]
+      .filter((m) => !m[2] && !/\dx\s*(de\s*)?$/.test(cartao.slice(0, m.index)))
+      .map((m) => num(m[1].replace(/\s/g, '')));
+    if (!/\bpix\b/i.test(cartao)) {
+      if (principais.length === 1) noCartao = principais[0];
+      if (principais.length === 2 && principais[0] > principais[1]) noCartao = principais[1];
+    }
     const precos = [...cartao.matchAll(/R\$\s*([\d.]+(?:\s*,\s*\d{2})?)/g)].map((x) => num(x[1].replace(/\s/g, '')));
     if (precos.length >= 2 && precos[0] > precos[1]) antigo = precos[0];
     const inst = cartao.match(/(\d+)x\s*R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*sem juros/);
@@ -102,7 +110,9 @@ for (const l of links) {
   delete l.falhas;
   // Trava do preço manual: se o preço do site não é o que o robô gravou por último,
   // alguém mudou à mão. Não mexe até a loja mostrar o mesmo valor.
-  const doRobo = l.precoRobo ?? ANTES_DA_TRAVA[l.id];
+  // Lavadora: em 29/12 a loja mostrava 345,22 pro João e o robô lia 318,50.
+  const conferidoPeloJoao = /Lavadora.*K.rcher/i.test(l.title) && l.price === 'R$ 345,22';
+  const doRobo = conferidoPeloJoao ? 'R$ 318,50' : (l.precoRobo ?? ANTES_DA_TRAVA[l.id]);
   if (doRobo !== undefined && l.price !== doRobo && brl(preco) !== l.price) {
     l.precoRobo = doRobo;
     l.alerta = 'preço manual mantido (' + l.price + '), robô leu ' + brl(preco);
@@ -110,9 +120,9 @@ for (const l of links) {
   }
   if (suspeito) { l.alerta = suspeito; ignorados.push(l.title); continue; }
   if (isFinite(antesNum) && (preco < antesNum / 4 || preco > antesNum * 4)) { l.alerta = 'preço lido muito diferente: ' + brl(preco); ignorados.push(l.title); continue; }
-  // Só baixa o preço se as parcelas sem juros somam o mesmo valor (Pix e cupom
-  // fazem o preço parecer menor). Sem isso, mantém o do site e avisa.
-  if (isFinite(antesNum) && preco < antesNum - 0.001) {
+  // Só baixa o preço se o cartão da loja ou as parcelas sem juros confirmam o valor.
+  // Sem isso, mantém o do site e avisa.
+  if (isFinite(antesNum) && preco < antesNum - 0.001 && !(Math.abs(noCartao - preco) < 0.001)) {
     const p = parcelas.match(/^(\d+)x de (.+) sem juros$/);
     if (!p || Math.abs(+p[1] * num(p[2]) - preco) > +p[1] * 0.01 + 0.001) {
       l.precoRobo = l.precoRobo ?? l.price;
