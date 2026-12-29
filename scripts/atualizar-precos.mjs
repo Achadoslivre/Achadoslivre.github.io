@@ -53,7 +53,7 @@ const ANTES_DA_TRAVA = {"m5w9jk2d": "R$ 59,99", "mx1ulxh9": "R$ 441,78", "mx6uyd
 
 for (const l of links) {
   if (!l.url) { ignorados.push(l.title); continue; }
-  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false, suspeito = '';
+  let preco = NaN, tituloPagina = '', antigo = NaN, parcelas = '', frete = null, semEstoque = false, suspeito = '', trecho = '';
   try {
     const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) });
     const html = await r.text();
@@ -64,6 +64,7 @@ for (const l of links) {
     const texto = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
     const corte = texto.indexOf('Ir para produto');
     const cartao = corte > 0 ? texto.slice(Math.max(0, corte - 1200), corte) : '';
+    trecho = cartao.slice(-500);
     const precos = [...cartao.matchAll(/R\$\s*([\d.]+(?:\s*,\s*\d{2})?)/g)].map((x) => num(x[1].replace(/\s/g, '')));
     if (precos.length >= 2 && precos[0] > precos[1]) antigo = precos[0];
     const inst = cartao.match(/(\d+)x\s*R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*sem juros/);
@@ -117,10 +118,11 @@ for (const l of links) {
       l.precoRobo = l.precoRobo ?? l.price;
       if (!l.unavailableManual) delete l.unavailable;
       l.alerta = 'preço menor sem confirmação: site ' + l.price + ', robô leu ' + brl(preco) + ' (abrir a loja e conferir)';
+      l.leitura = trecho; // texto da loja, pra ajustar a regra
       ignorados.push(l.title); continue;
     }
   }
-  delete l.alerta;
+  delete l.alerta; delete l.leitura;
   const antes = l.price;
   l.price = brl(preco);
   l.precoRobo = l.price;
