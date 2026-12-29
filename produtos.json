@@ -23,7 +23,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553403816,
+      "checked": 1798559254925,
       "precoRobo": "R$ 109,90"
     },
     {
@@ -46,13 +46,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553404360,
+      "checked": 1798559255302,
       "precoRobo": "R$ 68,50"
     },
     {
       "id": "mh0kscuz",
       "title": "Máscara De Equilibrio Do Ph Amend Essencial Acidificante",
-      "price": "R$ 35,90",
+      "price": "R$ 39,90",
       "oldPrice": "",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_685944-MLA122193606052_122026-P.webp",
@@ -69,8 +69,8 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553404876,
-      "precoRobo": "R$ 35,90"
+      "checked": 1798559255711,
+      "precoRobo": "R$ 39,90"
     },
     {
       "id": "m2pyxbuu",
@@ -92,7 +92,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553405419,
+      "checked": 1798559256070,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -115,7 +115,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553405922,
+      "checked": 1798559256444,
       "installments": "3x de R$ 20,32 sem juros",
       "precoRobo": "R$ 60,97"
     },
@@ -139,7 +139,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553406562,
+      "checked": 1798559256825,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -163,13 +163,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798553407092,
+      "checked": 1798559257166,
       "precoRobo": "R$ 148,00"
     },
     {
       "title": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
-      "price": "R$ 121,40",
-      "oldPrice": "",
+      "price": "R$ 100,13",
+      "oldPrice": "R$ 172,90",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_670795-MLA118280603132_102026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_761733-MLA122191144903_112026-F.webp",
@@ -178,17 +178,16 @@
       "code": "",
       "cat": "Cozinha e Utilidades",
       "url": "https://meli.la/2ucGVsB",
-      "promo": false,
+      "promo": true,
       "featured": false,
-      "freeShip": false,
-      "checked": 1798553407629,
+      "freeShip": true,
+      "checked": 1798559257482,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
       "coupon": "",
       "note": "",
-      "installments": "4x de R$ 30,35 sem juros",
-      "precoRobo": "R$ 121,40"
+      "precoRobo": "R$ 100,13"
     },
     {
       "id": "mx0vpu3b",
@@ -211,7 +210,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798553408266,
+      "checked": 1798559257862,
       "precoRobo": "R$ 130,00"
     },
     {
@@ -235,7 +234,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798553408843,
+      "checked": 1798559258238,
       "unavailableManual": false,
       "installmentsManual": true,
       "precoRobo": "R$ 664,05"
@@ -260,7 +259,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798553409340,
+      "checked": 1798559258561,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -284,7 +283,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798553409902,
+      "checked": 1798559258886,
       "precoRobo": "R$ 45,99"
     },
     {
@@ -308,7 +307,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798553410520,
+      "checked": 1798559259311,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -334,7 +333,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798553411019,
+      "checked": 1798559259687,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -359,7 +358,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798553411640,
+      "checked": 1798559260072,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -383,7 +382,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798553412163,
+      "checked": 1798559260442,
       "installments": "9x de R$ 51,10 sem juros",
       "precoRobo": "R$ 459,90"
     },
@@ -408,7 +407,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798553412803,
+      "checked": 1798559260819,
       "precoRobo": "R$ 165,66"
     },
     {
@@ -432,7 +431,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798553413282,
+      "checked": 1798559261191,
       "unavailable": true
     },
     {
@@ -456,7 +455,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798553413883,
+      "checked": 1798559261572,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -470,7 +469,7 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 298,00",
+      "price": "R$ 229,99",
       "oldPrice": "",
       "until": "",
       "coupon": "",
@@ -480,8 +479,8 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798553414406,
-      "precoRobo": "R$ 298,00"
+      "checked": 1798559261925,
+      "precoRobo": "R$ 229,99"
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -504,7 +503,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798553415101,
+      "checked": 1798559262287,
       "precoRobo": "R$ 44,90"
     },
     {
@@ -554,7 +553,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798553416212,
+      "checked": 1798559263149,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -578,7 +577,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798553416826,
+      "checked": 1798559263598,
       "precoRobo": "R$ 35,99"
     },
     {
@@ -602,7 +601,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798553417344,
+      "checked": 1798559263968,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -626,7 +625,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798553417812,
+      "checked": 1798559264328,
       "precoRobo": "R$ 96,92"
     },
     {
@@ -650,7 +649,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798553418288,
+      "checked": 1798559264765,
       "precoRobo": "R$ 166,53"
     },
     {
@@ -674,7 +673,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798553418850,
+      "checked": 1798559265210,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -696,7 +695,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798553419473,
+      "checked": 1798559265657,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -710,8 +709,8 @@
       ],
       "cat": "Garrafas e Copos Térmicos",
       "brand": "Stanley",
-      "price": "R$ 189,90",
-      "oldPrice": "R$ 299,00",
+      "price": "R$ 199,90",
+      "oldPrice": "R$ 399,00",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -720,9 +719,9 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798553420177,
+      "checked": 1798559266087,
       "unavailableManual": false,
-      "precoRobo": "R$ 189,90"
+      "precoRobo": "R$ 199,90"
     },
     {
       "title": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
@@ -735,18 +734,18 @@
       ],
       "cat": "Bolsas e Mochilas",
       "brand": "Genérica",
-      "price": "R$ 40,49",
-      "oldPrice": "R$ 59,90",
+      "price": "R$ 37,49",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798553420758,
-      "precoRobo": "R$ 40,49"
+      "checked": 1798559266483,
+      "precoRobo": "R$ 37,49"
     },
     {
       "title": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;",
@@ -759,19 +758,19 @@
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
-      "price": "R$ 776,00",
-      "oldPrice": "",
+      "price": "R$ 922,22",
+      "oldPrice": "R$ 1.599,00",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798553421539,
-      "installments": "10x de R$ 77,60 sem juros",
-      "precoRobo": "R$ 776,00"
+      "checked": 1798559266861,
+      "installments": "10x de R$ 92,22 sem juros",
+      "precoRobo": "R$ 922,22"
     },
     {
       "title": "Piscina Redonda Inflavel Mor 2400 Litros 2,40 M Diâmetro Cor Azul",
@@ -794,7 +793,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798553422211,
+      "checked": 1798559267240,
       "precoRobo": "R$ 429,58"
     },
     {
@@ -818,7 +817,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798553422874,
+      "checked": 1798559267621,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 189,00"
@@ -844,7 +843,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798553423402,
+      "checked": 1798559267948,
       "precoRobo": "R$ 39,99",
       "unavailable": true,
       "unavailableManual": true
@@ -870,13 +869,13 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798553423996,
+      "checked": 1798559268388,
       "precoRobo": "R$ 90,99"
     },
     {
       "id": "e6v4r3g1",
       "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-      "price": "R$ 109,90",
+      "price": "R$ 99,99",
       "oldPrice": "R$ 229,99",
       "code": "M84VTN-1ZME",
       "cat": "Calçados",
@@ -894,9 +893,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798553424717,
-      "precoRobo": "R$ 109,90",
-      "installments": "4x de R$ 27,48 sem juros"
+      "checked": 1798559268732,
+      "precoRobo": "R$ 99,99"
     },
     {
       "id": "nojr7a6b",
@@ -919,10 +917,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798545518390,
-      "precoRobo": "R$ 19,99",
-      "alerta": "preço menor sem confirmação: site R$ 19,99, robô leu R$ 18,39 (abrir a loja e conferir)",
-      "leitura": "function(t,e,r){if(!t.toLowerCase().includes(\"[object object]\"))return!1;const o=String(e&&e.filename||\"\")+r+String(e&&e.sourceURL||\"\");return n.test(o)}(c,e,f)||i(c)||i(u));var b})}(); Achados livre 2 seguidores Seguir MAIS VENDIDO Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med R$ 39 , 98 R$ 18 , 39 54% OFF no Pix ou Saldo no Mercado Pago ou R$ 19 , 99 em outros meios Frete grátis Frete grátis 4.8 | +50mil vendidos Classificação 4.8 de 5 estrelas. Mais de 50mil produtos vendidos. "
+      "checked": 1798559269064,
+      "precoRobo": "R$ 19,99"
     },
     {
       "id": "ow7g97hz",
@@ -946,7 +942,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772371985,
-      "checked": 1798553425710,
+      "checked": 1798559269462,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99"
@@ -954,7 +950,7 @@
     {
       "id": "n25kemoj",
       "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-      "price": "R$ 99,99",
+      "price": "R$ 99,90",
       "oldPrice": "R$ 169,99",
       "code": "M84VTN-81CB",
       "cat": "Calçados",
@@ -972,9 +968,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798553426213,
-      "precoRobo": "R$ 99,99",
-      "installments": "3x de R$ 33,33 sem juros"
+      "checked": 1798559269902,
+      "precoRobo": "R$ 99,90"
     },
     {
       "id": "9mq1rlfs",
@@ -997,7 +992,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798553426910,
+      "checked": 1798559270315,
       "precoRobo": "R$ 38,94"
     },
     {
@@ -1021,7 +1016,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798553427501,
+      "checked": 1798559270682,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1046,7 +1041,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798553428022,
+      "checked": 1798559271073,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1070,7 +1065,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798553428484,
+      "checked": 1798559271440,
       "precoRobo": "R$ 67,99"
     },
     {
@@ -1094,7 +1089,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798553428976,
+      "checked": 1798559271808,
       "precoRobo": "R$ 96,55"
     },
     {
@@ -1117,12 +1112,12 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798553429446,
+      "checked": 1798559272158,
       "precoRobo": "R$ 92,00"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798553432118,
+  "updated": 1798559272158,
   "fila": [],
   "filaErros": [],
   "testeApi": [
