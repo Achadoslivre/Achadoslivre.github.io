@@ -1,19 +1,18 @@
 # Conferência do site — 29/12/2026
 
-46 produtos. Erros: 11. Avisos: 11. Não conferidos na loja: 0.
+46 produtos. Erros: 1. Abrir na loja: 7. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 9 leituras, abrir e conferir
+
+## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: preço menor sem confirmação: site R$ 439,00, robô leu R$ 374,09 (abrir a loja e conferir)
 2. Protetor Solar Facial com Cor FPS 70 Alta Cobertura - L'Oréal Paris Solar Expertise Efeito Make Up - Cor 7.0 30g: preço menor sem confirmação: site R$ 49,90, robô leu R$ 47,78 (abrir a loja e conferir)
 3. Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox: preço menor sem confirmação: site R$ 183,00, robô leu R$ 166,53 (abrir a loja e conferir)
-4. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 9 leituras, abrir e conferir
-5. Tênis Kappa Park 2.0 Original Unissex Caminhada Academia: preço menor sem confirmação: site R$ 109,80, robô leu R$ 99,99 (abrir a loja e conferir)
-6. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: site R$ 439,00 → loja R$ 374,09
-7. Cadeira Gamer Lancer Preta e Branca Healer: site R$ 459,90 → loja R$ 436,90
-8. Protetor Solar Facial com Cor FPS 70 Alta Cobertura - L'Oréal Paris Solar Expertise Efeito Make Up - Cor 7.0 30g: site R$ 49,90 → loja R$ 47,78
-9. Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox: site R$ 183,00 → loja R$ 166,53
-10. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 896,35 → loja R$ 806,71
-11. Tênis Kappa Park 2.0 Original Unissex Caminhada Academia: site R$ 109,80 → loja R$ 99,99
+4. Tênis Kappa Park 2.0 Original Unissex Caminhada Academia: preço menor sem confirmação: site R$ 109,80, robô leu R$ 99,99 (abrir a loja e conferir)
+5. Floratta Flores Secretas 75ml O Boticário Feminino: site R$ 112,00 → loja R$ 109,90
+6. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: site R$ 298,00 → loja R$ 289,51
+7. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: site R$ 345,22 → loja R$ 318,50
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
