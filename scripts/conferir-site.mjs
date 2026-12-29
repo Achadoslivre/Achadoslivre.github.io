@@ -9,7 +9,7 @@ const num = (s) => { s = String(s || '').replace(/[^\d,.]/g, ''); if (!s) return
 const brl = (n) => 'R$ ' + n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const palavras = (s) => new Set(semAcento(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4));
-const erros = [], avisos = [], naoConferidos = [];
+const erros = [], avisos = [], naoConferidos = [], naLoja = [];
 const urls = {}, codes = {};
 for (const l of links) {
   const nome = l.title || '(sem título)';
@@ -35,11 +35,12 @@ for (const l of links) {
   if (l.url) { if (urls[l.url]) erros.push(nome + ': link repetido'); urls[l.url] = 1; }
   if (l.code) { if (codes[l.code]) erros.push(nome + ': código repetido ' + l.code); codes[l.code] = 1; }
 }
-for (const l of links) if (l.alerta) erros.push((l.title || '(sem título)') + ': ' + l.alerta);
+// Pix/cupom parecem preço menor: vão pra uma lista separada, não são erro certo.
+for (const l of links) if (l.alerta) (/menor sem confirmação|manual mantido|cupom\/Pix/.test(l.alerta) ? naLoja : erros).push((l.title || '(sem título)') + ': ' + l.alerta);
 // site x loja
 for (const l of links) {
   if (l.unavailable || !l.url) continue;
-  let preco = NaN, tituloPagina = '', antigo = NaN;
+  let preco = NaN, tituloPagina = '', antigo = NaN, confirmado = false;
   try {
     const r = await fetch(l.url, { redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) });
     const html = await r.text();
@@ -52,17 +53,29 @@ for (const l of links) {
     const cartao = corte > 0 ? texto.slice(Math.max(0, corte - 1200), corte) : '';
     const precos = [...cartao.matchAll(/R\$\s*([\d.]+(?:\s*,\s*\d{2})?)/g)].map((x) => num(x[1].replace(/\s/g, '')));
     if (precos.length >= 2 && precos[0] > precos[1]) antigo = precos[0];
+    // Mesma regra do robô: as parcelas sem juros confirmam o preço normal.
+    const inst = cartao.match(/(\d+)x\s*R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*sem juros/);
+    if (inst) {
+      const qtd = +inst[1], total = qtd * num(inst[2].replace(/\s/g, '')), folga = qtd * 0.01 + 0.001;
+      if (total - preco > folga) {
+        const normal = precos.find((v) => Math.abs(v - total) <= folga);
+        if (normal) preco = normal;
+      }
+      confirmado = Math.abs(total - preco) <= folga;
+    }
   } catch {}
   const mesmo = [...palavras(l.title)].some((w) => palavras(tituloPagina).has(w));
   if (!(preco > 0) || !mesmo) { naoConferidos.push(l.title); continue; }
   const p = num(l.price);
-  if (Math.abs(preco - p) > 0.01) erros.push(l.title + ': site ' + l.price + ' → loja ' + brl(preco));
+  if (l.alerta) continue; // já está listado acima, uma vez só
+  if (Math.abs(preco - p) > 0.01) (preco < p && !confirmado ? naLoja : erros).push(l.title + ': site ' + l.price + ' → loja ' + brl(preco));
   if (l.oldPrice && !(antigo > preco)) avisos.push(l.title + ': site mostra de ' + l.oldPrice + ', loja não mostra valor antigo nesta leitura');
 }
 const hoje = new Date().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
 let txt = '# Conferência do site — ' + hoje + '\n\n';
-txt += links.length + ' produtos. Erros: ' + erros.length + '. Avisos: ' + avisos.length + '. Não conferidos na loja: ' + naoConferidos.length + '.\n\n';
+txt += links.length + ' produtos. Erros: ' + erros.length + '. Abrir na loja: ' + naLoja.length + '. Avisos: ' + avisos.length + '. Não conferidos na loja: ' + naoConferidos.length + '.\n\n';
 txt += '## Erros (arrumar)\n' + (erros.length ? erros.map((e, i) => (i + 1) + '. ' + e).join('\n') : 'Nenhum.') + '\n\n';
+txt += '## Abrir a loja e conferir (pode ser Pix ou cupom)\n' + (naLoja.length ? naLoja.map((e, i) => (i + 1) + '. ' + e).join('\n') : 'Nenhum.') + '\n\n';
 txt += '## Avisos (olhar quando der)\n' + (avisos.length ? avisos.map((e, i) => (i + 1) + '. ' + e).join('\n') : 'Nenhum.') + '\n\n';
 txt += '## Não consegui conferir na loja\n' + (naoConferidos.length ? naoConferidos.map((e, i) => (i + 1) + '. ' + e).join('\n') : 'Nenhum.') + '\n';
 fs.writeFileSync(SAIDA, txt);
