@@ -23,6 +23,7 @@ function guardarSegredo(valor) {
   if (r.status !== 0) falha('Não consegui guardar o token novo no GitHub (confira o segredo GH_PAT e a permissão Secrets). ' + (r.stderr || '').replace(valor, '***'));
 }
 
+let acesso = ''; // usado só pelo teste da API, nunca é gravado
 // 1) renovar o token (e guardar o novo refresh token ANTES de qualquer outra coisa)
 if (!process.env.ML_SKIP_AUTH) {
   const resp = await fetch(API + '/oauth/token', {
@@ -32,6 +33,7 @@ if (!process.env.ML_SKIP_AUTH) {
   });
   const tok = await resp.json().catch(() => ({}));
   if (!resp.ok || !tok.access_token) falha('O Mercado Livre recusou a renovação do token (' + resp.status + '). Refaça a autorização (workflow "Autorizar Mercado Livre").');
+  acesso = tok.access_token;
   if (tok.refresh_token && tok.refresh_token !== ML_REFRESH_TOKEN) {
     if (!GH_PAT || !GITHUB_REPOSITORY) falha('O Mercado Livre trocou o refresh token, mas faltam GH_PAT/GITHUB_REPOSITORY para guardar o novo.');
     guardarSegredo(tok.refresh_token);
@@ -162,6 +164,31 @@ for (const l of links) {
 }
 
 console.log(`${atualizados} produto(s) conferido(s) de ${links.length}.`);
+// Teste único e só de leitura: a API oficial responde pros nossos produtos?
+// Não muda preço nenhum. O resultado fica em data.testeApi.
+if (!data.testeApi && (acesso || process.env.ML_SKIP_AUTH)) {
+  const teste = [];
+  for (const l of links.filter((x) => /Panelas|Lavadora|Grill/i.test(x.title)).slice(0, 3)) {
+    const item = { produto: l.title.slice(0, 40), site: l.price, respostas: [] };
+    try {
+      const r = await fetch(l.url, { headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(20000) });
+      const html = await r.text();
+      const corte = html.indexOf('Ir para produto');
+      const perto = corte > 0 ? html.slice(Math.max(0, corte - 4000), corte + 200) : '';
+      const ids = [...new Set([...perto.matchAll(/MLB-?(\d{6,})/g)].map((m) => 'MLB' + m[1]))].slice(0, 4);
+      item.ids = ids;
+      for (const id of ids) {
+        for (const caminho of ['/items/' + id + '/sale_price?context=channel_marketplace', '/products/' + id]) {
+          const a = await fetch(API + caminho, { headers: { authorization: 'Bearer ' + acesso }, signal: AbortSignal.timeout(20000) });
+          const j = await a.json().catch(() => ({}));
+          item.respostas.push({ caminho, status: a.status, preco: j.amount ?? j.buy_box_winner?.price, antigo: j.regular_amount ?? j.buy_box_winner?.original_price });
+        }
+      }
+    } catch (e) { item.erro = String(e.message).slice(0, 100); }
+    teste.push(item);
+  }
+  data.testeApi = teste;
+}
 data.updated = Date.now();
 fs.writeFileSync(FILE, JSON.stringify(data, null, 2));
 console.log(`Conferidos: ${atualizados}. Preço mudou em: ${mudaram}.`);
