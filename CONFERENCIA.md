@@ -1,18 +1,14 @@
 # Conferência do site — 29/12/2026
 
-46 produtos. Erros: 1. Abrir na loja: 7. Avisos: 11. Não conferidos na loja: 0.
+46 produtos. Erros: 0. Abrir na loja: 3. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 9 leituras, abrir e conferir
+Nenhum.
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
-1. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: preço menor sem confirmação: site R$ 439,00, robô leu R$ 374,09 (abrir a loja e conferir)
-2. Protetor Solar Facial com Cor FPS 70 Alta Cobertura - L'Oréal Paris Solar Expertise Efeito Make Up - Cor 7.0 30g: preço menor sem confirmação: site R$ 49,90, robô leu R$ 47,78 (abrir a loja e conferir)
-3. Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox: preço menor sem confirmação: site R$ 183,00, robô leu R$ 166,53 (abrir a loja e conferir)
-4. Tênis Kappa Park 2.0 Original Unissex Caminhada Academia: preço menor sem confirmação: site R$ 109,80, robô leu R$ 99,99 (abrir a loja e conferir)
-5. Floratta Flores Secretas 75ml O Boticário Feminino: site R$ 112,00 → loja R$ 109,90
-6. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: site R$ 298,00 → loja R$ 289,51
-7. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: site R$ 345,22 → loja R$ 318,50
+1. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 318,50
+2. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: site R$ 374,09 → loja R$ 355,39
+3. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: site R$ 19,99 → loja R$ 18,39
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
