@@ -1,15 +1,14 @@
 # Conferência do site — 30/12/2026
 
-46 produtos. Erros: 0. Abrir na loja: 4. Avisos: 12. Não conferidos na loja: 0.
+46 produtos. Erros: 1. Abrir na loja: 3. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-Nenhum.
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 2 leituras, abrir e conferir
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
-1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 112,00
+1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 108,00
 2. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: preço menor sem confirmação: site R$ 374,09, robô leu R$ 355,39 (abrir a loja e conferir)
 3. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 318,50
-4. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: site R$ 299,90 → loja R$ 295,60
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
@@ -23,7 +22,6 @@ Nenhum.
 9. Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7: só 2 foto(s)
 10. Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose: só 1 foto(s)
 11. Sandalia Feminina Classica Salto Alto Fino Vizzano: só 2 foto(s)
-12. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: site mostra de R$ 329,90, loja não mostra valor antigo nesta leitura
 
 ## Não consegui conferir na loja
 Nenhum.
