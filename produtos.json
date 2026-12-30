@@ -24,7 +24,8 @@
       "coupon": "",
       "note": "",
       "checked": 1798634185256,
-      "precoRobo": "R$ 119,99"
+      "precoRobo": "R$ 119,99",
+      "alerta": "preço manual mantido (R$ 119,89), robô leu R$ 112,00"
     },
     {
       "id": "m5w9jk2d",
@@ -46,13 +47,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798634185639,
+      "checked": 1798643452561,
       "precoRobo": "R$ 68,50"
     },
     {
       "id": "mh0kscuz",
       "title": "Máscara De Equilibrio Do Ph Amend Essencial Acidificante",
-      "price": "R$ 35,90",
+      "price": "R$ 37,00",
       "oldPrice": "",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_685944-MLA122193606052_122026-P.webp",
@@ -69,8 +70,8 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798634186039,
-      "precoRobo": "R$ 35,90"
+      "checked": 1798643452972,
+      "precoRobo": "R$ 37,00"
     },
     {
       "id": "m2pyxbuu",
@@ -92,13 +93,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798634186403,
+      "checked": 1798643453417,
       "precoRobo": "R$ 85,60"
     },
     {
       "id": "mg6h32k8",
       "title": "Protetor Solar Antimanchas Com Cor 2 Em Bastão 90fps Sallve",
-      "price": "R$ 74,00",
+      "price": "R$ 61,43",
       "oldPrice": "R$ 79,90",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_690853-MLA99434991990_112025-P.webp",
@@ -115,9 +116,9 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798634186762,
-      "installments": "3x de R$ 24,67 sem juros",
-      "precoRobo": "R$ 74,00"
+      "checked": 1798643453785,
+      "installments": "3x de R$ 20,48 sem juros",
+      "precoRobo": "R$ 61,43"
     },
     {
       "title": "Liquidificador Britânia Turbo 900W 2,6L 4 Velocidades Preto BLQ970P",
@@ -139,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798634187188,
+      "checked": 1798643454150,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -163,7 +164,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798634187531,
+      "checked": 1798643454522,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -181,7 +182,7 @@
       "promo": false,
       "featured": false,
       "freeShip": false,
-      "checked": 1798634187990,
+      "checked": 1798643454921,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -211,16 +212,16 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798634188385,
+      "checked": 1798643455314,
       "precoRobo": "R$ 130,00"
     },
     {
       "title": "Grand Theft Auto VI PS5",
       "url": "https://meli.la/2wKgJGb",
       "cat": "Games",
-      "price": "R$ 449,90",
-      "oldPrice": "R$ 499,90",
-      "promo": true,
+      "price": "R$ 605,00",
+      "oldPrice": "",
+      "promo": false,
       "note": "",
       "id": "mx0w71t9",
       "ts": 1795899503853,
@@ -235,10 +236,10 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798634188767,
+      "checked": 1798643455719,
       "unavailableManual": false,
       "installmentsManual": true,
-      "precoRobo": "R$ 449,90"
+      "precoRobo": "R$ 605,00"
     },
     {
       "title": "Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7",
@@ -260,7 +261,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798634189113,
+      "checked": 1798643456074,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -284,7 +285,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798634189426,
+      "checked": 1798643456427,
       "precoRobo": "R$ 45,99"
     },
     {
@@ -308,7 +309,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798634189806,
+      "checked": 1798643456798,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -334,7 +335,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798634190188,
+      "checked": 1798643457191,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -385,7 +386,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798634190926,
+      "checked": 1798643457968,
       "installments": "8x de R$ 55,76 sem juros",
       "precoRobo": "R$ 446,10"
     },
@@ -410,7 +411,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798634191323,
+      "checked": 1798643458377,
       "precoRobo": "R$ 165,66"
     },
     {
@@ -434,7 +435,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798634191719,
+      "checked": 1798643458766,
       "unavailable": true
     },
     {
@@ -458,7 +459,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798634192110,
+      "checked": 1798643459208,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -472,18 +473,19 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 225,00",
-      "oldPrice": "",
+      "price": "R$ 299,90",
+      "oldPrice": "R$ 329,90",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798634192467,
-      "precoRobo": "R$ 225,00"
+      "checked": 1798643459575,
+      "precoRobo": "R$ 299,90",
+      "installments": "6x de R$ 49,98 sem juros"
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -506,7 +508,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798634192826,
+      "checked": 1798643460006,
       "precoRobo": "R$ 44,90"
     },
     {
@@ -532,7 +534,7 @@
       "ts": 1796260216841,
       "checked": 1798519162805,
       "precoRobo": "R$ 318,50",
-      "alerta": "preço manual mantido (R$ 345,22), robô leu R$ 314,15",
+      "alerta": "preço manual mantido (R$ 345,22), robô leu R$ 318,50",
       "leitura": "nction(t,e,r){if(!t.toLowerCase().includes(\"[object object]\"))return!1;const o=String(e&&e.filename||\"\")+r+String(e&&e.sourceURL||\"\");return n.test(o)}(c,e,f)||i(c)||i(u));var b})}(); Achados livre 2 seguidores Seguir MAIS VENDIDO Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável R$ 650 R$ 318 , 50 51% OFF 12x R$ 31 , 16 Frete grátis Frete grátis 4.8 | +250mil vendidos Classificação 4.8 de 5 estrelas. Mais de 250mil produtos vendidos. "
     },
     {
@@ -556,7 +558,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798634193623,
+      "checked": 1798643460849,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -580,7 +582,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798634194062,
+      "checked": 1798643461212,
       "precoRobo": "R$ 35,99"
     },
     {
@@ -604,7 +606,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798634194409,
+      "checked": 1798643461662,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -628,7 +630,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798634194740,
+      "checked": 1798643462071,
       "precoRobo": "R$ 96,92"
     },
     {
@@ -652,7 +654,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798634195159,
+      "checked": 1798643462508,
       "precoRobo": "R$ 138,90"
     },
     {
@@ -676,7 +678,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798634195565,
+      "checked": 1798643462932,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -698,7 +700,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798634195952,
+      "checked": 1798643463337,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -722,7 +724,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798634196333,
+      "checked": 1798643463753,
       "unavailableManual": false,
       "precoRobo": "R$ 182,33"
     },
@@ -747,7 +749,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798634196739,
+      "checked": 1798643464142,
       "precoRobo": "R$ 37,49"
     },
     {
@@ -771,7 +773,7 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798634197128,
+      "checked": 1798643464589,
       "installments": "10x de R$ 78,18 sem juros",
       "precoRobo": "R$ 781,82"
     },
@@ -786,8 +788,8 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Mor",
-      "price": "R$ 429,58",
-      "oldPrice": "R$ 557,90",
+      "price": "R$ 310,18",
+      "oldPrice": "R$ 329,98",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -796,8 +798,8 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798634197500,
-      "precoRobo": "R$ 429,58"
+      "checked": 1798643464962,
+      "precoRobo": "R$ 310,18"
     },
     {
       "title": "Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9",
@@ -820,7 +822,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798634197903,
+      "checked": 1798643465360,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,90"
@@ -846,7 +848,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798634198226,
+      "checked": 1798643465677,
       "precoRobo": "R$ 39,99",
       "unavailable": true,
       "unavailableManual": true
@@ -862,7 +864,7 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "OBoticário",
-      "price": "R$ 99,99",
+      "price": "R$ 103,00",
       "oldPrice": "",
       "until": "",
       "coupon": "",
@@ -872,8 +874,8 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798634198641,
-      "precoRobo": "R$ 99,99"
+      "checked": 1798643466132,
+      "precoRobo": "R$ 103,00"
     },
     {
       "id": "e6v4r3g1",
@@ -896,7 +898,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798634199001,
+      "checked": 1798643466475,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -920,10 +922,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798623720697,
-      "precoRobo": "R$ 22,99",
-      "alerta": "preço menor sem confirmação: site R$ 22,99, robô leu R$ 21,15 (abrir a loja e conferir)",
-      "leitura": "|s(c)||s(u)||function(t,e,r){if(!t.toLowerCase().includes(\"[object object]\"))return!1;const o=String(e&&e.filename||\"\")+r+String(e&&e.sourceURL||\"\");return n.test(o)}(c,e,f)||i(c)||i(u));var b})}(); Achados livre 2 seguidores Seguir Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med R$ 39 , 98 R$ 21 , 15 47% OFF no Pix ou Saldo no Mercado Pago ou R$ 22 , 99 em outros meios Frete grátis Frete grátis 4.8 | +50mil vendidos Classificação 4.8 de 5 estrelas. Mais de 50mil produtos vendidos. "
+      "checked": 1798643466837,
+      "precoRobo": "R$ 22,99"
     },
     {
       "id": "ow7g97hz",
@@ -950,7 +950,8 @@
       "checked": 1798634199754,
       "unavailable": true,
       "unavailableManual": true,
-      "precoRobo": "R$ 199,99"
+      "precoRobo": "R$ 199,99",
+      "falhas": 1
     },
     {
       "id": "n25kemoj",
@@ -973,8 +974,9 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798634200111,
-      "precoRobo": "R$ 96,90"
+      "checked": 1798643467902,
+      "precoRobo": "R$ 96,90",
+      "installments": "3x de R$ 32,30 sem juros"
     },
     {
       "id": "9mq1rlfs",
@@ -997,7 +999,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798634200531,
+      "checked": 1798643468247,
       "precoRobo": "R$ 74,90"
     },
     {
@@ -1021,7 +1023,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798634200933,
+      "checked": 1798643468602,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1046,7 +1048,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798634201281,
+      "checked": 1798643468962,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1070,7 +1072,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798634201653,
+      "checked": 1798643469405,
       "precoRobo": "R$ 67,99"
     },
     {
@@ -1094,7 +1096,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798634202039,
+      "checked": 1798643469764,
       "precoRobo": "R$ 99,54"
     },
     {
@@ -1117,12 +1119,12 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798634202403,
+      "checked": 1798643470189,
       "precoRobo": "R$ 92,00"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798634202403,
+  "updated": 1798643470190,
   "fila": [],
   "filaErros": [],
   "testeApi": [
