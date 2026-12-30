@@ -25,12 +25,12 @@
       "note": "",
       "checked": 1798634185256,
       "precoRobo": "R$ 119,99",
-      "alerta": "preço manual mantido (R$ 119,89), robô leu R$ 112,00"
+      "alerta": "preço manual mantido (R$ 119,89), robô leu R$ 108,00"
     },
     {
       "id": "m5w9jk2d",
       "title": "Kit Amend Seca Sem Frizz + Acidificante O Queridinho",
-      "price": "R$ 68,50",
+      "price": "R$ 61,90",
       "oldPrice": "R$ 125,27",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_692277-MLA97684426532_112025-P.webp",
@@ -47,14 +47,14 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798643452561,
-      "precoRobo": "R$ 68,50"
+      "checked": 1798665878507,
+      "precoRobo": "R$ 61,90"
     },
     {
       "id": "mh0kscuz",
       "title": "Máscara De Equilibrio Do Ph Amend Essencial Acidificante",
-      "price": "R$ 37,00",
-      "oldPrice": "",
+      "price": "R$ 34,76",
+      "oldPrice": "R$ 48,98",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_685944-MLA122193606052_122026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_891903-MLA124047655809_122026-F.webp",
@@ -64,14 +64,14 @@
       "cat": "Beleza e Perfumaria",
       "brand": "Amend",
       "url": "https://meli.la/1jGXPnz",
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798643452972,
-      "precoRobo": "R$ 37,00"
+      "checked": 1798665878994,
+      "precoRobo": "R$ 34,76"
     },
     {
       "id": "m2pyxbuu",
@@ -93,7 +93,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798643453417,
+      "checked": 1798665879475,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -116,7 +116,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798643453785,
+      "checked": 1798665879879,
       "installments": "3x de R$ 20,48 sem juros",
       "precoRobo": "R$ 61,43"
     },
@@ -140,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798643454150,
+      "checked": 1798665880371,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -164,12 +164,12 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798643454522,
+      "checked": 1798665880865,
       "precoRobo": "R$ 148,00"
     },
     {
       "title": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
-      "price": "R$ 121,40",
+      "price": "R$ 119,99",
       "oldPrice": "",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_670795-MLA118280603132_102026-P.webp",
@@ -181,15 +181,14 @@
       "url": "https://meli.la/2ucGVsB",
       "promo": false,
       "featured": false,
-      "freeShip": false,
-      "checked": 1798643454921,
+      "freeShip": true,
+      "checked": 1798665881353,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
       "coupon": "",
       "note": "",
-      "precoRobo": "R$ 121,40",
-      "installments": "4x de R$ 30,35 sem juros"
+      "precoRobo": "R$ 119,99"
     },
     {
       "id": "mx0vpu3b",
@@ -212,7 +211,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798643455314,
+      "checked": 1798665881892,
       "precoRobo": "R$ 130,00"
     },
     {
@@ -236,7 +235,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798643455719,
+      "checked": 1798665882396,
       "unavailableManual": false,
       "installmentsManual": true,
       "precoRobo": "R$ 605,00"
@@ -261,7 +260,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798643456074,
+      "checked": 1798665882909,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -285,7 +284,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798643456427,
+      "checked": 1798665883334,
       "precoRobo": "R$ 45,99"
     },
     {
@@ -309,7 +308,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798643456798,
+      "checked": 1798665883816,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -335,7 +334,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798643457191,
+      "checked": 1798665884344,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -386,7 +385,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798643457968,
+      "checked": 1798665885204,
       "installments": "8x de R$ 55,76 sem juros",
       "precoRobo": "R$ 446,10"
     },
@@ -401,8 +400,8 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "Wella",
-      "price": "R$ 165,66",
-      "oldPrice": "R$ 258,85",
+      "price": "R$ 163,00",
+      "oldPrice": "R$ 320,90",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -411,8 +410,8 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798643458377,
-      "precoRobo": "R$ 165,66"
+      "checked": 1798665885672,
+      "precoRobo": "R$ 163,00"
     },
     {
       "title": "Vestido Feminino Longo Alça Fina Estampado Detalhe Bolsos",
@@ -435,7 +434,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798643458766,
+      "checked": 1798665886133,
       "unavailable": true
     },
     {
@@ -459,7 +458,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798643459208,
+      "checked": 1798665886561,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -473,8 +472,8 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 299,90",
-      "oldPrice": "R$ 329,90",
+      "price": "R$ 184,29",
+      "oldPrice": "R$ 222,90",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -483,9 +482,9 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798643459575,
-      "precoRobo": "R$ 299,90",
-      "installments": "6x de R$ 49,98 sem juros"
+      "checked": 1798665887064,
+      "precoRobo": "R$ 184,29",
+      "installments": "6x de R$ 30,72 sem juros"
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -508,7 +507,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798643460006,
+      "checked": 1798665887496,
       "precoRobo": "R$ 44,90"
     },
     {
@@ -558,7 +557,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798643460849,
+      "checked": 1798665888588,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -582,7 +581,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798643461212,
+      "checked": 1798665889062,
       "precoRobo": "R$ 35,99"
     },
     {
@@ -606,7 +605,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798643461662,
+      "checked": 1798665889459,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -630,7 +629,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798643462071,
+      "checked": 1798665889910,
       "precoRobo": "R$ 96,92"
     },
     {
@@ -654,7 +653,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798643462508,
+      "checked": 1798665890477,
       "precoRobo": "R$ 138,90"
     },
     {
@@ -678,7 +677,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798643462932,
+      "checked": 1798665891107,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -700,7 +699,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798643463337,
+      "checked": 1798665891668,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -724,7 +723,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798643463753,
+      "checked": 1798665892186,
       "unavailableManual": false,
       "precoRobo": "R$ 182,33"
     },
@@ -749,7 +748,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798643464142,
+      "checked": 1798665892729,
       "precoRobo": "R$ 37,49"
     },
     {
@@ -763,7 +762,7 @@
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
-      "price": "R$ 781,82",
+      "price": "R$ 775,60",
       "oldPrice": "R$ 1.599,00",
       "until": "",
       "coupon": "",
@@ -773,9 +772,9 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798643464589,
-      "installments": "10x de R$ 78,18 sem juros",
-      "precoRobo": "R$ 781,82"
+      "checked": 1798665893238,
+      "installments": "10x de R$ 77,56 sem juros",
+      "precoRobo": "R$ 775,60"
     },
     {
       "title": "Piscina Redonda Inflavel Mor 2400 Litros 2,40 M Diâmetro Cor Azul",
@@ -798,7 +797,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798643464962,
+      "checked": 1798665893729,
       "precoRobo": "R$ 310,18"
     },
     {
@@ -822,7 +821,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798643465360,
+      "checked": 1798665894324,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,90"
@@ -848,7 +847,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798643465677,
+      "checked": 1798665894895,
       "precoRobo": "R$ 39,99",
       "unavailable": true,
       "unavailableManual": true
@@ -874,7 +873,7 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798643466132,
+      "checked": 1798665895387,
       "precoRobo": "R$ 103,00"
     },
     {
@@ -898,7 +897,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798643466475,
+      "checked": 1798665895812,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -922,7 +921,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798643466837,
+      "checked": 1798665896383,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -951,7 +950,8 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 1
+      "falhas": 2,
+      "alerta": "link não mostra o produto há 2 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
@@ -974,9 +974,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798643467902,
-      "precoRobo": "R$ 96,90",
-      "installments": "3x de R$ 32,30 sem juros"
+      "checked": 1798665897673,
+      "precoRobo": "R$ 96,90"
     },
     {
       "id": "9mq1rlfs",
@@ -999,7 +998,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798643468247,
+      "checked": 1798665898124,
       "precoRobo": "R$ 74,90"
     },
     {
@@ -1023,7 +1022,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798643468602,
+      "checked": 1798665898583,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1048,7 +1047,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798643468962,
+      "checked": 1798665899064,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1072,7 +1071,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798643469405,
+      "checked": 1798665899589,
       "precoRobo": "R$ 67,99"
     },
     {
@@ -1096,7 +1095,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798643469764,
+      "checked": 1798665900016,
       "precoRobo": "R$ 99,54"
     },
     {
@@ -1119,12 +1118,12 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798643470189,
+      "checked": 1798665900418,
       "precoRobo": "R$ 92,00"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798643470190,
+  "updated": 1798665900418,
   "fila": [],
   "filaErros": [],
   "testeApi": [
