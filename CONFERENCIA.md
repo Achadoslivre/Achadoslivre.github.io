@@ -1,14 +1,13 @@
-# Conferência do site — 29/12/2026
+# Conferência do site — 30/12/2026
 
-46 produtos. Erros: 0. Abrir na loja: 3. Avisos: 11. Não conferidos na loja: 0.
+46 produtos. Erros: 0. Abrir na loja: 2. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
 Nenhum.
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
-1. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 318,50
-2. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: site R$ 374,09 → loja R$ 355,39
-3. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: site R$ 19,99 → loja R$ 18,39
+1. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: preço menor sem confirmação: site R$ 374,09, robô leu R$ 355,39 (abrir a loja e conferir)
+2. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 318,50
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
