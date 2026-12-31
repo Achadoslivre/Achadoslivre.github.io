@@ -47,7 +47,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798727331587,
+      "checked": 1798727461603,
       "precoRobo": "R$ 61,90"
     },
     {
@@ -70,7 +70,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798727332247,
+      "checked": 1798727462049,
       "precoRobo": "R$ 34,76"
     },
     {
@@ -93,7 +93,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798727332948,
+      "checked": 1798727462429,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -116,7 +116,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798727333540,
+      "checked": 1798727462819,
       "installments": "3x de R$ 20,48 sem juros",
       "precoRobo": "R$ 61,43"
     },
@@ -140,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798727334168,
+      "checked": 1798727463232,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -164,7 +164,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798727334780,
+      "checked": 1798727463559,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -182,7 +182,7 @@
       "promo": false,
       "featured": false,
       "freeShip": true,
-      "checked": 1798727335398,
+      "checked": 1798727463931,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -211,7 +211,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798727336040,
+      "checked": 1798727464337,
       "precoRobo": "R$ 130,00"
     },
     {
@@ -235,7 +235,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798727336670,
+      "checked": 1798727464715,
       "unavailableManual": false,
       "installmentsManual": true,
       "precoRobo": "R$ 449,90"
@@ -260,7 +260,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798727337242,
+      "checked": 1798727465170,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -284,7 +284,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798727337865,
+      "checked": 1798727465517,
       "precoRobo": "R$ 45,99"
     },
     {
@@ -308,7 +308,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798727338550,
+      "checked": 1798727465905,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -334,7 +334,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798727339226,
+      "checked": 1798727466285,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -359,7 +359,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798727339853,
+      "checked": 1798727466688,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -383,7 +383,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798727340439,
+      "checked": 1798727467072,
       "installments": "8x de R$ 55,76 sem juros",
       "precoRobo": "R$ 446,10"
     },
@@ -408,7 +408,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798727341147,
+      "checked": 1798727467508,
       "precoRobo": "R$ 163,00"
     },
     {
@@ -432,7 +432,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798727341795,
+      "checked": 1798727467849,
       "unavailable": true
     },
     {
@@ -456,7 +456,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798727342499,
+      "checked": 1798727468269,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -482,7 +482,8 @@
       "ts": 1796259529261,
       "checked": 1798726626671,
       "precoRobo": "R$ 269,90",
-      "falhas": 1
+      "falhas": 2,
+      "alerta": "link não mostra o produto há 2 leituras, abrir e conferir"
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -505,7 +506,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798727344177,
+      "checked": 1798727469306,
       "precoRobo": "R$ 44,90"
     },
     {
@@ -529,7 +530,7 @@
       "note": "",
       "id": "mx6uydqh",
       "ts": 1796260216841,
-      "checked": 1798727344868,
+      "checked": 1798727469740,
       "precoRobo": "R$ 345,22"
     },
     {
@@ -553,7 +554,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798727345529,
+      "checked": 1798727470202,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -577,7 +578,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798727346150,
+      "checked": 1798727470605,
       "precoRobo": "R$ 35,99"
     },
     {
@@ -601,7 +602,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798727346777,
+      "checked": 1798727470973,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -625,7 +626,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798727347340,
+      "checked": 1798727471332,
       "precoRobo": "R$ 96,92"
     },
     {
@@ -649,7 +650,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798727347948,
+      "checked": 1798727471737,
       "precoRobo": "R$ 149,99"
     },
     {
@@ -673,7 +674,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798727348599,
+      "checked": 1798727472223,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -695,7 +696,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798727349439,
+      "checked": 1798727472629,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -719,7 +720,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798727349998,
+      "checked": 1798727473053,
       "unavailableManual": false,
       "precoRobo": "R$ 199,90"
     },
@@ -744,7 +745,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798727350563,
+      "checked": 1798727473550,
       "precoRobo": "R$ 40,49"
     },
     {
@@ -768,7 +769,7 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798727351314,
+      "checked": 1798727473976,
       "installments": "10x de R$ 78,94 sem juros",
       "precoRobo": "R$ 789,41"
     },
@@ -793,7 +794,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798727351881,
+      "checked": 1798727474351,
       "precoRobo": "R$ 310,18"
     },
     {
@@ -817,7 +818,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798727352494,
+      "checked": 1798727474713,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 189,90"
@@ -843,7 +844,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798727352971,
+      "checked": 1798727475107,
       "precoRobo": "R$ 39,99",
       "unavailable": true,
       "unavailableManual": true
@@ -869,7 +870,7 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798727353622,
+      "checked": 1798727475527,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -893,7 +894,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798727354248,
+      "checked": 1798727475908,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -917,7 +918,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798727354727,
+      "checked": 1798727476281,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -946,8 +947,8 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 3,
-      "alerta": "link não mostra o produto há 3 leituras, abrir e conferir"
+      "falhas": 4,
+      "alerta": "link não mostra o produto há 4 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
@@ -970,7 +971,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798727356132,
+      "checked": 1798727477261,
       "precoRobo": "R$ 96,90"
     },
     {
@@ -994,7 +995,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798727356591,
+      "checked": 1798727477636,
       "precoRobo": "R$ 74,90"
     },
     {
@@ -1018,7 +1019,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798727357051,
+      "checked": 1798727477991,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1043,7 +1044,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798727357583,
+      "checked": 1798727478368,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1067,7 +1068,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798727358169,
+      "checked": 1798727478758,
       "precoRobo": "R$ 67,99"
     },
     {
@@ -1091,7 +1092,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798727358644,
+      "checked": 1798727479166,
       "precoRobo": "R$ 99,54"
     },
     {
@@ -1114,12 +1115,12 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798727359210,
+      "checked": 1798727479542,
       "precoRobo": "R$ 92,00"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798727359210,
+  "updated": 1798727479542,
   "fila": [],
   "filaErros": [],
   "testeApi": [
