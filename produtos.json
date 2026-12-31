@@ -1125,10 +1125,12 @@
       "oldPrice": "R$ 716,90",
       "code": "MLB22530387",
       "cat": "Eletrodomésticos",
-      "brand": "",
+      "brand": "Mondial",
       "url": "https://meli.la/2cPsQSW",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_775407-MLA99776749612_122025-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_634398-MLA81431087434_122024-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_700659-MLA100263451209_122025-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -1138,7 +1140,9 @@
       "coupon": "",
       "note": "",
       "ts": 1798728150085,
-      "checked": 1798728150085
+      "checked": 1798728150085,
+      "unavailable": false,
+      "unavailableManual": false
     },
     {
       "id": "6o0zm6qx",
@@ -1186,7 +1190,7 @@
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798728156043,
+  "updated": 1798728420211,
   "fila": [],
   "filaErros": [],
   "testeApi": [
