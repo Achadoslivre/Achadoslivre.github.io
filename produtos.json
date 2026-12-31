@@ -1117,33 +1117,14 @@
       "ts": 1797773719124,
       "checked": 1798727479542,
       "precoRobo": "R$ 92,00"
-    },
-    {
-      "id": "6mj3tedy",
-      "title": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
-      "price": "R$ 316,18",
-      "oldPrice": "R$ 716,90",
-      "code": "MLB22530387",
-      "cat": "Eletrodomésticos",
-      "brand": "",
-      "url": "https://meli.la/2cPsQSW",
-      "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-P.webp"
-      ],
-      "promo": true,
-      "featured": false,
-      "freeShip": true,
-      "installments": "6x de R$ 52,70 sem juros",
-      "until": "",
-      "coupon": "",
-      "note": "",
-      "ts": 1798727787998,
-      "checked": 1798727787998
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798727789530,
-  "fila": [],
+  "updated": 1798727972948,
+  "fila": [
+    "https://meli.la/2cPsQSW",
+    "https://meli.la/1HURbWt"
+  ],
   "filaErros": [],
   "testeApi": [
     {
