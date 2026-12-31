@@ -47,7 +47,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798723348159,
+      "checked": 1798726619485,
       "precoRobo": "R$ 61,90"
     },
     {
@@ -70,7 +70,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798723348783,
+      "checked": 1798726619950,
       "precoRobo": "R$ 34,76"
     },
     {
@@ -93,7 +93,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798723349345,
+      "checked": 1798726620333,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -116,7 +116,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798723349961,
+      "checked": 1798726620714,
       "installments": "3x de R$ 20,48 sem juros",
       "precoRobo": "R$ 61,43"
     },
@@ -140,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798723350581,
+      "checked": 1798726621051,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -164,7 +164,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798723351207,
+      "checked": 1798726621436,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -182,7 +182,7 @@
       "promo": false,
       "featured": false,
       "freeShip": true,
-      "checked": 1798723351700,
+      "checked": 1798726621823,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -211,7 +211,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798723352279,
+      "checked": 1798726622286,
       "precoRobo": "R$ 130,00"
     },
     {
@@ -235,7 +235,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798723352817,
+      "checked": 1798726622667,
       "unavailableManual": false,
       "installmentsManual": true,
       "precoRobo": "R$ 449,90"
@@ -260,7 +260,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798723353405,
+      "checked": 1798726623023,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -284,7 +284,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798723353882,
+      "checked": 1798726623417,
       "precoRobo": "R$ 45,99"
     },
     {
@@ -308,7 +308,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798723354645,
+      "checked": 1798726623828,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -334,7 +334,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798723355505,
+      "checked": 1798726624209,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -359,10 +359,8 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798559260072,
-      "precoRobo": "R$ 374,09",
-      "alerta": "preço menor sem confirmação: site R$ 374,09, robô leu R$ 355,39 (abrir a loja e conferir)",
-      "leitura": ",e,r){if(!t.toLowerCase().includes(\"[object object]\"))return!1;const o=String(e&&e.filename||\"\")+r+String(e&&e.sourceURL||\"\");return n.test(o)}(c,e,f)||i(c)||i(u));var b})}(); Achados livre 2 seguidores Seguir OFERTA IMPERDÍVEL Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Por Mimorada R$ 869 , 99 R$ 355 , 39 59% OFF no Pix ou R$ 374 , 09 em outros meios Frete grátis Frete grátis 4.9 | +10mil vendidos Classificação 4.9 de 5 estrelas. Mais de 10mil produtos vendidos. "
+      "checked": 1798726624732,
+      "precoRobo": "R$ 374,09"
     },
     {
       "title": "Cadeira Gamer Lancer Preta e Branca Healer",
@@ -385,7 +383,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798723356690,
+      "checked": 1798726625122,
       "installments": "8x de R$ 55,76 sem juros",
       "precoRobo": "R$ 446,10"
     },
@@ -410,7 +408,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798723357369,
+      "checked": 1798726625544,
       "precoRobo": "R$ 163,00"
     },
     {
@@ -434,7 +432,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798723357901,
+      "checked": 1798726625922,
       "unavailable": true
     },
     {
@@ -458,7 +456,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798723358522,
+      "checked": 1798726626290,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -482,7 +480,7 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798723359039,
+      "checked": 1798726626671,
       "precoRobo": "R$ 269,90"
     },
     {
@@ -506,7 +504,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798723359787,
+      "checked": 1798726627050,
       "precoRobo": "R$ 44,90"
     },
     {
@@ -530,10 +528,8 @@
       "note": "",
       "id": "mx6uydqh",
       "ts": 1796260216841,
-      "checked": 1798519162805,
-      "precoRobo": "R$ 318,50",
-      "alerta": "preço manual mantido (R$ 345,22), robô leu R$ 317,60",
-      "leitura": "nction(t,e,r){if(!t.toLowerCase().includes(\"[object object]\"))return!1;const o=String(e&&e.filename||\"\")+r+String(e&&e.sourceURL||\"\");return n.test(o)}(c,e,f)||i(c)||i(u));var b})}(); Achados livre 2 seguidores Seguir MAIS VENDIDO Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável R$ 650 R$ 318 , 50 51% OFF 12x R$ 31 , 16 Frete grátis Frete grátis 4.8 | +250mil vendidos Classificação 4.8 de 5 estrelas. Mais de 250mil produtos vendidos. "
+      "checked": 1798726627448,
+      "precoRobo": "R$ 345,22"
     },
     {
       "title": "Suplemento Em Pó Max Titanium Creatina 150g",
@@ -556,7 +552,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798723361164,
+      "checked": 1798726627913,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -580,7 +576,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798723361679,
+      "checked": 1798726628309,
       "precoRobo": "R$ 35,99"
     },
     {
@@ -604,7 +600,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798723362150,
+      "checked": 1798726628695,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -628,7 +624,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798723362745,
+      "checked": 1798726629056,
       "precoRobo": "R$ 96,92"
     },
     {
@@ -652,7 +648,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798723363357,
+      "checked": 1798726629454,
       "precoRobo": "R$ 149,99"
     },
     {
@@ -676,7 +672,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798723364059,
+      "checked": 1798726629873,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -698,7 +694,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798723364598,
+      "checked": 1798726630259,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -722,7 +718,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798723365177,
+      "checked": 1798726630711,
       "unavailableManual": false,
       "precoRobo": "R$ 199,90"
     },
@@ -747,7 +743,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798723365818,
+      "checked": 1798726631106,
       "precoRobo": "R$ 40,49"
     },
     {
@@ -771,7 +767,7 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798723366372,
+      "checked": 1798726631496,
       "installments": "10x de R$ 78,94 sem juros",
       "precoRobo": "R$ 789,41"
     },
@@ -796,7 +792,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798723366906,
+      "checked": 1798726631876,
       "precoRobo": "R$ 310,18"
     },
     {
@@ -810,20 +806,20 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Maxi Toys",
-      "price": "R$ 219,90",
-      "oldPrice": "",
+      "price": "R$ 189,90",
+      "oldPrice": "R$ 219,90",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798723367471,
+      "checked": 1798726632247,
       "unavailable": true,
       "unavailableManual": true,
-      "precoRobo": "R$ 219,90"
+      "precoRobo": "R$ 189,90"
     },
     {
       "title": "Piscina Infantil Inflável Bebê 40 Litros Criança Verão Praia",
@@ -846,7 +842,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798723367955,
+      "checked": 1798726632574,
       "precoRobo": "R$ 39,99",
       "unavailable": true,
       "unavailableManual": true
@@ -872,7 +868,7 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798723368493,
+      "checked": 1798726633005,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -896,7 +892,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798723368993,
+      "checked": 1798726633336,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -920,7 +916,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798723369673,
+      "checked": 1798726633762,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -949,7 +945,8 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 1
+      "falhas": 2,
+      "alerta": "link não mostra o produto há 2 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
@@ -972,7 +969,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798723371325,
+      "checked": 1798726634737,
       "precoRobo": "R$ 96,90"
     },
     {
@@ -996,7 +993,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798723371866,
+      "checked": 1798726635099,
       "precoRobo": "R$ 74,90"
     },
     {
@@ -1020,7 +1017,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798723372511,
+      "checked": 1798726635445,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1045,7 +1042,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798723373282,
+      "checked": 1798726635805,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1069,7 +1066,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798723373828,
+      "checked": 1798726636159,
       "precoRobo": "R$ 67,99"
     },
     {
@@ -1093,7 +1090,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798723374559,
+      "checked": 1798726636515,
       "precoRobo": "R$ 99,54"
     },
     {
@@ -1116,12 +1113,12 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798723375275,
+      "checked": 1798726636846,
       "precoRobo": "R$ 92,00"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798723375275,
+  "updated": 1798726636846,
   "fila": [],
   "filaErros": [],
   "testeApi": [
