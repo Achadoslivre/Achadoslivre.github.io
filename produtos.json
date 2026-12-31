@@ -1117,14 +1117,55 @@
       "ts": 1797773719124,
       "checked": 1798727479542,
       "precoRobo": "R$ 92,00"
+    },
+    {
+      "id": "gthehbi2",
+      "title": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+      "price": "R$ 316,18",
+      "oldPrice": "R$ 716,90",
+      "code": "MLB22530387",
+      "cat": "Eletrodomésticos",
+      "brand": "",
+      "url": "https://meli.la/2cPsQSW",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "6x de R$ 52,70 sem juros",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1798727990652,
+      "checked": 1798727990652
+    },
+    {
+      "id": "lx9k0ljr",
+      "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
+      "price": "R$ 650,56",
+      "oldPrice": "R$ 899,00",
+      "code": "MLB45070708",
+      "cat": "Eletrodomésticos",
+      "brand": "",
+      "url": "https://meli.la/1HURbWt",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_900387-MLA109507200694_042026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "10x de R$ 65,06 sem juros",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1798727993134,
+      "checked": 1798727993134
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798727972948,
-  "fila": [
-    "https://meli.la/2cPsQSW",
-    "https://meli.la/1HURbWt"
-  ],
+  "updated": 1798727994636,
+  "fila": [],
   "filaErros": [],
   "testeApi": [
     {
