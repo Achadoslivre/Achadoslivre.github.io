@@ -1,6 +1,6 @@
 # Conferência do site — 31/12/2026
 
-46 produtos. Erros: 0. Abrir na loja: 4. Avisos: 11. Não conferidos na loja: 1.
+46 produtos. Erros: 0. Abrir na loja: 3. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
 Nenhum.
@@ -8,8 +8,7 @@ Nenhum.
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 118,00
 2. Jogo De Panelas Smart Plus Vanilla Indução Cerâmico 5peças Brinox 4774/101 Baunilha: preço menor sem confirmação: site R$ 374,09, robô leu R$ 355,39 (abrir a loja e conferir)
-3. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 322,05
-4. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: preço menor sem confirmação: site R$ 22,99, robô leu R$ 21,15 (abrir a loja e conferir)
+3. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 317,60
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
@@ -25,4 +24,4 @@ Nenhum.
 11. Sandalia Feminina Classica Salto Alto Fino Vizzano: só 2 foto(s)
 
 ## Não consegui conferir na loja
-1. Furadeira Elétrica De Impacto 550w 3/8 10mm Profissional Tbf550 The Black Tools
+Nenhum.
