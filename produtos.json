@@ -1117,15 +1117,77 @@
       "ts": 1797773719124,
       "checked": 1798727479542,
       "precoRobo": "R$ 92,00"
+    },
+    {
+      "id": "ayoqv5om",
+      "title": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+      "price": "R$ 316,18",
+      "oldPrice": "R$ 716,90",
+      "code": "MLB22530387",
+      "cat": "Eletrodomésticos",
+      "brand": "",
+      "url": "https://meli.la/2cPsQSW",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_775407-MLA99776749612_122025-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "6x de R$ 52,70 sem juros",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1798728150085,
+      "checked": 1798728150085
+    },
+    {
+      "id": "6o0zm6qx",
+      "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
+      "price": "R$ 650,56",
+      "oldPrice": "R$ 899,00",
+      "code": "MLB45070708",
+      "cat": "Eletrodomésticos",
+      "brand": "",
+      "url": "https://meli.la/1HURbWt",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_900387-MLA109507200694_042026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "10x de R$ 65,06 sem juros",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1798728152399,
+      "checked": 1798728152399
+    },
+    {
+      "id": "hpmngr07",
+      "title": "Air fryer Fritadeira Elétrica Electrolux EAF40 1400W sem oleo Rita Lobo 5,6L 8 receitas pré-sugeridas timer 60 minutos d",
+      "price": "R$ 328,66",
+      "oldPrice": "R$ 569,99",
+      "code": "MLB46098247",
+      "cat": "Games",
+      "brand": "",
+      "url": "https://meli.la/1QUVMms",
+      "imgs": [
+        "https://http2.mlstatic.com/D_NQ_NP_947666-MLA103616632598_012026-P.webp"
+      ],
+      "promo": true,
+      "featured": false,
+      "freeShip": true,
+      "installments": "",
+      "until": "",
+      "coupon": "",
+      "note": "",
+      "ts": 1798728154542,
+      "checked": 1798728154542
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798728125170,
-  "fila": [
-    "https://meli.la/2cPsQSW",
-    "https://meli.la/1HURbWt",
-    "https://meli.la/1QUVMms"
-  ],
+  "updated": 1798728156043,
+  "fila": [],
   "filaErros": [],
   "testeApi": [
     {
