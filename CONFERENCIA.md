@@ -1,12 +1,13 @@
 # Conferência do site — 31/12/2026
 
-46 produtos. Erros: 1. Abrir na loja: 1. Avisos: 11. Não conferidos na loja: 0.
+46 produtos. Erros: 1. Abrir na loja: 2. Avisos: 11. Não conferidos na loja: 1.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 2 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 3 leituras, abrir e conferir
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 118,00
+2. Meia Poliamida Ciclismo Corrida Crossfit Compressão Bike Med: site R$ 22,99 → loja R$ 21,15
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
@@ -22,4 +23,4 @@
 11. Sandalia Feminina Classica Salto Alto Fino Vizzano: só 2 foto(s)
 
 ## Não consegui conferir na loja
-Nenhum.
+1. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto
