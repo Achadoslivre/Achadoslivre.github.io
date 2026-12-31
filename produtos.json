@@ -47,7 +47,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798730297426,
+      "checked": 1798759037460,
       "precoRobo": "R$ 61,90"
     },
     {
@@ -70,7 +70,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798730297879,
+      "checked": 1798759037948,
       "precoRobo": "R$ 34,76"
     },
     {
@@ -93,7 +93,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798730298297,
+      "checked": 1798759038393,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -116,7 +116,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798730298695,
+      "checked": 1798759038831,
       "installments": "3x de R$ 20,48 sem juros",
       "precoRobo": "R$ 61,43"
     },
@@ -140,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798730299101,
+      "checked": 1798759039286,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -164,7 +164,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798730299514,
+      "checked": 1798759039680,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -182,7 +182,7 @@
       "promo": false,
       "featured": false,
       "freeShip": true,
-      "checked": 1798730299908,
+      "checked": 1798759040111,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -211,16 +211,16 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798730300420,
+      "checked": 1798759040617,
       "precoRobo": "R$ 130,00"
     },
     {
       "title": "Grand Theft Auto VI PS5",
       "url": "https://meli.la/2wKgJGb",
       "cat": "Games",
-      "price": "R$ 449,90",
-      "oldPrice": "R$ 499,90",
-      "promo": true,
+      "price": "R$ 649,99",
+      "oldPrice": "",
+      "promo": false,
       "note": "",
       "id": "mx0w71t9",
       "ts": 1795899503853,
@@ -235,10 +235,10 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798730301092,
+      "checked": 1798759041137,
       "unavailableManual": false,
       "installmentsManual": true,
-      "precoRobo": "R$ 449,90"
+      "precoRobo": "R$ 649,99"
     },
     {
       "title": "Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7",
@@ -260,7 +260,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798730301582,
+      "checked": 1798759041588,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -284,7 +284,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798730302052,
+      "checked": 1798759041983,
       "precoRobo": "R$ 45,99"
     },
     {
@@ -308,7 +308,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798730302457,
+      "checked": 1798759042421,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -334,7 +334,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798730302977,
+      "checked": 1798759042978,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -359,7 +359,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798730303460,
+      "checked": 1798759043434,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -383,7 +383,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798730303913,
+      "checked": 1798759043904,
       "installments": "8x de R$ 55,76 sem juros",
       "precoRobo": "R$ 446,10"
     },
@@ -408,7 +408,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798730304386,
+      "checked": 1798759044377,
       "precoRobo": "R$ 163,00"
     },
     {
@@ -432,7 +432,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798730304791,
+      "checked": 1798759044818,
       "unavailable": true
     },
     {
@@ -456,7 +456,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798730305265,
+      "checked": 1798759045533,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -470,8 +470,8 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 229,90",
-      "oldPrice": "R$ 249,90",
+      "price": "R$ 236,50",
+      "oldPrice": "R$ 259,90",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -480,8 +480,8 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798730305727,
-      "precoRobo": "R$ 229,90"
+      "checked": 1798759046125,
+      "precoRobo": "R$ 236,50"
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -504,7 +504,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798730306182,
+      "checked": 1798759046612,
       "precoRobo": "R$ 44,90"
     },
     {
@@ -528,7 +528,7 @@
       "note": "",
       "id": "mx6uydqh",
       "ts": 1796260216841,
-      "checked": 1798730306659,
+      "checked": 1798759047081,
       "precoRobo": "R$ 345,22"
     },
     {
@@ -552,7 +552,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798730307170,
+      "checked": 1798759047659,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -576,7 +576,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798730307615,
+      "checked": 1798759048091,
       "precoRobo": "R$ 35,99"
     },
     {
@@ -600,7 +600,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798730308067,
+      "checked": 1798759048538,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -624,7 +624,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798730308530,
+      "checked": 1798759048987,
       "precoRobo": "R$ 96,92"
     },
     {
@@ -648,7 +648,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798730308990,
+      "checked": 1798759049437,
       "precoRobo": "R$ 149,99"
     },
     {
@@ -672,7 +672,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798730309444,
+      "checked": 1798759049991,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -694,7 +694,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798730309901,
+      "checked": 1798759050655,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -718,7 +718,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798730310379,
+      "checked": 1798759051226,
       "unavailableManual": false,
       "precoRobo": "R$ 199,90"
     },
@@ -743,7 +743,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798730310853,
+      "checked": 1798759051858,
       "precoRobo": "R$ 40,49"
     },
     {
@@ -767,7 +767,7 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798730311379,
+      "checked": 1798759052325,
       "installments": "10x de R$ 78,94 sem juros",
       "precoRobo": "R$ 789,41"
     },
@@ -782,8 +782,8 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Mor",
-      "price": "R$ 310,18",
-      "oldPrice": "R$ 329,98",
+      "price": "R$ 344,38",
+      "oldPrice": "R$ 409,98",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -792,8 +792,8 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798730311810,
-      "precoRobo": "R$ 310,18"
+      "checked": 1798759052791,
+      "precoRobo": "R$ 344,38"
     },
     {
       "title": "Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys,9",
@@ -806,20 +806,20 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Maxi Toys",
-      "price": "R$ 189,90",
-      "oldPrice": "R$ 219,90",
+      "price": "R$ 219,90",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798730312291,
+      "checked": 1798759053222,
       "unavailable": true,
       "unavailableManual": true,
-      "precoRobo": "R$ 189,90"
+      "precoRobo": "R$ 219,90"
     },
     {
       "title": "Piscina Infantil Inflável Bebê 40 Litros Criança Verão Praia",
@@ -842,7 +842,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798730312689,
+      "checked": 1798759053671,
       "precoRobo": "R$ 39,99",
       "unavailable": true,
       "unavailableManual": true
@@ -858,18 +858,18 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "OBoticário",
-      "price": "R$ 99,90",
-      "oldPrice": "R$ 162,38",
+      "price": "R$ 102,00",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798730313188,
-      "precoRobo": "R$ 99,90"
+      "checked": 1798759054241,
+      "precoRobo": "R$ 102,00"
     },
     {
       "id": "e6v4r3g1",
@@ -892,7 +892,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798730313610,
+      "checked": 1798759054672,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -916,7 +916,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798730314082,
+      "checked": 1798759055163,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -945,8 +945,8 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 6,
-      "alerta": "link não mostra o produto há 6 leituras, abrir e conferir"
+      "falhas": 7,
+      "alerta": "link não mostra o produto há 7 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
@@ -969,9 +969,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798730315300,
-      "precoRobo": "R$ 96,90",
-      "installments": "3x de R$ 32,30 sem juros"
+      "checked": 1798759056532,
+      "precoRobo": "R$ 96,90"
     },
     {
       "id": "9mq1rlfs",
@@ -994,7 +993,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798730315724,
+      "checked": 1798759056977,
       "precoRobo": "R$ 74,90"
     },
     {
@@ -1018,7 +1017,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798730316136,
+      "checked": 1798759057401,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1043,7 +1042,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798730316526,
+      "checked": 1798759057846,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1067,7 +1066,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798730316945,
+      "checked": 1798759058230,
       "precoRobo": "R$ 67,99"
     },
     {
@@ -1091,7 +1090,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798730317375,
+      "checked": 1798759058700,
       "precoRobo": "R$ 99,54"
     },
     {
@@ -1114,7 +1113,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798730317852,
+      "checked": 1798759059262,
       "precoRobo": "R$ 92,00"
     },
     {
@@ -1139,15 +1138,15 @@
       "coupon": "",
       "note": "",
       "ts": 1798728150085,
-      "checked": 1798730318297,
+      "checked": 1798759059693,
       "unavailableManual": false,
       "precoRobo": "R$ 316,18"
     },
     {
       "id": "6o0zm6qx",
       "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
-      "price": "R$ 650,56",
-      "oldPrice": "R$ 899,00",
+      "price": "R$ 899,00",
+      "oldPrice": "",
       "code": "MLB45070708",
       "cat": "Eletrodomésticos",
       "brand": "Mondial",
@@ -1157,17 +1156,17 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_826870-MLA109507579730_042026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_627540-MLA109507698806_042026-P.webp"
       ],
-      "promo": true,
+      "promo": false,
       "featured": false,
       "freeShip": true,
-      "installments": "10x de R$ 65,06 sem juros",
+      "installments": "10x de R$ 89,90 sem juros",
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1798728152399,
-      "checked": 1798730318686,
+      "checked": 1798759060110,
       "unavailableManual": false,
-      "precoRobo": "R$ 650,56"
+      "precoRobo": "R$ 899,00"
     },
     {
       "id": "hpmngr07",
@@ -1190,13 +1189,13 @@
       "coupon": "",
       "note": "",
       "ts": 1798728154542,
-      "checked": 1798730319130,
+      "checked": 1798759060749,
       "unavailableManual": false,
       "precoRobo": "R$ 328,66"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798730319130,
+  "updated": 1798759060749,
   "fila": [],
   "filaErros": [],
   "testeApi": [
