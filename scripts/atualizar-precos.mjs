@@ -89,6 +89,9 @@ for (const l of links) {
         else suspeito = 'parcelas somam ' + brl(total) + ', preço lido ' + brl(preco) + ' (cupom/Pix?)';
       }
     }
+    // "R$ X no Pix ou R$ Y em outros meios": o preço normal é o Y.
+    const fora = cartao.match(/no Pix\s+ou\s+R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*em outros meios/i);
+    if (fora) { preco = noCartao = num(fora[1].replace(/\s/g, '')); suspeito = ''; }
     if (cartao) frete = /Frete grátis/.test(cartao);
     semEstoque = /produto indisponível|anúncio pausado|sem estoque/i.test(texto.slice(0, corte > 0 ? corte : 3000));
   } catch {}
