@@ -1,10 +1,9 @@
 # Conferência do site — 31/12/2026
 
-46 produtos. Erros: 2. Abrir na loja: 1. Avisos: 11. Não conferidos na loja: 1.
+49 produtos. Erros: 1. Abrir na loja: 1. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto: link não mostra o produto há 2 leituras, abrir e conferir
-2. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 4 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 5 leituras, abrir e conferir
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 118,00
@@ -23,4 +22,4 @@
 11. Sandalia Feminina Classica Salto Alto Fino Vizzano: só 2 foto(s)
 
 ## Não consegui conferir na loja
-1. Ventilador de Coluna 40cm Ventisol Turbo 6 Pás Oscilante e Altura ajustável Cor Preto
+Nenhum.
