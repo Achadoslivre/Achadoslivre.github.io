@@ -106,6 +106,19 @@ async function processar(link) {
   if (!isFinite(preco) && prod && prod.offers) { const o = [].concat(prod.offers)[0] || {}; preco = num(String(o.price || o.lowPrice || '').replace('.', ',')); }
   if (!isFinite(preco) || preco <= 0) throw new Error('não achei o preço na página (título lido: ' + (tituloPag || '—').slice(0, 60) + ')');
 
+  // Proteção contra Pix/cupom em produto novo (mesmas regras do robô).
+  // "R$ X no Pix ou R$ Y em outros meios": o preço normal é o Y.
+  const fora = cartao.match(/no Pix\s+ou\s+R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*em outros meios/i);
+  if (fora) preco = num(fora[1].replace(/\s/g, ''));
+  else if (inst) {
+    const qtd = +inst[1], total = qtd * num(inst[2].replace(/\s/g, '')), folga = qtd * 0.01 + 0.001;
+    if (total - preco > folga) {
+      const normal = precos.find((v) => Math.abs(v - total) <= folga);
+      if (!normal) throw new Error('preço duvidoso (cupom/Pix?): adicione à mão pelo editor');
+      preco = normal;
+    }
+  }
+
   const titulo = limpaTitulo((prod && prod.name) || tituloPag);
   if (!titulo || titulo.length < 4) throw new Error('não achei o título do produto');
 
