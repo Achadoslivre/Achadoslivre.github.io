@@ -63,6 +63,9 @@ for (const l of links) {
       }
       confirmado = Math.abs(total - preco) <= folga;
     }
+    // "R$ X no Pix ou R$ Y em outros meios": o preço normal é o Y.
+    const fora = cartao.match(/no Pix\s+ou\s+R\$\s*([\d.]+(?:\s*,\s*\d{2})?)\s*em outros meios/i);
+    if (fora) { preco = num(fora[1].replace(/\s/g, '')); confirmado = true; }
   } catch {}
   const mesmo = [...palavras(l.title)].some((w) => palavras(tituloPagina).has(w));
   if (!(preco > 0) || !mesmo) { naoConferidos.push(l.title); continue; }
