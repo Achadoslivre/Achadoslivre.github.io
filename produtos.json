@@ -1176,11 +1176,13 @@
       "price": "R$ 328,66",
       "oldPrice": "R$ 569,99",
       "code": "MLB46098247",
-      "cat": "Games",
-      "brand": "",
+      "cat": "Eletrodomésticos",
+      "brand": "Electrolux",
       "url": "https://meli.la/1QUVMms",
       "imgs": [
-        "https://http2.mlstatic.com/D_NQ_NP_947666-MLA103616632598_012026-P.webp"
+        "https://http2.mlstatic.com/D_NQ_NP_2X_947666-MLA103616632598_012026-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_665032-MLA89497609042_082025-P.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_862447-MLA89497530414_082025-P.webp"
       ],
       "promo": true,
       "featured": false,
@@ -1190,11 +1192,13 @@
       "coupon": "",
       "note": "",
       "ts": 1798728154542,
-      "checked": 1798728154542
+      "checked": 1798728154542,
+      "unavailable": false,
+      "unavailableManual": false
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798728499159,
+  "updated": 1798728602609,
   "fila": [],
   "filaErros": [],
   "testeApi": [
