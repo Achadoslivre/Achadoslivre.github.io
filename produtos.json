@@ -6,7 +6,7 @@
     {
       "id": "mzydsf1f",
       "title": "Floratta Flores Secretas 75ml O Boticário Feminino",
-      "price": "R$ 118,00",
+      "price": "R$ 119,99",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_889465-MLA99767551238_122025-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_800223-MLA122001741200_122026-F.webp",
@@ -22,8 +22,8 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818590511,
-      "precoRobo": "R$ 118,00",
+      "checked": 1798845454381,
+      "precoRobo": "R$ 119,99",
       "oldPrice": ""
     },
     {
@@ -46,7 +46,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818591046,
+      "checked": 1798845454933,
       "precoRobo": "R$ 61,90"
     },
     {
@@ -69,7 +69,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818591578,
+      "checked": 1798845455465,
       "precoRobo": "R$ 34,50"
     },
     {
@@ -92,13 +92,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818592327,
+      "checked": 1798845455979,
       "precoRobo": "R$ 85,60"
     },
     {
       "id": "mg6h32k8",
       "title": "Protetor Solar Antimanchas Com Cor 2 Em Bastão 90fps Sallve",
-      "price": "R$ 61,43",
+      "price": "R$ 62,35",
       "oldPrice": "R$ 79,90",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_690853-MLA99434991990_112025-P.webp",
@@ -115,9 +115,9 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818592937,
-      "installments": "3x de R$ 20,48 sem juros",
-      "precoRobo": "R$ 61,43"
+      "checked": 1798845456434,
+      "installments": "3x de R$ 20,78 sem juros",
+      "precoRobo": "R$ 62,35"
     },
     {
       "title": "Liquidificador Britânia Turbo 900W 2,6L 4 Velocidades Preto BLQ970P",
@@ -139,7 +139,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818593579,
+      "checked": 1798845456914,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -163,7 +163,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798818594065,
+      "checked": 1798845457387,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -181,7 +181,7 @@
       "promo": true,
       "featured": false,
       "freeShip": true,
-      "checked": 1798818594733,
+      "checked": 1798845457857,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -210,14 +210,14 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798818595417,
+      "checked": 1798845458515,
       "precoRobo": "R$ 130,00"
     },
     {
       "title": "Grand Theft Auto VI PS5",
       "url": "https://meli.la/2wKgJGb",
       "cat": "Games",
-      "price": "R$ 649,99",
+      "price": "R$ 428,88",
       "oldPrice": "",
       "promo": false,
       "note": "",
@@ -234,10 +234,10 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798818595943,
+      "checked": 1798845459009,
       "unavailableManual": false,
       "installmentsManual": true,
-      "precoRobo": "R$ 649,99"
+      "precoRobo": "R$ 428,88"
     },
     {
       "title": "Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7",
@@ -259,7 +259,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798818596542,
+      "checked": 1798845459483,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -283,7 +283,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798818597128,
+      "checked": 1798845460140,
       "precoRobo": "R$ 49,99"
     },
     {
@@ -307,7 +307,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798818597777,
+      "checked": 1798845460757,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -333,7 +333,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798818598427,
+      "checked": 1798845461331,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -358,7 +358,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798818599070,
+      "checked": 1798845461915,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -382,7 +382,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798818599735,
+      "checked": 1798845462394,
       "installments": "9x de R$ 51,10 sem juros",
       "precoRobo": "R$ 459,90"
     },
@@ -397,18 +397,18 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "Wella",
-      "price": "R$ 179,90",
-      "oldPrice": "R$ 249,90",
+      "price": "R$ 189,90",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798818600444,
-      "precoRobo": "R$ 179,90"
+      "checked": 1798845462913,
+      "precoRobo": "R$ 189,90"
     },
     {
       "title": "Vestido Feminino Longo Alça Fina Estampado Detalhe Bolsos",
@@ -431,7 +431,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798818601074,
+      "checked": 1798845463409,
       "unavailable": true
     },
     {
@@ -455,7 +455,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798818601600,
+      "checked": 1798845463940,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -480,7 +480,8 @@
       "id": "mx6ujn71",
       "ts": 1796259529261,
       "checked": 1798818602253,
-      "precoRobo": "R$ 269,90"
+      "precoRobo": "R$ 269,90",
+      "falhas": 1
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -503,7 +504,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798818602779,
+      "checked": 1798845465351,
       "precoRobo": "R$ 49,90"
     },
     {
@@ -552,7 +553,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798818604139,
+      "checked": 1798845466533,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -576,7 +577,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798818604814,
+      "checked": 1798845467026,
       "precoRobo": "R$ 34,99"
     },
     {
@@ -600,7 +601,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798818605473,
+      "checked": 1798845467618,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -624,7 +625,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798818606054,
+      "checked": 1798845468190,
       "precoRobo": "R$ 97,99"
     },
     {
@@ -638,19 +639,18 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Philco",
-      "price": "R$ 129,90",
-      "oldPrice": "",
+      "price": "R$ 149,90",
+      "oldPrice": "R$ 179,90",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798818606677,
-      "precoRobo": "R$ 129,90",
-      "installments": "4x de R$ 32,48 sem juros"
+      "checked": 1798845468721,
+      "precoRobo": "R$ 149,90"
     },
     {
       "title": "Balança De Cozinha Digital X6 Até 5kg C/ Precisão Relaxmedic Cor Cinza",
@@ -673,7 +673,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798818607364,
+      "checked": 1798845469278,
       "precoRobo": "R$ 75,54"
     },
     {
@@ -695,7 +695,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798818607871,
+      "checked": 1798845469972,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -709,19 +709,20 @@
       ],
       "cat": "Garrafas e Copos Térmicos",
       "brand": "Stanley",
-      "price": "R$ 182,33",
-      "oldPrice": "",
+      "price": "R$ 219,94",
+      "oldPrice": "R$ 319,00",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798818608386,
+      "checked": 1798845470538,
       "unavailableManual": false,
-      "precoRobo": "R$ 182,33"
+      "precoRobo": "R$ 219,94",
+      "installments": "6x de R$ 36,66 sem juros"
     },
     {
       "title": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
@@ -744,7 +745,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798818609105,
+      "checked": 1798845471059,
       "precoRobo": "R$ 40,49"
     },
     {
@@ -758,7 +759,7 @@
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
-      "price": "R$ 776,00",
+      "price": "R$ 849,99",
       "oldPrice": "",
       "until": "",
       "coupon": "",
@@ -768,9 +769,8 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798818609646,
-      "installments": "10x de R$ 77,60 sem juros",
-      "precoRobo": "R$ 776,00"
+      "checked": 1798845471763,
+      "precoRobo": "R$ 849,99"
     },
     {
       "title": "Piscina Redonda Inflavel Mor 2400 Litros 2,40 M Diâmetro Cor Azul",
@@ -793,7 +793,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798818610152,
+      "checked": 1798845472493,
       "precoRobo": "R$ 344,38"
     },
     {
@@ -817,7 +817,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798818610712,
+      "checked": 1798845473000,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 219,90"
@@ -843,7 +843,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798818611335,
+      "checked": 1798845473590,
       "precoRobo": "R$ 55,99",
       "unavailable": true,
       "unavailableManual": true
@@ -859,8 +859,8 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "OBoticário",
-      "price": "R$ 109,90",
-      "oldPrice": "R$ 179,99",
+      "price": "R$ 96,62",
+      "oldPrice": "R$ 179,90",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -869,8 +869,8 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798818611963,
-      "precoRobo": "R$ 109,90"
+      "checked": 1798845474235,
+      "precoRobo": "R$ 96,62"
     },
     {
       "id": "e6v4r3g1",
@@ -893,7 +893,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798818612464,
+      "checked": 1798845474750,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -917,7 +917,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798818613075,
+      "checked": 1798845475397,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -946,13 +946,13 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 11,
-      "alerta": "link não mostra o produto há 11 leituras, abrir e conferir"
+      "falhas": 12,
+      "alerta": "link não mostra o produto há 12 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
       "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-      "price": "R$ 99,90",
+      "price": "R$ 109,99",
       "oldPrice": "R$ 169,99",
       "code": "M84VTN-81CB",
       "cat": "Calçados",
@@ -970,14 +970,15 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798818614497,
-      "precoRobo": "R$ 99,90"
+      "checked": 1798845476957,
+      "precoRobo": "R$ 109,99",
+      "installments": "4x de R$ 27,50 sem juros"
     },
     {
       "id": "9mq1rlfs",
       "title": "Sandália Babuche Antiderrapante Leve Macia Confortável",
-      "price": "R$ 74,90",
-      "oldPrice": "",
+      "price": "R$ 38,99",
+      "oldPrice": "R$ 74,90",
       "code": "M84VTN-TVPU",
       "cat": "Calçados",
       "brand": "LCJ SHOES",
@@ -987,15 +988,15 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_770920-MLB107508507811_022026-F-sandalia-babuche-antiderrapante-leve-macia-confortavel-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_982543-MLB107507017431_022026-F-sandalia-babuche-antiderrapante-leve-macia-confortavel-P.webp"
       ],
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798818615114,
-      "precoRobo": "R$ 74,90"
+      "checked": 1798845477634,
+      "precoRobo": "R$ 38,99"
     },
     {
       "id": "mo3enqfp",
@@ -1018,7 +1019,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798818615726,
+      "checked": 1798845478240,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1043,7 +1044,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798818616224,
+      "checked": 1798845478792,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1067,7 +1068,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798818616945,
+      "checked": 1798845479496,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -1091,7 +1092,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798818617481,
+      "checked": 1798845480124,
       "precoRobo": "R$ 106,73"
     },
     {
@@ -1114,7 +1115,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798818618135,
+      "checked": 1798845480680,
       "precoRobo": "R$ 104,35"
     },
     {
@@ -1139,15 +1140,15 @@
       "coupon": "",
       "note": "",
       "ts": 1798728150085,
-      "checked": 1798818618601,
+      "checked": 1798845481367,
       "unavailableManual": false,
       "precoRobo": "R$ 316,18"
     },
     {
       "id": "6o0zm6qx",
       "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
-      "price": "R$ 650,54",
-      "oldPrice": "R$ 899,00",
+      "price": "R$ 899,00",
+      "oldPrice": "",
       "code": "MLB45070708",
       "cat": "Eletrodomésticos",
       "brand": "Mondial",
@@ -1157,17 +1158,17 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_826870-MLA109507579730_042026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_627540-MLA109507698806_042026-P.webp"
       ],
-      "promo": true,
+      "promo": false,
       "featured": false,
       "freeShip": true,
-      "installments": "10x de R$ 65,05 sem juros",
+      "installments": "10x de R$ 89,90 sem juros",
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1798728152399,
-      "checked": 1798818619231,
+      "checked": 1798845481845,
       "unavailableManual": false,
-      "precoRobo": "R$ 650,54"
+      "precoRobo": "R$ 899,00"
     },
     {
       "id": "hpmngr07",
@@ -1190,13 +1191,13 @@
       "coupon": "",
       "note": "",
       "ts": 1798728154542,
-      "checked": 1798818619925,
+      "checked": 1798845482544,
       "unavailableManual": false,
       "precoRobo": "R$ 328,66"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798818619925,
+  "updated": 1798845482544,
   "fila": [],
   "filaErros": [],
   "testeApi": [
