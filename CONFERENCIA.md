@@ -3,11 +3,11 @@
 49 produtos. Erros: 1. Abrir na loja: 2. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 9 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 10 leituras, abrir e conferir
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
-1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 118,00
-2. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 314,24
+1. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 239,99
+2. Máscara Invigo Nutri-enrich 500ml Wella Pro - Nutrição e Hidratação: site R$ 179,90 → loja R$ 163,00
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
