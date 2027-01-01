@@ -3,7 +3,7 @@
 49 produtos. Erros: 1. Abrir na loja: 2. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 10 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 11 leituras, abrir e conferir
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 239,99
