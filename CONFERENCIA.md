@@ -1,12 +1,13 @@
-# Conferência do site — 31/12/2026
+# Conferência do site — 01/01/2027
 
-49 produtos. Erros: 1. Abrir na loja: 1. Avisos: 11. Não conferidos na loja: 0.
+49 produtos. Erros: 1. Abrir na loja: 2. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 7 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 8 leituras, abrir e conferir
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Floratta Flores Secretas 75ml O Boticário Feminino: preço manual mantido (R$ 119,89), robô leu R$ 118,00
+2. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 314,24
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
