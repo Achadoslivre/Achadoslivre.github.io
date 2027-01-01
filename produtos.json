@@ -47,7 +47,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798759037460,
+      "checked": 1798775367624,
       "precoRobo": "R$ 61,90"
     },
     {
@@ -70,7 +70,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798759037948,
+      "checked": 1798775368079,
       "precoRobo": "R$ 34,76"
     },
     {
@@ -93,13 +93,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798759038393,
+      "checked": 1798775368439,
       "precoRobo": "R$ 85,60"
     },
     {
       "id": "mg6h32k8",
       "title": "Protetor Solar Antimanchas Com Cor 2 Em Bastão 90fps Sallve",
-      "price": "R$ 61,43",
+      "price": "R$ 74,00",
       "oldPrice": "R$ 79,90",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_690853-MLA99434991990_112025-P.webp",
@@ -116,9 +116,9 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798759038831,
-      "installments": "3x de R$ 20,48 sem juros",
-      "precoRobo": "R$ 61,43"
+      "checked": 1798775368786,
+      "installments": "3x de R$ 24,67 sem juros",
+      "precoRobo": "R$ 74,00"
     },
     {
       "title": "Liquidificador Britânia Turbo 900W 2,6L 4 Velocidades Preto BLQ970P",
@@ -140,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798759039286,
+      "checked": 1798775369260,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -164,13 +164,13 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798759039680,
+      "checked": 1798775369603,
       "precoRobo": "R$ 148,00"
     },
     {
       "title": "Liquidificador Turbo Power Mondial Preto 550W L-99 FB",
-      "price": "R$ 119,99",
-      "oldPrice": "",
+      "price": "R$ 114,90",
+      "oldPrice": "R$ 135,70",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_670795-MLA118280603132_102026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_761733-MLA122191144903_112026-F.webp",
@@ -179,16 +179,16 @@
       "code": "",
       "cat": "Cozinha e Utilidades",
       "url": "https://meli.la/2ucGVsB",
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
-      "checked": 1798759040111,
+      "checked": 1798775369961,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
       "coupon": "",
       "note": "",
-      "precoRobo": "R$ 119,99"
+      "precoRobo": "R$ 114,90"
     },
     {
       "id": "mx0vpu3b",
@@ -211,7 +211,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798759040617,
+      "checked": 1798775370351,
       "precoRobo": "R$ 130,00"
     },
     {
@@ -235,7 +235,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798759041137,
+      "checked": 1798775370726,
       "unavailableManual": false,
       "installmentsManual": true,
       "precoRobo": "R$ 649,99"
@@ -260,7 +260,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798759041588,
+      "checked": 1798775371082,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -273,7 +273,7 @@
       ],
       "cat": "Moda e Acessórios",
       "brand": "Puma",
-      "price": "R$ 45,99",
+      "price": "R$ 49,99",
       "oldPrice": "R$ 149,00",
       "until": "",
       "coupon": "",
@@ -284,8 +284,8 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798759041983,
-      "precoRobo": "R$ 45,99"
+      "checked": 1798775371404,
+      "precoRobo": "R$ 49,99"
     },
     {
       "title": "O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml",
@@ -308,7 +308,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798759042421,
+      "checked": 1798775371761,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -334,7 +334,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798759042978,
+      "checked": 1798775372165,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -359,7 +359,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798759043434,
+      "checked": 1798775372524,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -373,7 +373,7 @@
       ],
       "cat": "Informática",
       "brand": "Healer",
-      "price": "R$ 446,10",
+      "price": "R$ 459,90",
       "oldPrice": "R$ 899,90",
       "until": "",
       "coupon": "",
@@ -383,9 +383,9 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798759043904,
-      "installments": "8x de R$ 55,76 sem juros",
-      "precoRobo": "R$ 446,10"
+      "checked": 1798775372847,
+      "installments": "9x de R$ 51,10 sem juros",
+      "precoRobo": "R$ 459,90"
     },
     {
       "title": "Máscara Invigo Nutri-enrich 500ml Wella Pro - Nutrição e Hidratação",
@@ -408,7 +408,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798759044377,
+      "checked": 1798775373273,
       "precoRobo": "R$ 163,00"
     },
     {
@@ -432,7 +432,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798759044818,
+      "checked": 1798775373622,
       "unavailable": true
     },
     {
@@ -456,7 +456,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798759045533,
+      "checked": 1798775374007,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -480,7 +480,7 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798759046125,
+      "checked": 1798775374419,
       "precoRobo": "R$ 236,50"
     },
     {
@@ -494,7 +494,7 @@
       ],
       "cat": "Saúde e Suplementos",
       "brand": "Soldiers Nutrition",
-      "price": "R$ 44,90",
+      "price": "R$ 49,90",
       "oldPrice": "R$ 79,90",
       "until": "",
       "coupon": "",
@@ -504,8 +504,8 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798759046612,
-      "precoRobo": "R$ 44,90"
+      "checked": 1798775374765,
+      "precoRobo": "R$ 49,90"
     },
     {
       "title": "Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável",
@@ -529,7 +529,8 @@
       "id": "mx6uydqh",
       "ts": 1796260216841,
       "checked": 1798759047081,
-      "precoRobo": "R$ 345,22"
+      "precoRobo": "R$ 318,50",
+      "alerta": "preço manual mantido (R$ 345,22), robô leu R$ 314,24"
     },
     {
       "title": "Suplemento Em Pó Max Titanium Creatina 150g",
@@ -552,7 +553,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798759047659,
+      "checked": 1798775375534,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -566,7 +567,7 @@
       ],
       "cat": "Cama, Mesa e Banho",
       "brand": "Oaktex",
-      "price": "R$ 35,99",
+      "price": "R$ 34,99",
       "oldPrice": "R$ 63,20",
       "until": "",
       "coupon": "",
@@ -576,8 +577,8 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798759048091,
-      "precoRobo": "R$ 35,99"
+      "checked": 1798775375987,
+      "precoRobo": "R$ 34,99"
     },
     {
       "title": "Kit Jogo De Soquete Catraca 1/4 Com 46 Peças Aço Maleta Novo",
@@ -600,7 +601,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798759048538,
+      "checked": 1798775376368,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -614,7 +615,7 @@
       ],
       "cat": "Moda e Acessórios",
       "brand": "Genérica",
-      "price": "R$ 96,92",
+      "price": "R$ 97,99",
       "oldPrice": "R$ 142,00",
       "until": "",
       "coupon": "",
@@ -624,8 +625,8 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798759048987,
-      "precoRobo": "R$ 96,92"
+      "checked": 1798775376717,
+      "precoRobo": "R$ 97,99"
     },
     {
       "title": "Grill E Sanduicheira Philco PGR21PI Antiaderente 2 Em 1 Inox",
@@ -638,18 +639,18 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Philco",
-      "price": "R$ 149,99",
-      "oldPrice": "",
+      "price": "R$ 149,90",
+      "oldPrice": "R$ 179,90",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798759049437,
-      "precoRobo": "R$ 149,99"
+      "checked": 1798775377121,
+      "precoRobo": "R$ 149,90"
     },
     {
       "title": "Balança De Cozinha Digital X6 Até 5kg C/ Precisão Relaxmedic Cor Cinza",
@@ -672,7 +673,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798759049991,
+      "checked": 1798775377519,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -694,7 +695,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798759050655,
+      "checked": 1798775377928,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -708,19 +709,19 @@
       ],
       "cat": "Garrafas e Copos Térmicos",
       "brand": "Stanley",
-      "price": "R$ 199,90",
-      "oldPrice": "R$ 399,00",
+      "price": "R$ 182,33",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798759051226,
+      "checked": 1798775378353,
       "unavailableManual": false,
-      "precoRobo": "R$ 199,90"
+      "precoRobo": "R$ 182,33"
     },
     {
       "title": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
@@ -743,7 +744,7 @@
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798759051858,
+      "checked": 1798775378848,
       "precoRobo": "R$ 40,49"
     },
     {
@@ -767,7 +768,7 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798759052325,
+      "checked": 1798775379228,
       "installments": "10x de R$ 78,94 sem juros",
       "precoRobo": "R$ 789,41"
     },
@@ -792,7 +793,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798759052791,
+      "checked": 1798775379605,
       "precoRobo": "R$ 344,38"
     },
     {
@@ -816,7 +817,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798759053222,
+      "checked": 1798775379984,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 219,90"
@@ -832,18 +833,18 @@
       ],
       "cat": "Piscinas e Acessórios",
       "brand": "Piscina Bebê Criança Verão Quintal Infan",
-      "price": "R$ 39,99",
-      "oldPrice": "R$ 55,99",
+      "price": "R$ 55,99",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798759053671,
-      "precoRobo": "R$ 39,99",
+      "checked": 1798775380317,
+      "precoRobo": "R$ 55,99",
       "unavailable": true,
       "unavailableManual": true
     },
@@ -868,7 +869,7 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798759054241,
+      "checked": 1798775380753,
       "precoRobo": "R$ 102,00"
     },
     {
@@ -892,7 +893,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798759054672,
+      "checked": 1798775381110,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -916,7 +917,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798759055163,
+      "checked": 1798775381475,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -945,13 +946,13 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 7,
-      "alerta": "link não mostra o produto há 7 leituras, abrir e conferir"
+      "falhas": 8,
+      "alerta": "link não mostra o produto há 8 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
       "title": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-      "price": "R$ 96,90",
+      "price": "R$ 99,90",
       "oldPrice": "R$ 169,99",
       "code": "M84VTN-81CB",
       "cat": "Calçados",
@@ -969,8 +970,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798759056532,
-      "precoRobo": "R$ 96,90"
+      "checked": 1798775382363,
+      "precoRobo": "R$ 99,90"
     },
     {
       "id": "9mq1rlfs",
@@ -993,7 +994,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798759056977,
+      "checked": 1798775382709,
       "precoRobo": "R$ 74,90"
     },
     {
@@ -1017,7 +1018,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798759057401,
+      "checked": 1798775383037,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1042,14 +1043,14 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798759057846,
+      "checked": 1798775383363,
       "precoRobo": "R$ 99,90"
     },
     {
       "id": "u4ciqpf2",
       "title": "Sandália Feminina Salto Bloco Quadrado Novidade Fashion Moda",
-      "price": "R$ 67,99",
-      "oldPrice": "R$ 78,90",
+      "price": "R$ 78,90",
+      "oldPrice": "",
       "code": "M84VTN-DUDB",
       "cat": "Calçados",
       "brand": "Shekinah",
@@ -1059,15 +1060,15 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_909534-MLB72980402531_112023-F-sandalia-feminina-salto-bloco-quadrado-novidade-fashion-moda-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_764033-MLB72902536524_112023-F-sandalia-feminina-salto-bloco-quadrado-novidade-fashion-moda-P.webp"
       ],
-      "promo": true,
+      "promo": false,
       "featured": false,
       "freeShip": true,
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798759058230,
-      "precoRobo": "R$ 67,99"
+      "checked": 1798775383742,
+      "precoRobo": "R$ 78,90"
     },
     {
       "id": "0glxsfr1",
@@ -1090,13 +1091,13 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798759058700,
+      "checked": 1798775384096,
       "precoRobo": "R$ 99,54"
     },
     {
       "id": "5ufsegik",
       "title": "Sandalia Feminina Classica Salto Alto Fino Vizzano",
-      "price": "R$ 92,00",
+      "price": "R$ 104,35",
       "oldPrice": "R$ 115,95",
       "code": "M84VTN-9R1R",
       "cat": "Calçados",
@@ -1113,8 +1114,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798759059262,
-      "precoRobo": "R$ 92,00"
+      "checked": 1798775384468,
+      "precoRobo": "R$ 104,35"
     },
     {
       "id": "ayoqv5om",
@@ -1138,15 +1139,15 @@
       "coupon": "",
       "note": "",
       "ts": 1798728150085,
-      "checked": 1798759059693,
+      "checked": 1798775384827,
       "unavailableManual": false,
       "precoRobo": "R$ 316,18"
     },
     {
       "id": "6o0zm6qx",
       "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
-      "price": "R$ 899,00",
-      "oldPrice": "",
+      "price": "R$ 650,56",
+      "oldPrice": "R$ 899,00",
       "code": "MLB45070708",
       "cat": "Eletrodomésticos",
       "brand": "Mondial",
@@ -1156,17 +1157,17 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_826870-MLA109507579730_042026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_627540-MLA109507698806_042026-P.webp"
       ],
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
-      "installments": "10x de R$ 89,90 sem juros",
+      "installments": "10x de R$ 65,06 sem juros",
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1798728152399,
-      "checked": 1798759060110,
+      "checked": 1798775385214,
       "unavailableManual": false,
-      "precoRobo": "R$ 899,00"
+      "precoRobo": "R$ 650,56"
     },
     {
       "id": "hpmngr07",
@@ -1189,13 +1190,13 @@
       "coupon": "",
       "note": "",
       "ts": 1798728154542,
-      "checked": 1798759060749,
+      "checked": 1798775385597,
       "unavailableManual": false,
       "precoRobo": "R$ 328,66"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798759060749,
+  "updated": 1798775385597,
   "fila": [],
   "filaErros": [],
   "testeApi": [
