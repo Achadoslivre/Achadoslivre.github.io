@@ -20,6 +20,7 @@ var R=[[/garrafa|t[eé]rmic|squeeze|copo t[eé]rmico|caneca/i,'Garrafas e Copos 
 [/jardim|ar livre|churrasq|grill|varanda|quintal|jardinagem|gramado|mangueira/i,'Jardim e Ar Livre'],
 [/suplemento|vitamina|creatina|prote[ií]na|whey|sa[uú]de/i,'Saúde e Suplementos'],
 [/celular|smartphone|telefone/i,'Celulares e Smartphones'],
+[/air ?fryer|fritadeira/i,'Eletrodomésticos'],
 [/game|videogame|console|playstation|xbox|nintendo/i,'Games'],
 [/c[aâ]mera|filmadora|drone/i,'Câmeras e Acessórios'],
 [/instrumento|viol[aã]o|guitarra|bateria musical|ukulele/i,'Instrumentos Musicais'],
