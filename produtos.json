@@ -22,7 +22,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900130352,
+      "checked": 1798903035836,
       "precoRobo": "R$ 108,00",
       "oldPrice": "R$ 174,90"
     },
@@ -46,14 +46,14 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900130730,
+      "checked": 1798903036364,
       "precoRobo": "R$ 61,90"
     },
     {
       "id": "mh0kscuz",
       "title": "Máscara De Equilibrio Do Ph Amend Essencial Acidificante",
-      "price": "R$ 34,50",
-      "oldPrice": "",
+      "price": "R$ 32,58",
+      "oldPrice": "R$ 48,98",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_685944-MLA122193606052_122026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_891903-MLA124047655809_122026-F.webp",
@@ -63,14 +63,14 @@
       "cat": "Beleza e Perfumaria",
       "brand": "Amend",
       "url": "https://meli.la/1jGXPnz",
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900131122,
-      "precoRobo": "R$ 34,50"
+      "checked": 1798903036929,
+      "precoRobo": "R$ 32,58"
     },
     {
       "id": "m2pyxbuu",
@@ -92,7 +92,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900131502,
+      "checked": 1798903037407,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -115,7 +115,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900131857,
+      "checked": 1798903037949,
       "installments": "3x de R$ 20,78 sem juros",
       "precoRobo": "R$ 62,35"
     },
@@ -139,7 +139,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900132214,
+      "checked": 1798903038551,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -163,7 +163,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798900132538,
+      "checked": 1798903039036,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -181,7 +181,7 @@
       "promo": false,
       "featured": false,
       "freeShip": true,
-      "checked": 1798900132975,
+      "checked": 1798903039477,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -210,7 +210,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798900133420,
+      "checked": 1798903039981,
       "precoRobo": "R$ 130,00"
     },
     {
@@ -234,7 +234,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798900133796,
+      "checked": 1798903040447,
       "unavailableManual": false,
       "installmentsManual": true,
       "precoRobo": "R$ 622,00"
@@ -259,7 +259,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798900134152,
+      "checked": 1798903040876,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -283,7 +283,7 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798900134503,
+      "checked": 1798903041312,
       "precoRobo": "R$ 48,99"
     },
     {
@@ -307,7 +307,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798900134891,
+      "checked": 1798903041837,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -333,7 +333,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798900135323,
+      "checked": 1798903042360,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -358,7 +358,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798900135696,
+      "checked": 1798903042842,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -382,7 +382,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798900136068,
+      "checked": 1798903043308,
       "installments": "9x de R$ 51,10 sem juros",
       "precoRobo": "R$ 459,90"
     },
@@ -407,7 +407,7 @@
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798900136475,
+      "checked": 1798903043889,
       "precoRobo": "R$ 172,90"
     },
     {
@@ -431,7 +431,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798900137139,
+      "checked": 1798903044525,
       "unavailable": true
     },
     {
@@ -455,7 +455,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798900137545,
+      "checked": 1798903045036,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -479,7 +479,7 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798900137908,
+      "checked": 1798903045513,
       "precoRobo": "R$ 294,90"
     },
     {
@@ -503,7 +503,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798900138261,
+      "checked": 1798903046202,
       "precoRobo": "R$ 49,90"
     },
     {
@@ -552,7 +552,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798900139088,
+      "checked": 1798903047382,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -576,7 +576,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798900139506,
+      "checked": 1798903047915,
       "precoRobo": "R$ 34,99"
     },
     {
@@ -600,7 +600,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798900139856,
+      "checked": 1798903048433,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -624,7 +624,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798900140183,
+      "checked": 1798903049013,
       "precoRobo": "R$ 97,99"
     },
     {
@@ -648,7 +648,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798900140572,
+      "checked": 1798903049496,
       "precoRobo": "R$ 149,99"
     },
     {
@@ -672,7 +672,7 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798900141025,
+      "checked": 1798903050039,
       "precoRobo": "R$ 75,99"
     },
     {
@@ -694,7 +694,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798900141437,
+      "checked": 1798903050593,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -718,7 +718,7 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798900141825,
+      "checked": 1798903051197,
       "unavailableManual": false,
       "precoRobo": "R$ 219,94",
       "installments": "6x de R$ 36,66 sem juros"
@@ -734,18 +734,18 @@
       ],
       "cat": "Bolsas e Mochilas",
       "brand": "Genérica",
-      "price": "R$ 40,49",
-      "oldPrice": "R$ 59,90",
+      "price": "R$ 37,49",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798900142251,
-      "precoRobo": "R$ 40,49"
+      "checked": 1798903051705,
+      "precoRobo": "R$ 37,49"
     },
     {
       "title": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;",
@@ -758,7 +758,7 @@
       ],
       "cat": "Celulares e Smartphones",
       "brand": "Motorola",
-      "price": "R$ 848,00",
+      "price": "R$ 857,90",
       "oldPrice": "",
       "until": "",
       "coupon": "",
@@ -768,8 +768,8 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798900142618,
-      "precoRobo": "R$ 848,00"
+      "checked": 1798903052261,
+      "precoRobo": "R$ 857,90"
     },
     {
       "title": "Piscina Redonda Inflavel Mor 2400 Litros 2,40 M Diâmetro Cor Azul",
@@ -792,7 +792,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798900143014,
+      "checked": 1798903052757,
       "precoRobo": "R$ 344,38"
     },
     {
@@ -816,7 +816,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798900143444,
+      "checked": 1798903053257,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 219,90"
@@ -842,7 +842,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798900143800,
+      "checked": 1798903053749,
       "precoRobo": "R$ 38,99",
       "unavailable": true,
       "unavailableManual": true
@@ -868,7 +868,7 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798900144229,
+      "checked": 1798903054277,
       "precoRobo": "R$ 99,99"
     },
     {
@@ -892,7 +892,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798900144605,
+      "checked": 1798903054729,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -916,7 +916,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798900144984,
+      "checked": 1798903055212,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -945,8 +945,8 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 15,
-      "alerta": "link não mostra o produto há 15 leituras, abrir e conferir"
+      "falhas": 16,
+      "alerta": "link não mostra o produto há 16 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
@@ -969,7 +969,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798900145920,
+      "checked": 1798903056530,
       "precoRobo": "R$ 109,99"
     },
     {
@@ -993,7 +993,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798900146300,
+      "checked": 1798903057001,
       "precoRobo": "R$ 38,99"
     },
     {
@@ -1017,7 +1017,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798900146646,
+      "checked": 1798903057561,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1042,7 +1042,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798900147016,
+      "checked": 1798903058010,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1066,7 +1066,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798900147372,
+      "checked": 1798903058472,
       "precoRobo": "R$ 66,99"
     },
     {
@@ -1090,7 +1090,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798900147725,
+      "checked": 1798903058968,
       "precoRobo": "R$ 106,73"
     },
     {
@@ -1113,7 +1113,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798900148186,
+      "checked": 1798903059575,
       "precoRobo": "R$ 104,35"
     },
     {
@@ -1138,15 +1138,15 @@
       "coupon": "",
       "note": "",
       "ts": 1798728150085,
-      "checked": 1798900148535,
+      "checked": 1798903060032,
       "unavailableManual": false,
       "precoRobo": "R$ 316,18"
     },
     {
       "id": "6o0zm6qx",
       "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
-      "price": "R$ 650,54",
-      "oldPrice": "R$ 899,00",
+      "price": "R$ 899,00",
+      "oldPrice": "",
       "code": "MLB45070708",
       "cat": "Eletrodomésticos",
       "brand": "Mondial",
@@ -1156,17 +1156,17 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_826870-MLA109507579730_042026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_627540-MLA109507698806_042026-P.webp"
       ],
-      "promo": true,
+      "promo": false,
       "featured": false,
       "freeShip": true,
-      "installments": "10x de R$ 65,05 sem juros",
+      "installments": "10x de R$ 89,90 sem juros",
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1798728152399,
-      "checked": 1798900148930,
+      "checked": 1798903060498,
       "unavailableManual": false,
-      "precoRobo": "R$ 650,54"
+      "precoRobo": "R$ 899,00"
     },
     {
       "id": "hpmngr07",
@@ -1189,13 +1189,13 @@
       "coupon": "",
       "note": "",
       "ts": 1798728154542,
-      "checked": 1798900149310,
+      "checked": 1798903060973,
       "unavailableManual": false,
       "precoRobo": "R$ 328,66"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798900149310,
+  "updated": 1798903060973,
   "fila": [],
   "filaErros": [],
   "testeApi": [
