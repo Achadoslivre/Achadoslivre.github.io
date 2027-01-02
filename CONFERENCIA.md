@@ -1,12 +1,14 @@
 # Conferência do site — 02/01/2027
 
-49 produtos. Erros: 1. Abrir na loja: 1. Avisos: 11. Não conferidos na loja: 0.
+49 produtos. Erros: 2. Abrir na loja: 2. Avisos: 11. Não conferidos na loja: 0.
 
 ## Erros (arrumar)
-1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 13 leituras, abrir e conferir
+1. Tênis Flyer Runner Mesh Bdp Puma: link não mostra o produto há 14 leituras, abrir e conferir
+2. Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem: site R$ 37,49 → loja R$ 40,49
 
 ## Abrir a loja e conferir (pode ser Pix ou cupom)
 1. Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável: preço manual mantido (R$ 345,22), robô leu R$ 314,24
+2. Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;: site R$ 849,99 → loja R$ 848,00
 
 ## Avisos (olhar quando der)
 1. Kit Amend Seca Sem Frizz + Acidificante O Queridinho: sem código da loja
