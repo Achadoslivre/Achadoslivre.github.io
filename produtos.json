@@ -6,7 +6,7 @@
     {
       "id": "mzydsf1f",
       "title": "Floratta Flores Secretas 75ml O Boticário Feminino",
-      "price": "R$ 119,99",
+      "price": "R$ 103,00",
       "imgs": [
         "https://http2.mlstatic.com/D_NQ_NP_2X_889465-MLA99767551238_122025-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_800223-MLA122001741200_122026-F.webp",
@@ -22,9 +22,10 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845454381,
-      "precoRobo": "R$ 119,99",
-      "oldPrice": ""
+      "checked": 1798860649297,
+      "precoRobo": "R$ 103,00",
+      "oldPrice": "",
+      "installments": "4x de R$ 25,75 sem juros"
     },
     {
       "id": "m5w9jk2d",
@@ -46,7 +47,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845454933,
+      "checked": 1798860649833,
       "precoRobo": "R$ 61,90"
     },
     {
@@ -69,7 +70,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845455465,
+      "checked": 1798860650385,
       "precoRobo": "R$ 34,50"
     },
     {
@@ -92,7 +93,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845455979,
+      "checked": 1798860651025,
       "precoRobo": "R$ 85,60"
     },
     {
@@ -115,7 +116,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845456434,
+      "checked": 1798860651607,
       "installments": "3x de R$ 20,78 sem juros",
       "precoRobo": "R$ 62,35"
     },
@@ -139,7 +140,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845456914,
+      "checked": 1798860652233,
       "precoRobo": "R$ 105,50",
       "installments": "4x de R$ 26,38 sem juros"
     },
@@ -163,7 +164,7 @@
       "until": "",
       "coupon": "",
       "note": "",
-      "checked": 1798845457387,
+      "checked": 1798860652901,
       "precoRobo": "R$ 148,00"
     },
     {
@@ -181,7 +182,7 @@
       "promo": true,
       "featured": false,
       "freeShip": true,
-      "checked": 1798845457857,
+      "checked": 1798860653515,
       "id": "m3np0fxj",
       "brand": "Mondial",
       "until": "",
@@ -210,16 +211,16 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_906194-MLA112117641202_062026-F.webp"
       ],
       "code": "M84VTN-LY3X",
-      "checked": 1798845458515,
+      "checked": 1798860654036,
       "precoRobo": "R$ 130,00"
     },
     {
       "title": "Grand Theft Auto VI PS5",
       "url": "https://meli.la/2wKgJGb",
       "cat": "Games",
-      "price": "R$ 428,88",
-      "oldPrice": "",
-      "promo": false,
+      "price": "R$ 622,00",
+      "oldPrice": "R$ 829,00",
+      "promo": true,
       "note": "",
       "id": "mx0w71t9",
       "ts": 1795899503853,
@@ -234,10 +235,10 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_725753-MLA122384130307_112026-F.webp"
       ],
       "code": "M84VTN-LWUU",
-      "checked": 1798845459009,
+      "checked": 1798860654602,
       "unavailableManual": false,
       "installmentsManual": true,
-      "precoRobo": "R$ 428,88"
+      "precoRobo": "R$ 622,00"
     },
     {
       "title": "Console Slim Playstation 5 Ps5 padrão, jogo Astro Bot e Gran Turismo 7",
@@ -259,7 +260,7 @@
         "https://http2.mlstatic.com/D_NQ_NP_993854-MLA116830668663_082026-O.webp"
       ],
       "code": "M84VTN-80WQ",
-      "checked": 1798845459483,
+      "checked": 1798860655197,
       "precoRobo": "R$ 6.702,00"
     },
     {
@@ -272,7 +273,7 @@
       ],
       "cat": "Moda e Acessórios",
       "brand": "Puma",
-      "price": "R$ 49,99",
+      "price": "R$ 48,99",
       "oldPrice": "R$ 149,00",
       "until": "",
       "coupon": "",
@@ -283,8 +284,8 @@
       "id": "mx0ypd6c",
       "ts": 1795903717620,
       "code": "M84VTN-BZ9E",
-      "checked": 1798845460140,
-      "precoRobo": "R$ 49,99"
+      "checked": 1798860655825,
+      "precoRobo": "R$ 48,99"
     },
     {
       "title": "O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml",
@@ -307,7 +308,7 @@
       "note": "",
       "id": "mx1u5p19",
       "ts": 1795956547581,
-      "checked": 1798845460757,
+      "checked": 1798860656602,
       "installments": "5x de R$ 30,98 sem juros",
       "precoRobo": "R$ 154,90",
       "unavailable": true
@@ -333,7 +334,7 @@
       "note": "",
       "id": "mx1ufy7e",
       "ts": 1795957026026,
-      "checked": 1798845461331,
+      "checked": 1798860657272,
       "installments": "4x de R$ 34,99 sem juros",
       "precoRobo": "R$ 139,98"
     },
@@ -358,7 +359,7 @@
       "note": "",
       "id": "mx1ulxh9",
       "ts": 1795957305021,
-      "checked": 1798845461915,
+      "checked": 1798860657771,
       "precoRobo": "R$ 374,09"
     },
     {
@@ -382,7 +383,7 @@
       "note": "",
       "id": "mx3wz5l5",
       "ts": 1796082213641,
-      "checked": 1798845462394,
+      "checked": 1798860658384,
       "installments": "9x de R$ 51,10 sem juros",
       "precoRobo": "R$ 459,90"
     },
@@ -397,18 +398,18 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "Wella",
-      "price": "R$ 189,90",
-      "oldPrice": "",
+      "price": "R$ 172,90",
+      "oldPrice": "R$ 249,90",
       "until": "",
       "coupon": "",
-      "promo": false,
+      "promo": true,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mx6tx2zq",
       "ts": 1796258476646,
-      "checked": 1798845462913,
-      "precoRobo": "R$ 189,90"
+      "checked": 1798860659034,
+      "precoRobo": "R$ 172,90"
     },
     {
       "title": "Vestido Feminino Longo Alça Fina Estampado Detalhe Bolsos",
@@ -431,7 +432,7 @@
       "note": "",
       "id": "mx6u92y4",
       "ts": 1796259036460,
-      "checked": 1798845463409,
+      "checked": 1798860659617,
       "unavailable": true
     },
     {
@@ -455,7 +456,7 @@
       "note": "",
       "id": "mx6ud1fm",
       "ts": 1796259221122,
-      "checked": 1798845463940,
+      "checked": 1798860660129,
       "precoRobo": "R$ 47,78"
     },
     {
@@ -469,7 +470,7 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Ventisol",
-      "price": "R$ 269,90",
+      "price": "R$ 294,90",
       "oldPrice": "",
       "until": "",
       "coupon": "",
@@ -479,9 +480,8 @@
       "note": "",
       "id": "mx6ujn71",
       "ts": 1796259529261,
-      "checked": 1798818602253,
-      "precoRobo": "R$ 269,90",
-      "falhas": 1
+      "checked": 1798860660775,
+      "precoRobo": "R$ 294,90"
     },
     {
       "title": "Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition",
@@ -504,7 +504,7 @@
       "note": "",
       "id": "mx6uu3th",
       "ts": 1796260017365,
-      "checked": 1798845465351,
+      "checked": 1798860661380,
       "precoRobo": "R$ 49,90"
     },
     {
@@ -530,7 +530,7 @@
       "ts": 1796260216841,
       "checked": 1798759047081,
       "precoRobo": "R$ 318,50",
-      "alerta": "preço manual mantido (R$ 345,22), robô leu R$ 239,99"
+      "alerta": "preço manual mantido (R$ 345,22), robô leu R$ 314,24"
     },
     {
       "title": "Suplemento Em Pó Max Titanium Creatina 150g",
@@ -553,7 +553,7 @@
       "note": "",
       "id": "mx6v9vk5",
       "ts": 1796260753157,
-      "checked": 1798845466533,
+      "checked": 1798860662553,
       "precoRobo": "R$ 29,90"
     },
     {
@@ -577,7 +577,7 @@
       "note": "",
       "id": "mxi7wv1l",
       "ts": 1796947108905,
-      "checked": 1798845467026,
+      "checked": 1798860663193,
       "precoRobo": "R$ 34,99"
     },
     {
@@ -601,7 +601,7 @@
       "note": "",
       "id": "mxi8msmq",
       "ts": 1796948318834,
-      "checked": 1798845467618,
+      "checked": 1798860663789,
       "precoRobo": "R$ 28,98"
     },
     {
@@ -625,7 +625,7 @@
       "note": "",
       "id": "mxkxxi0t",
       "ts": 1797111741053,
-      "checked": 1798845468190,
+      "checked": 1798860664428,
       "precoRobo": "R$ 97,99"
     },
     {
@@ -649,7 +649,7 @@
       "note": "",
       "id": "mxky1wsu",
       "ts": 1797111946830,
-      "checked": 1798845468721,
+      "checked": 1798860665015,
       "precoRobo": "R$ 149,90"
     },
     {
@@ -663,7 +663,7 @@
       ],
       "cat": "Eletrodomésticos",
       "brand": "Relaxmedic",
-      "price": "R$ 75,54",
+      "price": "R$ 75,99",
       "oldPrice": "R$ 139,90",
       "until": "",
       "coupon": "",
@@ -673,8 +673,8 @@
       "note": "",
       "id": "mxky9s2a",
       "ts": 1797112313938,
-      "checked": 1798845469278,
-      "precoRobo": "R$ 75,54"
+      "checked": 1798860665611,
+      "precoRobo": "R$ 75,99"
     },
     {
       "title": "Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose",
@@ -695,7 +695,7 @@
       "note": "",
       "id": "mxkyfupm",
       "ts": 1797112597306,
-      "checked": 1798845469972,
+      "checked": 1798860666113,
       "precoRobo": "R$ 45,90"
     },
     {
@@ -709,8 +709,8 @@
       ],
       "cat": "Garrafas e Copos Térmicos",
       "brand": "Stanley",
-      "price": "R$ 219,94",
-      "oldPrice": "R$ 319,00",
+      "price": "R$ 219,90",
+      "oldPrice": "R$ 379,90",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -719,10 +719,9 @@
       "note": "",
       "id": "mxkz6yxp",
       "ts": 1797113862493,
-      "checked": 1798845470538,
+      "checked": 1798860666772,
       "unavailableManual": false,
-      "precoRobo": "R$ 219,94",
-      "installments": "6x de R$ 36,66 sem juros"
+      "precoRobo": "R$ 219,90"
     },
     {
       "title": "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
@@ -735,18 +734,18 @@
       ],
       "cat": "Bolsas e Mochilas",
       "brand": "Genérica",
-      "price": "R$ 40,49",
-      "oldPrice": "R$ 59,90",
+      "price": "R$ 37,49",
+      "oldPrice": "",
       "until": "",
       "coupon": "",
-      "promo": true,
+      "promo": false,
       "freeShip": true,
       "featured": false,
       "note": "",
       "id": "mxkzko94",
       "ts": 1797114501832,
-      "checked": 1798845471059,
-      "precoRobo": "R$ 40,49"
+      "checked": 1798860667302,
+      "precoRobo": "R$ 37,49"
     },
     {
       "title": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9&quot;",
@@ -769,7 +768,7 @@
       "note": "",
       "id": "mxl04rmc",
       "ts": 1797115439316,
-      "checked": 1798845471763,
+      "checked": 1798860667794,
       "precoRobo": "R$ 849,99"
     },
     {
@@ -793,7 +792,7 @@
       "note": "",
       "id": "mxlv2890",
       "ts": 1797167388996,
-      "checked": 1798845472493,
+      "checked": 1798860668442,
       "precoRobo": "R$ 344,38"
     },
     {
@@ -817,7 +816,7 @@
       "note": "",
       "id": "mxqp4z8d",
       "ts": 1797459770461,
-      "checked": 1798845473000,
+      "checked": 1798860669055,
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 219,90"
@@ -843,7 +842,7 @@
       "note": "",
       "id": "mxqphy96",
       "ts": 1797460375722,
-      "checked": 1798845473590,
+      "checked": 1798860669533,
       "precoRobo": "R$ 55,99",
       "unavailable": true,
       "unavailableManual": true
@@ -859,8 +858,8 @@
       ],
       "cat": "Beleza e Perfumaria",
       "brand": "OBoticário",
-      "price": "R$ 96,62",
-      "oldPrice": "R$ 179,90",
+      "price": "R$ 99,90",
+      "oldPrice": "R$ 162,38",
       "until": "",
       "coupon": "",
       "promo": true,
@@ -869,8 +868,8 @@
       "note": "",
       "id": "mxtm0vp4",
       "ts": 1797635938936,
-      "checked": 1798845474235,
-      "precoRobo": "R$ 96,62"
+      "checked": 1798860670212,
+      "precoRobo": "R$ 99,90"
     },
     {
       "id": "e6v4r3g1",
@@ -893,7 +892,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797771847823,
-      "checked": 1798845474750,
+      "checked": 1798860670673,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -917,7 +916,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772369806,
-      "checked": 1798845475397,
+      "checked": 1798860671152,
       "precoRobo": "R$ 22,99"
     },
     {
@@ -946,8 +945,8 @@
       "unavailable": true,
       "unavailableManual": true,
       "precoRobo": "R$ 199,99",
-      "falhas": 12,
-      "alerta": "link não mostra o produto há 12 leituras, abrir e conferir"
+      "falhas": 13,
+      "alerta": "link não mostra o produto há 13 leituras, abrir e conferir"
     },
     {
       "id": "n25kemoj",
@@ -970,9 +969,8 @@
       "coupon": "",
       "note": "",
       "ts": 1797772374259,
-      "checked": 1798845476957,
-      "precoRobo": "R$ 109,99",
-      "installments": "4x de R$ 27,50 sem juros"
+      "checked": 1798860672738,
+      "precoRobo": "R$ 109,99"
     },
     {
       "id": "9mq1rlfs",
@@ -995,7 +993,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772922571,
-      "checked": 1798845477634,
+      "checked": 1798860673221,
       "precoRobo": "R$ 38,99"
     },
     {
@@ -1019,7 +1017,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797772924966,
-      "checked": 1798845478240,
+      "checked": 1798860673690,
       "precoRobo": "R$ 119,99",
       "installments": "4x de R$ 30,00 sem juros"
     },
@@ -1044,7 +1042,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773712598,
-      "checked": 1798845478792,
+      "checked": 1798860674233,
       "precoRobo": "R$ 99,90"
     },
     {
@@ -1068,7 +1066,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773715129,
-      "checked": 1798845479496,
+      "checked": 1798860674847,
       "precoRobo": "R$ 78,90"
     },
     {
@@ -1092,7 +1090,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773717134,
-      "checked": 1798845480124,
+      "checked": 1798860675476,
       "precoRobo": "R$ 106,73"
     },
     {
@@ -1115,7 +1113,7 @@
       "coupon": "",
       "note": "",
       "ts": 1797773719124,
-      "checked": 1798845480680,
+      "checked": 1798860675981,
       "precoRobo": "R$ 104,35"
     },
     {
@@ -1140,15 +1138,15 @@
       "coupon": "",
       "note": "",
       "ts": 1798728150085,
-      "checked": 1798845481367,
+      "checked": 1798860676453,
       "unavailableManual": false,
       "precoRobo": "R$ 316,18"
     },
     {
       "id": "6o0zm6qx",
       "title": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
-      "price": "R$ 899,00",
-      "oldPrice": "",
+      "price": "R$ 650,54",
+      "oldPrice": "R$ 899,00",
       "code": "MLB45070708",
       "cat": "Eletrodomésticos",
       "brand": "Mondial",
@@ -1158,17 +1156,17 @@
         "https://http2.mlstatic.com/D_NQ_NP_2X_826870-MLA109507579730_042026-P.webp",
         "https://http2.mlstatic.com/D_NQ_NP_2X_627540-MLA109507698806_042026-P.webp"
       ],
-      "promo": false,
+      "promo": true,
       "featured": false,
       "freeShip": true,
-      "installments": "10x de R$ 89,90 sem juros",
+      "installments": "10x de R$ 65,05 sem juros",
       "until": "",
       "coupon": "",
       "note": "",
       "ts": 1798728152399,
-      "checked": 1798845481845,
+      "checked": 1798860677052,
       "unavailableManual": false,
-      "precoRobo": "R$ 899,00"
+      "precoRobo": "R$ 650,54"
     },
     {
       "id": "hpmngr07",
@@ -1191,13 +1189,13 @@
       "coupon": "",
       "note": "",
       "ts": 1798728154542,
-      "checked": 1798845482544,
+      "checked": 1798860677560,
       "unavailableManual": false,
       "precoRobo": "R$ 328,66"
     }
   ],
   "whatsapp": "https://whatsapp.com/channel/0029Vb9SbPWHgZWiARuk5g2c",
-  "updated": 1798845482544,
+  "updated": 1798860677560,
   "fila": [],
   "filaErros": [],
   "testeApi": [
